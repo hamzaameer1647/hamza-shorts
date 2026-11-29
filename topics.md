@@ -9,3 +9,6 @@
 - AI & Tech: AI se English email 1 minute mein
 - Business idea: Mobile Accessories
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
+
+## Travel series counter
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey. Next travel video = Day 3 (increase by 1 each day).
