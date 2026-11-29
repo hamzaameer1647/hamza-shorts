@@ -12,3 +12,6 @@
 
 ## Travel series counter
 - "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey. Next travel video = Day 3 (increase by 1 each day).
+
+## 2026-11-29 (trending)
+- Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
