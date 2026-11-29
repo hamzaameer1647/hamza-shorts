@@ -58,7 +58,7 @@ def layers(v, sc, idx, n):
     bg = background(c1, c2, acc, hash(v["id"]) % 1000 + idx)
     d = ImageDraw.Draw(bg)
     # top bar: channel + category
-    d.text((W / 2, 150), "HAMZA ACROSS BORDER", font=font("Poppins-Bold.ttf", 44), fill=(255, 255, 255, 235), anchor="mm")
+    d.text((W / 2, 150), "HAMZA AMEER", font=font("Poppins-Bold.ttf", 44), fill=(255, 255, 255, 235), anchor="mm")
     cf = font("Poppins-SemiBold.ttf", 34) if os.path.exists(F + "Poppins-SemiBold.ttf") else font("Poppins-Bold.ttf", 34)
     tw = d.textlength(v["category"], font=cf)
     d.rounded_rectangle((W / 2 - tw / 2 - 30, 200, W / 2 + tw / 2 + 30, 262), 31, fill=acc + (255,))
