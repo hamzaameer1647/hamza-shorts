@@ -41,3 +41,4 @@
 - 09 Quiz | Ye kaunsa AI tool hai? (answer ChatGPT, 4 saal 30 Nov) | quiz | quiz + countdown | challenge "3 ishare, 1 AI tool"
 - 10 Kamai | Voice-over ka kaam (sawal-jawab) | polaroid (blue paper) | Q&A | statement "sirf awaaz se online kaam"
 - Styles now in tools/make.py: classic, fullbleed, split, countdown, chat, mythfact, polaroid, map, story, quiz (9 photo styles).
+- Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).

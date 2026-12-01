@@ -14,3 +14,9 @@
 - Voice: sentence-by-sentence Kokoro hm_omega (speed 0.95), trimmed clips, pauses, ffmpeg voice polish chain, music mood per video with sidechain ducking, AAC 192k 48 kHz.
 - `python3 make.py preview` writes still previews of every scene to prev/.
 - Render the 10 videos in 2 parallel processes (`nohup`), ~1 min per video.
+
+## Upload notes (YouTube Studio, built-in browser)
+- Title/description via JS `document.execCommand('insertText')` only works when the page has focus: first do a real click on the title box (computer left_click ~ (348,300) in the 800x600 frame).
+- YouTube descriptions must not contain `<` or `>` (use →).
+- If the Publish button stays disabled ("Saving..."), take a screenshot + wait ~8 s (the hidden pane is throttled), then click #done-button again.
+- Video metadata for each day is in videos/<date>/youtube_meta.json (JS can fetch it from the raw URL).
