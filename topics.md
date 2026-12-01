@@ -44,9 +44,15 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 7, from plans/keywords.md): Day 1 = NotebookLM (1 Dec evening). Next slot-7 video = Day 2 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 7, from plans/keywords.md): Day 1 = NotebookLM (made 1 Dec, NOT yet public — see Pending uploads queue; it goes out first as slot 7). After it is public, next new slot-7 video = Day 2 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
 - 11 AI | AI se 7 din ka study plan + self-test (students) | chat (yellow) | step-by-step
 - 12 Career | LinkedIn profile AI se (headline before/after, About, skills, sirf sach) | split (blue) | before/after + steps
+
+## Pending uploads queue (made 1 Dec evening, blocked by YouTube daily upload limit; Hamza: "baad mein ek ek karke daal do")
+Use ONE entry per day, in this order, IN PLACE OF the matching slot (it counts in the day's 10). Remove the entry from this list once it is Public.
+1. 2026-12-02, slot 7: 07_AITools_Day1_NotebookLM — already uploaded to Studio as a PRIVATE DRAFT (title "Day 1: NotebookLM - free AI tool, notes ko podcast banao #Shorts"). Do NOT re-upload: open the draft from the Shorts list and publish it as Public (not made for kids). Then the series continues with Day 2 the next day.
+2. 2026-12-03, slot 1: 11_AI_Study_Plan — upload from videos/2026-12-01-evening/ (title/desc in its youtube_meta.json).
+3. 2026-12-04, slot 8: 12_Career_LinkedIn_AI — upload from videos/2026-12-01-evening/ (title/desc in its youtube_meta.json).
