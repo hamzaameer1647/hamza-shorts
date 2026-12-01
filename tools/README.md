@@ -24,3 +24,6 @@
 ## Pronunciation (2026-12-01)
 - Voice stays hm_omega, speed 0.95, same pauses and audio chain (Hamza chose this).
 - `LEXICON` in make.py: English/brand words written in Devanagari (ए आई, एक्सेल, चैट जी पी टी, यूट्यूबर्स...) are spoken with English phonemes. In tts you can also write `[English words]` in square brackets. Add new words to LEXICON when they sound wrong.
+
+## Country data (Pakistan + India)
+- Preferred: vidIQ `vidiq_channel_analytics` (report audience_geography). If the vidIQ tools are not available in the run, open YouTube Studio Analytics in the built-in browser: https://studio.youtube.com/channel/UCc6-_xURqsfBrxKadj5SkHA/analytics/tab-overview/period-default → "Audience" tab → "Top geographies", and log India's share in topics.md.
