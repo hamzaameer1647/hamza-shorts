@@ -1,13 +1,62 @@
-import os, sys, subprocess, math, random
+"""Hamza Ameer Shorts renderer (v2).
+
+Videos WITHOUT a "style" key render with the original emoji/gradient template ("classic").
+Videos WITH a "style" key use the photo styles below. Styles:
+  fullbleed  - full-screen photo, Ken Burns, bold Anton captions with highlighted *words*
+  split      - photo on top, colour panel + growing step checklist below
+  countdown  - huge rank number, framed photo card, Archivo Black titles
+  chat       - blurred photo, chat bubbles (q = user, a = AI)
+  mythfact   - red MYTH half vs green FACT half, round photo in the middle
+  polaroid   - paper background, tilted polaroid photo, handwritten caption
+  map        - navy travel map grid, route pins, rounded photo card (travel series)
+  story      - cinematic letterbox, colour graded photo, subtitles (mini story)
+  quiz       - purple quiz board, clue cards, 3-2-1 countdown ring, answer reveal
+Scene keys: title, sub, tts, photo, badge, kb, and per style: q/a, myth/fact, cap, place, kind(clue|timer|answer), hold.
+Run: python3 make.py [video_id ...]   (needs content.py, models/, photos/)
+"""
+import os, sys, subprocess, math, random, re
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import soundfile as sf
+import content
 from content import VIDEOS
 
 W, H, FPS = 1080, 1920, 30
 F = "/usr/share/fonts/truetype/google-fonts/"
+OFL = F + "ofl/"
 EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+CREDITS = getattr(content, "CREDITS", {})
+PHOTO_DIR = getattr(content, "PHOTO_DIR", "photos")
+
 def font(n, s): return ImageFont.truetype(F + n, s)
+
+FONTS = {
+    "poppins_b": F + "Poppins-Bold.ttf", "poppins_m": F + "Poppins-Medium.ttf", "poppins_r": F + "Poppins-Regular.ttf",
+    "anton": OFL + "anton/Anton-Regular.ttf", "archivo": OFL + "archivoblack/ArchivoBlack-Regular.ttf",
+    "fira_black": OFL + "firasans/FiraSans-Black.ttf", "fira_xb": OFL + "firasans/FiraSans-ExtraBold.ttf",
+    "fira_m": OFL + "firasans/FiraSans-Medium.ttf", "fira_sb": OFL + "firasans/FiraSans-SemiBold.ttf",
+    "comic_b": OFL + "comicrelief/ComicRelief-Bold.ttf", "comic": OFL + "comicrelief/ComicRelief-Regular.ttf",
+    "inter_b": "/usr/share/fonts/opentype/inter/Inter-Bold.otf", "inter_m": "/usr/share/fonts/opentype/inter/Inter-Medium.otf",
+    "inter_xb": "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf",
+    "crimson_b": OFL + "crimsontext/CrimsonText-Bold.ttf", "crimson_sb": OFL + "crimsontext/CrimsonText-SemiBold.ttf",
+    "mont_b": (OFL + "montserrat/Montserrat[wght].ttf", b"Bold"), "mont_xb": (OFL + "montserrat/Montserrat[wght].ttf", b"ExtraBold"),
+    "mont_m": (OFL + "montserrat/Montserrat[wght].ttf", b"Medium"),
+    "dejavu_b": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "bitter_b": (OFL + "bitter/Bitter[wght].ttf", b"Bold"),
+}
+_fc = {}
+def fnt(key, size):
+    k = (key, size)
+    if k not in _fc:
+        spec = FONTS[key]
+        if isinstance(spec, tuple):
+            f = ImageFont.truetype(spec[0], size)
+            try: f.set_variation_by_name(spec[1])
+            except Exception: pass
+        else:
+            f = ImageFont.truetype(spec, size)
+        _fc[k] = f
+    return _fc[k]
 
 def emoji_img(ch, size):
     f = ImageFont.truetype(EMOJI, 109)
@@ -16,123 +65,629 @@ def emoji_img(ch, size):
     bb = im.getbbox() or (0, 0, 160, 160)
     im = im.crop(bb)
     r = size / max(im.size)
-    return im.resize((int(im.width * r), int(im.height * r)), Image.LANCZOS)
+    return im.resize((max(1, int(im.width * r)), max(1, int(im.height * r))), Image.LANCZOS)
 
-def background(c1, c2, acc, seed):
-    y = np.linspace(0, 1, H)[:, None, None]
-    x = np.linspace(0, 1, W)[None, :, None]
-    t = np.clip(0.75 * y + 0.25 * x, 0, 1)
-    arr = (np.array(c1) * (1 - t) + np.array(c2) * t)
-    img = Image.fromarray(arr.astype(np.uint8)).convert("RGBA")
-    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
-    rnd = random.Random(seed)
-    for _ in range(7):
-        r = rnd.randint(120, 380); cx = rnd.randint(-100, W + 100); cy = rnd.randint(0, H)
-        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=acc + (rnd.randint(18, 40),))
-    ov = ov.filter(ImageFilter.GaussianBlur(60))
-    img = Image.alpha_composite(img, ov)
-    g = ImageDraw.Draw(img)
-    for i in range(0, W, 90):  # subtle dot grid
-        for j in range(0, H, 90):
-            g.ellipse((i - 2, j - 2, i + 2, j + 2), fill=(255, 255, 255, 18))
-    return img
-
-def wrap_center(d, text, f, cy, fill, maxw, spacing=12, stroke=0):
-    lines = []
+# ---------------------------------------------------------------- text helpers
+def rich_lines(d, text, f, maxw):
+    """Split into lines of (word, highlighted) tokens. *word* = highlighted, \n = forced break."""
+    out = []
     for para in text.split("\n"):
-        words, cur = para.split(), ""
-        for w in words:
-            t = (cur + " " + w).strip()
-            if d.textlength(t, font=f) <= maxw: cur = t
-            else: lines.append(cur); cur = w
-        lines.append(cur)
-    lh = f.size + spacing
-    y0 = cy - lh * len(lines) / 2
-    for i, l in enumerate(lines):
-        d.text((W / 2, y0 + i * lh + lh / 2), l, font=f, fill=fill, anchor="mm",
-               stroke_width=stroke, stroke_fill=(0, 0, 0))
-    return y0, y0 + lh * len(lines)
+        cur, curw = [], ""
+        for w in para.split():
+            hl = "*" in w
+            clean = w.replace("*", "")
+            t = (curw + " " + clean).strip()
+            if d.textlength(t, font=f) <= maxw or not cur:
+                cur.append((clean, hl)); curw = t
+            else:
+                out.append(cur); cur = [(clean, hl)]; curw = clean
+        out.append(cur)
+    return out
 
-def layers(v, sc, idx, n):
-    c1, c2, acc = v["colors"]
-    bg = background(c1, c2, acc, hash(v["id"]) % 1000 + idx)
-    d = ImageDraw.Draw(bg)
-    # top bar: channel + category
-    d.text((W / 2, 150), "HAMZA AMEER", font=font("Poppins-Bold.ttf", 44), fill=(255, 255, 255, 235), anchor="mm")
-    cf = font("Poppins-SemiBold.ttf", 34) if os.path.exists(F + "Poppins-SemiBold.ttf") else font("Poppins-Bold.ttf", 34)
-    tw = d.textlength(v["category"], font=cf)
-    d.rounded_rectangle((W / 2 - tw / 2 - 30, 200, W / 2 + tw / 2 + 30, 262), 31, fill=acc + (255,))
-    d.text((W / 2, 231), v["category"], font=cf, fill=c1, anchor="mm")
-    # foreground (animated) layer
-    fg = Image.new("RGBA", (W, H), (0, 0, 0, 0)); fd = ImageDraw.Draw(fg)
-    ecy = 690
-    fd.ellipse((W / 2 - 250, ecy - 250, W / 2 + 250, ecy + 250), fill=(255, 255, 255, 28), outline=acc + (200,), width=6)
-    e = emoji_img(sc["emoji"], 300)
-    fg.alpha_composite(e, (int(W / 2 - e.width / 2), int(ecy - e.height / 2)))
-    if sc["badge"]:
-        bx, by = W / 2 + 190, ecy - 200
-        fd.ellipse((bx - 75, by - 75, bx + 75, by + 75), fill=acc + (255,), outline=(255, 255, 255), width=6)
-        fd.text((bx, by + 4), sc["badge"], font=font("Poppins-Bold.ttf", 90), fill=c1, anchor="mm")
-    tf = font("Poppins-Bold.ttf", 98)
-    top, bot = wrap_center(fd, sc["title"], tf, 1170, (255, 255, 255), W - 120, 8, stroke=3)
-    sf_ = font("Poppins-Medium.ttf", 46)
-    sy = bot + 95
-    stw = min(W - 100, fd.textlength(sc["sub"], font=sf_) + 70)
-    fd.rounded_rectangle((W / 2 - stw / 2, sy - 50, W / 2 + stw / 2, sy + 50 + (55 if fd.textlength(sc["sub"], font=sf_) > W - 170 else 0)), 26, fill=(0, 0, 0, 120))
-    wrap_center(fd, sc["sub"], sf_, sy + (27 if fd.textlength(sc["sub"], font=sf_) > W - 170 else 0), acc + (255,), W - 170, 8)
-    # step dots
-    dots = Image.new("RGBA", (W, H), (0, 0, 0, 0)); dd = ImageDraw.Draw(dots)
-    for i in range(n):
-        x = W / 2 + (i - (n - 1) / 2) * 50
-        dd.ellipse((x - 10, 1700 - 10, x + 10, 1700 + 10), fill=(acc + (255,)) if i <= idx else (255, 255, 255, 70))
-    bg.alpha_composite(dots)
-    return bg, fg, acc
+def fit(d, text, key, size, maxw, maxlines, minsize=36):
+    while True:
+        f = fnt(key, size)
+        ls = rich_lines(d, text, f, maxw)
+        if len(ls) <= maxlines or size <= minsize: return f, ls
+        size -= 4
 
-def ease(t): return 1 - (1 - t) ** 3
+def draw_rich(d, lines, f, x, y, align="center", fill=(255, 255, 255), hl=(255, 210, 0), stroke=0,
+              sfill=(0, 0, 0), lh=None, hlbox=None):
+    """Draw lines starting at top y. align center => x is centre. Returns bottom y."""
+    lh = lh or int(f.size * 1.18)
+    sp = d.textlength(" ", font=f)
+    for i, line in enumerate(lines):
+        words = [w for w, _ in line]
+        tw = d.textlength(" ".join(words), font=f)
+        cx = x - tw / 2 if align == "center" else (x - tw if align == "right" else x)
+        cy = y + i * lh
+        for w, h in line:
+            ww = d.textlength(w, font=f)
+            if h and hlbox:
+                d.rounded_rectangle((cx - 10, cy + lh * 0.06, cx + ww + 10, cy + lh * 0.98), 12, fill=hlbox)
+            d.text((cx, cy + lh / 2), w, font=f, fill=(hl if (h and not hlbox) else fill), anchor="lm",
+                   stroke_width=stroke, stroke_fill=sfill)
+            cx += ww + sp
+    return y + lh * len(lines)
 
-def render_scene(v, sc, idx, n, dur, t_start, total, out):
-    bg, fg, acc = layers(v, sc, idx, n)
-    nf = int(round(dur * FPS)); anim = 12
-    tmp = out[:-4] + ".tmp.mp4"
-    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                          "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp], stdin=subprocess.PIPE)
-    hold = None
-    for f in range(nf):
-        if f < anim:
-            k = ease((f + 1) / anim)
-            frame = bg.copy()
-            layer = fg.copy()
-            a = np.array(layer); a[..., 3] = (a[..., 3] * k).astype(np.uint8); layer = Image.fromarray(a)
-            frame.alpha_composite(layer, (0, int((1 - k) * 120)))
-            arr = np.array(frame.convert("RGB"))
+def block_h(lines, f, lh=None): return (lh or int(f.size * 1.18)) * len(lines)
+
+def pill(d, text, f, x, y, fill, tfill, pad=28, h=None, align="center", radius=None):
+    tw = d.textlength(text, font=f); h = h or int(f.size * 1.75)
+    x0 = x - tw / 2 - pad if align == "center" else x
+    d.rounded_rectangle((x0, y, x0 + tw + 2 * pad, y + h), radius or h // 2, fill=fill)
+    d.text((x0 + pad + tw / 2, y + h / 2), text, font=f, fill=tfill, anchor="mm")
+    return x0 + tw + 2 * pad
+
+def credit(d, photo, y=None, x=40, fill=(255, 255, 255, 210), shadow=True):
+    c = CREDITS.get(photo)
+    if not c: return
+    f = fnt("inter_m", 24); y = y or H - 64
+    if shadow: d.text((x + 2, y + 2), c, font=f, fill=(0, 0, 0, 180))
+    d.text((x, y), c, font=f, fill=fill)
+
+def vgrad(h0, h1, a0, a1, color=(0, 0, 0)):
+    """RGBA full-frame layer with vertical alpha ramp between rows h0..h1."""
+    a = np.zeros((H, W, 4), np.uint8); a[..., :3] = color
+    ramp = np.clip((np.arange(H) - h0) / max(1, (h1 - h0)), 0, 1)
+    al = a0 + (a1 - a0) * ramp
+    a[..., 3] = (al[:, None] * 255).astype(np.uint8)
+    return Image.fromarray(a, "RGBA")
+
+def rounded_mask(w, h, r):
+    m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), r, fill=255); return m
+
+# ---------------------------------------------------------------- photos / Ken Burns
+_pc = {}
+def photo(name):
+    if name not in _pc:
+        p = os.path.join(PHOTO_DIR, name)
+        _pc[name] = Image.open(p).convert("RGB")
+    return _pc[name]
+
+KB_MODES = ["in", "left", "out", "right", "up"]
+def kb(img, w, h, p, mode="in", amt=0.13):
+    iw, ih = img.size
+    if iw / ih > w / h: mh, mw = ih, ih * w / h
+    else: mw, mh = iw, iw * h / w
+    if mode in ("in", "out"):
+        z = 1 + amt * (p if mode == "in" else 1 - p)
+        ww, hh = mw / z, mh / z
+        x0, y0 = (iw - ww) / 2, (ih - hh) / 2
+    else:
+        z = 1 + amt; ww, hh = mw / z, mh / z
+        rx, ry = iw - ww, ih - hh
+        q = p if mode in ("left", "up") else 1 - p
+        if mode in ("left", "right"): x0, y0 = rx * (0.15 + 0.7 * q), ry / 2
+        else: x0, y0 = rx / 2, ry * (0.15 + 0.7 * q)
+    return img.resize((w, h), Image.BILINEAR, box=(x0, y0, x0 + ww, y0 + hh))
+
+def grade(img, tint=(255, 170, 90), amt=0.12, contrast=1.08):
+    a = np.asarray(img).astype(np.float32)
+    a = (a - 128) * contrast + 128
+    a = a * (1 - amt) + np.array(tint) * amt
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+
+# ---------------------------------------------------------------- styles
+# each style: fn(v, sc, i, n) -> dict(base=callable(p)->RGBA image, layers=[(RGBA, t0_seconds, anim)], acc=rgb)
+
+def brand_tag(d, x, y, fill=(255, 255, 255), f=None):
+    f = f or fnt("poppins_b", 34)
+    d.text((x, y), "HAMZA AMEER", font=f, fill=fill, anchor="lm")
+
+def st_fullbleed(v, sc, i, n):
+    acc = tuple(v.get("accent", (255, 214, 0)))
+    img = photo(sc["photo"]); mode = sc.get("kb", KB_MODES[i % 5])
+    top = vgrad(0, 360, 0.55, 0.0); bot = vgrad(700, 1500, 0.0, 0.88)
+    def base(p):
+        b = kb(img, W, H, p, mode).convert("RGBA")
+        b.alpha_composite(top); b.alpha_composite(bot); return b
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    pill(d, v["category"], fnt("poppins_b", 32), 60, 110, acc + (255,), (15, 15, 15), align="left")
+    brand_tag(d, W - 330, 140)
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    f, ls = fit(td, sc["title"].upper(), "anton", 132, W - 150, 4)
+    th = block_h(ls, f); y = 1330 - th
+    if sc.get("badge"):
+        td.ellipse((70, y - 150, 190, y - 30), fill=acc + (255,))
+        td.text((130, y - 88), sc["badge"], font=fnt("anton", 84), fill=(15, 15, 15), anchor="mm")
+    draw_rich(td, ls, f, 75, y, align="left", hl=acc, stroke=4)
+    if sc.get("sub"):
+        sf_, sl = fit(td, sc["sub"], "poppins_m", 48, W - 200, 2)
+        sh = block_h(sl, sf_)
+        td.rounded_rectangle((60, 1370, W - 60, 1370 + sh + 40), 22, fill=(0, 0, 0, 150))
+        draw_rich(td, sl, sf_, 90, 1390, align="left", fill=(255, 255, 255), hl=acc)
+    credit(d, sc["photo"])
+    return dict(base=base, layers=[(L, 0, "fade"), (T, 0, "up")], acc=acc)
+
+def st_split(v, sc, i, n):
+    acc = tuple(v.get("accent", (255, 196, 61))); bg = tuple(v.get("panel", (18, 28, 48)))
+    img = photo(sc["photo"]); mode = sc.get("kb", ["left", "right", "in"][i % 3]); PH = 1100
+    panel = Image.new("RGBA", (W, H)); pd = ImageDraw.Draw(panel)
+    pd.rounded_rectangle((0, 1020, W, H + 80), 70, fill=bg + (255,))
+    for k in range(0, W, 46): pd.line((k, H - 8, k + 22, H - 8), fill=acc + (90,), width=3)
+    def base(p):
+        b = Image.new("RGBA", (W, H), bg + (255,))
+        b.paste(kb(img, W, PH, p, mode), (0, 0)); b.alpha_composite(panel); return b
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    d.rounded_rectangle((40, 60, 380, 128), 34, fill=(0, 0, 0, 150)); brand_tag(d, 68, 94)
+    pill(d, v["category"], fnt("poppins_b", 34), W / 2, 988, acc + (255,), bg)
+    credit(d, sc["photo"], y=1060 - 100)
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    f, ls = fit(td, sc["title"], "poppins_b", 84, W - 140, 3)
+    y = draw_rich(td, ls, f, 70, 1100, align="left", hl=acc)
+    if sc.get("sub"):
+        sf_, sl = fit(td, sc["sub"], "poppins_m", 46, W - 140, 2)
+        draw_rich(td, sl, sf_, 70, y + 14, align="left", fill=acc, hl=(255, 255, 255))
+    steps = v.get("steps", [])
+    Ls = Image.new("RGBA", (W, H)); sd = ImageDraw.Draw(Ls)
+    if steps and sc.get("badge"):
+        cur = int(sc["badge"]); y0 = 1530; rowh = min(78, 330 // len(steps))
+        for k, s in enumerate(steps):
+            yy = y0 + k * rowh; done = k + 1 < cur; now = k + 1 == cur
+            col = acc if now else ((255, 255, 255, 230) if done else (255, 255, 255, 90))
+            sd.ellipse((70, yy, 70 + rowh - 18, yy + rowh - 18), outline=col, width=4, fill=(acc + (255,)) if done or now else None)
+            sd.text((70 + (rowh - 18) / 2, yy + (rowh - 18) / 2), "✓" if done else str(k + 1), font=fnt("dejavu_b", 34) if done else fnt("fira_xb", 34),
+                    fill=bg if (done or now) else col, anchor="mm")
+            sd.text((70 + rowh + 6, yy + (rowh - 18) / 2), s, font=fnt("poppins_b" if now else "poppins_m", 42), fill=col, anchor="lm")
+    return dict(base=base, layers=[(L, 0, "fade"), (T, 0, "left"), (Ls, 0.3, "fade")], acc=acc)
+
+def st_countdown(v, sc, i, n):
+    acc = tuple(v.get("accent", (255, 64, 129))); bg = tuple(v.get("panel", (20, 20, 30)))
+    B = Image.new("RGB", (W, H), bg); bd = ImageDraw.Draw(B, "RGBA")
+    for k in range(-H, W + H, 120): bd.line((k, 0, k + H, H), fill=(255, 255, 255, 10), width=40)
+    big = sc.get("badge") or sc.get("big", "")
+    if big:
+        sz = 700
+        while bd.textlength(big, font=fnt("archivo", sz)) > W - 100: sz -= 20
+        bf = fnt("archivo", sz)
+        bd.text((W / 2, 520), big, font=bf, fill=acc + (255,), anchor="mm")
+    bd.rounded_rectangle((90, 660, W - 90, 1300), 40, fill=(255, 255, 255, 255))
+    img = photo(sc["photo"]); mode = sc.get("kb", ["in", "out"][i % 2]); cw, ch = W - 204, 640 - 24
+    m = rounded_mask(cw, ch, 30)
+    def base(p):
+        b = B.copy(); b.paste(kb(img, cw, ch, p, mode), (102, 672), m); return b.convert("RGBA")
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    brand_tag(d, 70, 110, f=fnt("archivo", 34))
+    pill(d, v["category"], fnt("archivo", 30), W - 70 - d.textlength(v["category"], font=fnt("archivo", 30)) - 56, 80, acc + (255,), bg, align="left")
+    credit(d, sc["photo"], y=1312, x=96, fill=(255, 255, 255, 170), shadow=False)
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    f, ls = fit(td, sc["title"], "archivo", 80, W - 120, 3)
+    y = draw_rich(td, ls, f, W / 2, 1370, hl=acc)
+    if sc.get("sub"):
+        sf_, sl = fit(td, sc["sub"], "poppins_m", 46, W - 160, 2)
+        draw_rich(td, sl, sf_, W / 2, y + 16, fill=(220, 220, 230), hl=acc)
+    return dict(base=base, layers=[(L, 0, "fade"), (T, 0, "pop")], acc=acc)
+
+def bubble(d, text, f, x, y, maxw, fill, tfill, side):
+    ls = rich_lines(d, text, f, maxw); lh = int(f.size * 1.25)
+    tw = max(d.textlength(" ".join(w for w, _ in l), font=f) for l in ls)
+    bw, bh = tw + 64, lh * len(ls) + 44
+    x0 = x if side == "left" else W - x - bw
+    d.rounded_rectangle((x0, y, x0 + bw, y + bh), 36, fill=fill)
+    tx = (x0 + 22, y + bh - 6) if side == "left" else (x0 + bw - 22, y + bh - 6)
+    d.polygon([tx, (tx[0] + (-30 if side == "left" else 30), y + bh + 22), (tx[0] + (30 if side == "left" else -30), y + bh - 30)], fill=fill)
+    draw_rich(d, ls, f, x0 + 32, y + 22, align="left", fill=tfill, hl=tfill, lh=lh)
+    return y + bh
+
+def st_chat(v, sc, i, n):
+    acc = tuple(v.get("accent", (37, 211, 102)))
+    img = photo(sc["photo"]).filter(ImageFilter.GaussianBlur(14)); mode = sc.get("kb", "in")
+    dim = Image.new("RGBA", (W, H), (8, 12, 20, 165))
+    def base(p):
+        b = kb(img, W, H, p, mode, 0.08).convert("RGBA"); b.alpha_composite(dim); return b
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    d.rectangle((0, 0, W, 210), fill=(17, 27, 33, 245))
+    d.ellipse((50, 70, 150, 170), fill=acc + (255,)); d.text((100, 120), "AI", font=fnt("inter_xb", 40), fill=(10, 30, 20), anchor="mm")
+    d.text((180, 100), "AI Assistant", font=fnt("inter_b", 44), fill=(255, 255, 255), anchor="lm")
+    d.text((180, 150), "online • " + v["category"].lower(), font=fnt("inter_m", 30), fill=acc, anchor="lm")
+    d.text((W - 50, 120), "Hamza Ameer", font=fnt("inter_b", 30), fill=(200, 200, 200), anchor="rm")
+    credit(d, sc["photo"])
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    f, ls = fit(td, sc["title"], "inter_xb", 78, W - 140, 3)
+    y = draw_rich(td, ls, f, W / 2, 290, hl=acc, stroke=2)
+    layers = [(L, 0, "fade"), (T, 0, "up")]
+    yb = max(y + 90, 700)
+    if sc.get("q"):
+        Q = Image.new("RGBA", (W, H)); qd = ImageDraw.Draw(Q)
+        yb = bubble(qd, sc["q"], fnt("inter_m", 54), 60, yb, 800, (0, 92, 75, 255), (255, 255, 255), "right") + 60
+        layers.append((Q, 0.25, "pop"))
+    if sc.get("a"):
+        A = Image.new("RGBA", (W, H)); ad = ImageDraw.Draw(A)
+        bubble(ad, sc["a"], fnt("inter_m", 54), 60, yb, 840, (255, 255, 255, 255), (20, 20, 20), "left")
+        layers.append((A, 1.0, "pop"))
+    if sc.get("sub"):
+        S = Image.new("RGBA", (W, H)); sd = ImageDraw.Draw(S)
+        sf_, sl = fit(sd, sc["sub"], "inter_b", 44, W - 180, 2)
+        hh = block_h(sl, sf_); sd.rounded_rectangle((60, 1600 - hh / 2 - 26, W - 60, 1600 + hh / 2 + 26), 30, fill=acc + (235,))
+        draw_rich(sd, sl, sf_, W / 2, 1600 - hh / 2, fill=(10, 30, 20), hl=(10, 30, 20))
+        layers.append((S, 0.5, "up"))
+    return dict(base=base, layers=layers, acc=acc)
+
+def st_mythfact(v, sc, i, n):
+    acc = (255, 255, 255); red, green = (198, 40, 40), (46, 125, 50)
+    img = photo(sc["photo"])
+    if sc.get("myth"):
+        B = Image.new("RGB", (W, H)); bd = ImageDraw.Draw(B, "RGBA")
+        bd.rectangle((0, 0, W, H // 2), fill=red + (255,)); bd.rectangle((0, H // 2, W, H), fill=green + (255,))
+        for k in range(0, W, 60):
+            bd.line((k, 0, k - 300, H // 2), fill=(255, 255, 255, 14), width=18)
+            bd.line((k, H // 2, k + 300, H), fill=(255, 255, 255, 14), width=18)
+        D = 330; m = Image.new("L", (D, D)); ImageDraw.Draw(m).ellipse((0, 0, D - 1, D - 1), fill=255)
+        def base(p):
+            b = B.copy(); s = kb(img, D, D, p, "in")
+            bd2 = ImageDraw.Draw(b); bd2.ellipse((W / 2 - D / 2 - 12, H / 2 - D / 2 - 12, W / 2 + D / 2 + 12, H / 2 + D / 2 + 12), fill=(255, 255, 255))
+            b.paste(s, (int(W / 2 - D / 2), int(H / 2 - D / 2)), m); return b.convert("RGBA")
+        L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+        brand_tag(d, 60, 90, f=fnt("fira_black", 34)); d.text((W - 60, 90), v["category"], font=fnt("fira_xb", 32), fill=(255, 255, 255, 220), anchor="rm")
+        credit(d, sc["photo"])
+        M = Image.new("RGBA", (W, H)); md = ImageDraw.Draw(M)
+        e = emoji_img("❌", 80); M.alpha_composite(e, (int(W / 2 - 160), 200))
+        md.text((W / 2 + 50, 240), "MYTH", font=fnt("fira_black", 84), fill=(255, 255, 255), anchor="mm")
+        f, ls = fit(md, sc["myth"], "fira_black", 70, W - 140, 4)
+        draw_rich(md, ls, f, W / 2, 330 + (400 - block_h(ls, f)) / 2, hl=(255, 230, 120), stroke=3, sfill=(90, 0, 0))
+        Fc = Image.new("RGBA", (W, H)); fd = ImageDraw.Draw(Fc)
+        e = emoji_img("✅", 80); Fc.alpha_composite(e, (int(W / 2 - 160), 1180))
+        fd.text((W / 2 + 50, 1220), "FACT", font=fnt("fira_black", 84), fill=(255, 255, 255), anchor="mm")
+        f, ls = fit(fd, sc["fact"], "fira_black", 66, W - 140, 4)
+        draw_rich(fd, ls, f, W / 2, 1310 + (420 - block_h(ls, f)) / 2, hl=(255, 240, 120), stroke=3, sfill=(0, 60, 0))
+        return dict(base=base, layers=[(L, 0, "fade"), (M, 0, "drop"), (Fc, sc.get("fact_at", next((s for s in sc.get("_sent_t", [])[1:]), 1.6)), "up")], acc=(255, 214, 0))
+    dim = vgrad(0, H, 0.45, 0.8)
+    def base(p):
+        b = kb(img, W, H, p, sc.get("kb", "in")).convert("RGBA"); b.alpha_composite(dim); return b
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    d.rectangle((0, 0, W // 2, 24), fill=red + (255,)); d.rectangle((W // 2, 0, W, 24), fill=green + (255,))
+    brand_tag(d, 60, 90, f=fnt("fira_black", 34)); credit(d, sc["photo"])
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    parts = sc["title"].split("\n", 1)
+    f1, l1 = fit(td, parts[0], "fira_black", 96, W - 120, 3)
+    y = draw_rich(td, l1, f1, W / 2, 700, fill=(255, 120, 110), stroke=3)
+    if len(parts) > 1:
+        f2, l2 = fit(td, parts[1], "fira_black", 96, W - 120, 3)
+        y = draw_rich(td, l2, f2, W / 2, y + 10, fill=(150, 240, 140), stroke=3)
+    if sc.get("sub"):
+        sf_, sl = fit(td, sc["sub"], "fira_sb", 48, W - 160, 3)
+        draw_rich(td, sl, sf_, W / 2, y + 40, fill=(255, 255, 255))
+    return dict(base=base, layers=[(L, 0, "fade"), (T, 0, "pop")], acc=(255, 214, 0))
+
+_paper = {}
+def paper(col):
+    if col not in _paper:
+        rnd = np.random.default_rng(7)
+        a = np.ones((H, W, 3), np.float32) * np.array(col)
+        a += rnd.normal(0, 6, (H, W, 1))
+        for y in range(380, H, 64): a[y:y + 2] -= 14
+        _paper[col] = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
+    return _paper[col]
+
+def st_polaroid(v, sc, i, n):
+    acc = tuple(v.get("accent", (255, 120, 80))); ink = (34, 34, 40)
+    P = paper(tuple(v.get("paper", (244, 236, 222))))
+    img = photo(sc["photo"]); S = 800; ang = [-4, 3.5, -2.5, 4.5, -3, 2][i % 6]
+    def base(p):
+        return P.copy()
+    # polaroid
+    pol = Image.new("RGBA", (S + 60, S + 220), (255, 255, 255, 255)); pdraw = ImageDraw.Draw(pol)
+    pol.paste(kb(img, S, S, 0.5, "in", 0.04), (30, 30))
+    cap = sc.get("cap") or ""
+    if cap:
+        cf, cl = fit(pdraw, cap, "comic_b", 54, S - 20, 2)
+        draw_rich(pdraw, cl, cf, (S + 60) / 2, S + 30 + (190 - block_h(cl, cf)) / 2, fill=ink, hl=acc)
+    sh = Image.new("RGBA", (pol.width + 80, pol.height + 80), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rectangle((40, 50, pol.width + 40, pol.height + 50), fill=(0, 0, 0, 90))
+    sh = sh.filter(ImageFilter.GaussianBlur(16)); sh.alpha_composite(pol, (40, 40))
+    sh = sh.rotate(ang, resample=Image.BICUBIC, expand=True)
+    Pl = Image.new("RGBA", (W, H)); Pl.alpha_composite(sh, (int(W / 2 - sh.width / 2), int(1050 - sh.height / 2)))
+    pd = ImageDraw.Draw(Pl)
+    pd.polygon([(W / 2 - 90, 560), (W / 2 + 90, 545), (W / 2 + 95, 600), (W / 2 - 85, 615)], fill=(250, 230, 150, 200))  # tape
+    if sc.get("badge"):
+        nt = Image.new("RGBA", (170, 170), (255, 225, 80, 255)); nd = ImageDraw.Draw(nt)
+        nd.text((85, 85), sc["badge"], font=fnt("comic_b", 110), fill=ink, anchor="mm")
+        nt = nt.rotate(-8, expand=True, resample=Image.BICUBIC); Pl.alpha_composite(nt, (W - 250, 560))
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    d.text((W / 2, 1820), "~ Hamza Ameer ~", font=fnt("comic_b", 40), fill=ink, anchor="mm")
+    d.text((70, 90), v["category"], font=fnt("bitter_b", 34), fill=acc, anchor="lm")
+    credit(d, sc["photo"], y=1730, x=70, fill=(90, 90, 90), shadow=False)
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    f, ls = fit(td, sc["title"], "bitter_b", 80, W - 140, 3)
+    y0 = 300 - block_h(ls, f) / 2
+    draw_rich(td, ls, f, W / 2, y0, fill=ink, hl=ink, hlbox=acc + (150,))
+    if sc.get("sub"):
+        sf_, sl = fit(td, sc["sub"], "comic_b", 46, W - 160, 2)
+        draw_rich(td, sl, sf_, W / 2, 1560, fill=ink, hl=acc)
+    return dict(base=base, layers=[(L, 0, "fade"), (Pl, 0, "drop"), (T, 0.1, "fade")], acc=acc)
+
+def st_map(v, sc, i, n):
+    acc = tuple(v.get("accent", (255, 190, 70))); bg = (9, 24, 48)
+    B = Image.new("RGB", (W, H), bg); bd = ImageDraw.Draw(B, "RGBA")
+    for k in range(0, 7):
+        bd.arc((-600 + k * 40, -200 + k * 160, W + 600 - k * 40, H + 200 - k * 160), 0, 360, fill=(255, 255, 255, 14), width=2)
+    for x in range(0, W, 135): bd.line((x, 0, x, H), fill=(255, 255, 255, 12), width=2)
+    rnd = random.Random(hash(v["id"]) % 997)
+    pins = [(rnd.randint(120, W - 120), rnd.randint(1690, 1800)) for _ in range(n)]
+    pins.sort()
+    for a, b in zip(pins, pins[1:]):
+        for t in np.linspace(0, 1, 18)[::2]:
+            x, y = a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t - math.sin(t * math.pi) * 60
+            bd.ellipse((x - 4, y - 4, x + 4, y + 4), fill=(255, 255, 255, 110))
+    for k, (x, y) in enumerate(pins):
+        r = 18 if k == i else 10
+        bd.ellipse((x - r, y - r, x + r, y + r), fill=(acc + (255,)) if k <= i else (255, 255, 255, 80))
+    img = photo(sc["photo"]); mode = sc.get("kb", KB_MODES[i % 5]); cw, ch = W - 120, 860
+    m = rounded_mask(cw, ch, 44)
+    bd.rounded_rectangle((52, 402, W - 52, 402 + ch + 16), 50, fill=(255, 255, 255, 255))
+    def base(p):
+        b = B.copy(); b.paste(kb(img, cw, ch, p, mode), (60, 410), m); return b.convert("RGBA")
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    pill(d, v["category"], fnt("mont_xb", 36), W / 2, 110, acc + (255,), bg)
+    d.text((W / 2, 230), "HAMZA AMEER • TRAVEL", font=fnt("mont_b", 30), fill=(200, 210, 230), anchor="mm")
+    comp = emoji_img("🧭", 70); L.alpha_composite(comp, (W - 130, 205))
+    credit(d, sc["photo"], y=1240, x=84)
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    if sc.get("place"):
+        pin = emoji_img("📍", 64); T.alpha_composite(pin, (90, 300))
+        td.text((170, 335), sc["place"], font=fnt("mont_xb", 52), fill=(255, 255, 255), anchor="lm")
+    f, ls = fit(td, sc["title"], "mont_xb", 76, W - 140, 2)
+    y = draw_rich(td, ls, f, W / 2, 1310, hl=acc)
+    if sc.get("sub"):
+        sf_, sl = fit(td, sc["sub"], "mont_m", 42, W - 160, 2)
+        draw_rich(td, sl, sf_, W / 2, y + 6, fill=(245, 215, 160), hl=acc)
+    return dict(base=base, layers=[(L, 0, "fade"), (T, 0, "up")], acc=acc)
+
+def st_story(v, sc, i, n):
+    acc = tuple(v.get("accent", (232, 190, 110)))
+    img = grade(photo(sc["photo"]), tuple(v.get("tint", (255, 170, 90))), 0.14)
+    mode = sc.get("kb", ["in", "left", "out", "right"][i % 4]); BAR = 240
+    bars = Image.new("RGBA", (W, H)); bd = ImageDraw.Draw(bars)
+    bd.rectangle((0, 0, W, BAR), fill=(0, 0, 0, 255)); bd.rectangle((0, H - BAR, W, H), fill=(0, 0, 0, 255))
+    vig = vgrad(H - BAR - 600, H - BAR, 0, 0.75)
+    def base(p):
+        b = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+        b.paste(kb(img, W, H - 2 * BAR, p, mode, 0.10), (0, BAR)); b.alpha_composite(vig); b.alpha_composite(bars); return b
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    lab = f"{v.get('chapter', 'KAHANI')}  •  {i + 1}/{n}"
+    d.text((W / 2, 130), " ".join(lab), font=fnt("crimson_sb", 34), fill=acc, anchor="mm")
+    d.text((W / 2, H - 120), "Hamza Ameer", font=fnt("crimson_b", 44), fill=(235, 235, 235), anchor="mm")
+    credit(d, sc["photo"], y=H - BAR - 50)
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    big = i == 0
+    f, ls = fit(td, sc["title"], "crimson_b", 96 if big else 74, W - 140, 4)
+    hh = block_h(ls, f); y = H - BAR - 160 - hh
+    if not big:
+        td.rounded_rectangle((50, y - 24, W - 50, y + hh + 24), 18, fill=(0, 0, 0, 150))
+    draw_rich(td, ls, f, W / 2, y, fill=(255, 255, 255), hl=acc, stroke=2 if big else 0)
+    if sc.get("sub"):
+        sf_, sl = fit(td, sc["sub"], "crimson_sb", 44, W - 160, 2)
+        draw_rich(td, sl, sf_, W / 2, BAR + 40, fill=(255, 245, 225), hl=acc, stroke=2)
+    return dict(base=base, layers=[(L, 0, "fade"), (T, 0.15, "fade")], acc=acc)
+
+def st_quiz(v, sc, i, n):
+    acc = tuple(v.get("accent", (255, 214, 0))); bg1, bg2 = (40, 10, 80), (90, 20, 140)
+    yy = np.linspace(0, 1, H)[:, None, None]; xx = np.linspace(-1, 1, W)[None, :, None]
+    t = np.clip(np.sqrt(xx ** 2 + ((yy - 0.45) * 1.8) ** 2), 0, 1)
+    arr = np.array(bg2) * (1 - t) + np.array(bg1) * t
+    B = Image.fromarray(arr.astype(np.uint8)); bd = ImageDraw.Draw(B, "RGBA")
+    rnd = random.Random(i + 3)
+    for _ in range(26):
+        x, y = rnd.randint(0, W), rnd.randint(0, H); c = rnd.choice([acc, (0, 220, 255), (255, 90, 160)])
+        bd.rounded_rectangle((x, y, x + 18, y + 8), 3, fill=c + (110,))
+    qo = Image.new("RGBA", (W, H)); qd = ImageDraw.Draw(qo)
+    for k in range(5):
+        qd.text((rnd.choice([rnd.randint(60, 200), rnd.randint(W - 200, W - 60)]), rnd.randint(300, H - 200)), "?", font=fnt("fira_black", rnd.randint(140, 280)), fill=(255, 255, 255, 22), anchor="mm")
+    B = Image.alpha_composite(B.convert("RGBA"), qo).convert("RGB")
+    kind = sc.get("kind", "clue"); img = photo(sc["photo"]); dur = sc.get("_dur", 3)
+    cw, ch = 900, 520; m = rounded_mask(cw, ch, 36)
+    hold = sc.get("hold", 0)
+    def base(p):
+        b = B.copy()
+        if kind == "timer":
+            el = p * dur; left = max(0.0, hold - max(0, el - (dur - hold - 0.5)))
+            num = max(1, math.ceil(left)) if left > 0 else 0
+            cx, cy, r = W / 2, 980, 260
+            dd = ImageDraw.Draw(b, "RGBA")
+            dd.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(255, 255, 255, 60), width=28)
+            frac = (left % 1) if left > 0 else 0
+            dd.arc((cx - r, cy - r, cx + r, cy + r), -90, -90 + 360 * frac, fill=acc + (255,), width=28)
+            dd.text((cx, cy), str(num) if num else "?", font=fnt("fira_black", 300), fill=(255, 255, 255), anchor="mm")
         else:
-            if hold is None:
-                fr = bg.copy(); fr.alpha_composite(fg); hold = np.array(fr.convert("RGB"))
-            arr = hold.copy()
-        # progress bar
-        prog = (t_start + f / FPS) / total
-        arr[H - 22:H, :] = (arr[H - 22:H, :] * 0.4).astype(np.uint8)
-        arr[H - 22:H, :int(W * prog)] = acc
-        p.stdin.write(arr.tobytes())
-    p.stdin.close(); p.wait()
-    assert p.returncode == 0
-    os.rename(tmp, out)
+            b.paste(kb(img, cw, ch, p, "in", 0.08), (90, 560), m)
+        return b.convert("RGBA")
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    pill(d, v["category"], fnt("fira_xb", 34), W / 2, 100, acc + (255,), bg1)
+    d.text((W / 2, 230), "HAMZA AMEER QUIZ", font=fnt("fira_xb", 34), fill=(255, 255, 255, 200), anchor="mm")
+    if kind != "timer": credit(d, sc["photo"], y=1090, x=104)
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    if kind == "clue" and sc.get("badge"):
+        pill(td, f"CLUE {sc['badge']}", fnt("fira_black", 44), W / 2, 460, (0, 220, 255, 255), bg1)
+    if kind == "answer":
+        pill(td, "JAWAB", fnt("fira_black", 48), W / 2, 450, (60, 220, 120, 255), bg1)
+    f, ls = fit(td, sc["title"], "fira_black", 84, W - 140, 3)
+    ty = 1150 if kind != "timer" else 1330
+    y = draw_rich(td, ls, f, W / 2, ty, hl=acc)
+    if sc.get("sub"):
+        sf_, sl = fit(td, sc["sub"], "fira_sb", 46, W - 160, 3)
+        draw_rich(td, sl, sf_, W / 2, y + 20, fill=(230, 220, 255), hl=acc)
+    return dict(base=base, layers=[(L, 0, "fade"), (T, 0, "pop")], acc=acc)
 
-def music(total, sr, seed):
-    t = np.arange(int(total * sr)) / sr
-    chords = [[220, 277.2, 329.6], [196, 246.9, 293.7], [174.6, 220, 261.6], [196, 246.9, 311.1]]
-    out = np.zeros_like(t)
-    seg = 4.0
-    for i, ch in enumerate(chords * int(total // (seg * 4) + 2)):
-        s, e = int(i * seg * sr), int((i + 1) * seg * sr)
-        if s >= len(t): break
-        tt = t[s:e]; env = np.sin(np.pi * (tt - tt[0]) / seg) ** 0.8
-        for fq in ch:
-            out[s:e] += env * (np.sin(2 * np.pi * fq * tt) + 0.3 * np.sin(2 * np.pi * fq * 2 * tt)) / 3
-    beat = (np.sin(2 * np.pi * t * 2) > 0.995) * 0  # placeholder no beat
-    out = out / np.max(np.abs(out)) * 0.08
-    fade = np.minimum(1, np.minimum(t / 1.0, (total - t) / 1.5))
-    return out * fade
+STYLES = dict(fullbleed=st_fullbleed, split=st_split, countdown=st_countdown, chat=st_chat, mythfact=st_mythfact,
+              polaroid=st_polaroid, map=st_map, story=st_story, quiz=st_quiz)
+
+# ---------------------------------------------------------------- animation & render
+def ease(t): return 1 - (1 - t) ** 3
+def ease_back(t):
+    c1 = 1.70158; c3 = c1 + 1; return 1 + c3 * (t - 1) ** 3 + c1 * (t - 1) ** 2
+
+ANIM_F = 13
+def apply_anim(layer, k, anim):
+    if k >= 1: return layer, (0, 0)
+    a = np.asarray(layer).copy(); a[..., 3] = (a[..., 3] * min(1, k * 1.3)).astype(np.uint8)
+    lay = Image.fromarray(a, "RGBA")
+    if anim == "up": return lay, (0, int((1 - ease(k)) * 110))
+    if anim == "left": return lay, (int(-(1 - ease(k)) * 260), 0)
+    if anim == "drop": return lay, (0, int(-(1 - ease_back(k)) * 220))
+    if anim == "pop":
+        s = 0.82 + 0.18 * ease_back(k)
+        sm = lay.resize((int(W * s), int(H * s)), Image.BILINEAR)
+        return sm, (int((W - sm.width) / 2), int((H - sm.height) / 2))
+    return lay, (0, 0)
+
+def transition(prev, cur, k, kind):
+    if kind == "slide":
+        off = int(W * ease(k))
+        if off <= 0: return prev
+        if off >= W: return cur
+        return np.concatenate([prev[:, off:], cur[:, W - off:]], axis=1)
+    if kind == "wipe":
+        x = int(W * ease(k)); out = prev.copy(); out[:, :x] = cur[:, :x]; return out
+    if kind == "flash":
+        if k < 0.5: return np.clip(prev.astype(np.int16) + int(400 * k), 0, 255).astype(np.uint8)
+        return np.clip(cur.astype(np.int16) + int(400 * (1 - k)), 0, 255).astype(np.uint8)
+    if kind == "zoom":
+        s = 1 + 0.25 * (1 - ease(k)); im = Image.fromarray(cur)
+        cw, ch = int(W / s), int(H / s); x0, y0 = (W - cw) // 2, (H - ch) // 2
+        z = np.asarray(im.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch)))
+        return (prev * (1 - k) + z * k).astype(np.uint8)
+    return (prev * (1 - k) + cur * k).astype(np.uint8)
+
+STYLE_TRANS = dict(fullbleed="zoom", split="slide", countdown="flash", chat="fade", mythfact="wipe",
+                   polaroid="slide", map="fade", story="fade", quiz="flash")
+
+def render_video(v, durs, out):
+    style = STYLES[v["style"]]; n = len(v["scenes"]); total = sum(durs)
+    trans = v.get("transition", STYLE_TRANS[v["style"]]); TF = 9
+    p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+                          "-i", "-", "-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+    prev_last = None; t0 = 0
+    for i, sc in enumerate(v["scenes"]):
+        sc["_dur"] = durs[i]
+        S = style(v, sc, i, n); acc = S["acc"]
+        nf = int(round(durs[i] * FPS))
+        for f in range(nf):
+            t = f / FPS; fr = S["base"](f / max(1, nf - 1))
+            for lay, ts, anim in S["layers"]:
+                k = (t - ts) * FPS / ANIM_F
+                if k <= 0: continue
+                im, off = apply_anim(lay, k, anim)
+                fr.alpha_composite(im, (max(0, off[0]), max(0, off[1]))) if off[0] >= 0 and off[1] >= 0 else fr.alpha_composite(
+                    im.crop((max(0, -off[0]), max(0, -off[1]), W, H)), (max(0, off[0]), max(0, off[1])))
+            arr = np.asarray(fr.convert("RGB")).copy()
+            if prev_last is not None and f < TF:
+                arr = transition(prev_last, arr, (f + 1) / (TF + 1), trans)
+            if v["style"] != "story":
+                prog = (t0 + t) / total
+                arr[H - 12:H] = (arr[H - 12:H] * 0.35).astype(np.uint8); arr[H - 12:H, :int(W * prog)] = acc
+            p.stdin.write(arr.tobytes())
+            if f == nf - 1: prev_last = arr
+        t0 += durs[i]
+    p.stdin.close(); p.wait(); assert p.returncode == 0
+
+# ---------------------------------------------------------------- voice & music
+def trim(s, sr, thr=0.012, keep=0.03):
+    idx = np.where(np.abs(s) > thr * max(1e-6, np.max(np.abs(s))) * 4)[0]
+    if len(idx) == 0: return s
+    a = max(0, idx[0] - int(keep * sr)); b = min(len(s), idx[-1] + int(keep * sr * 2)); return s[a:b]
+
+def split_tts(text):
+    sents = [x.strip() for x in re.split(r"(?<=[।?!\.])\s+", text.strip()) if x.strip()]
+    return [[c.strip() for c in re.split(r"(?<=,)\s*", s) if c.strip()] for s in sents]
+
+def tts_clip(k, text, speed, sr_out=[24000]):
+    s, sr = k.create(text, voice="hm_omega", speed=speed, lang="hi"); sr_out[0] = sr
+    s = trim(np.asarray(s, np.float32), sr); d = len(s) / sr; nch = len(text)
+    if d > 0.16 * nch + 1.5 or d < 0.025 * nch:  # broken clip -> regenerate once
+        s2, sr = k.create(text, voice="hm_omega", speed=speed + 0.02, lang="hi"); s2 = trim(np.asarray(s2, np.float32), sr)
+        if abs(len(s2) / sr - 0.07 * nch) < abs(d - 0.07 * nch): s = s2
+    return s, sr
+
+def scene_audio(k, sc, speed, first):
+    sr = 24000; parts = [np.zeros(int((0.05 if first else 0.15) * sr), np.float32)]
+    sents = split_tts(sc["tts"]); starts = []
+    for si, chunks in enumerate(sents):
+        starts.append(sum(len(x) for x in parts) / sr)
+        for ci, c in enumerate(chunks):
+            s, sr = tts_clip(k, c, speed); parts.append(s)
+            if ci < len(chunks) - 1: parts.append(np.zeros(int(0.22 * sr), np.float32))
+        if si < len(sents) - 1: parts.append(np.zeros(int(0.4 * sr), np.float32))
+    parts.append(np.zeros(int((0.5 + sc.get("hold", 0)) * sr), np.float32))
+    sc["_sent_t"] = starts
+    a = np.concatenate(parts); d = math.ceil(len(a) / sr * FPS) / FPS
+    return np.pad(a, (0, int(round(d * sr)) - len(a))), d, sr
+
+MOODS = {
+    "chill": dict(bpm=88, prog=[[220, 261.6, 329.6], [174.6, 220, 261.6], [196, 246.9, 293.7], [164.8, 207.7, 246.9]], inst="pad", drums=False),
+    "upbeat": dict(bpm=112, prog=[[261.6, 329.6, 392], [220, 261.6, 329.6], [174.6, 220, 261.6], [196, 246.9, 293.7]], inst="pluck", drums=True),
+    "cinematic": dict(bpm=70, prog=[[146.8, 220, 293.7], [116.5, 174.6, 233.1], [130.8, 196, 261.6], [110, 164.8, 220]], inst="pad", drums=False, bell=True),
+    "playful": dict(bpm=120, prog=[[261.6, 329.6, 392], [293.7, 349.2, 440], [329.6, 392, 493.9], [293.7, 349.2, 440]], inst="marimba", drums=True),
+    "tense": dict(bpm=100, prog=[[110, 130.8, 164.8], [103.8, 130.8, 155.6], [110, 130.8, 164.8], [98, 116.5, 146.8]], inst="pulse", drums=False, tick=True),
+    "warm": dict(bpm=96, prog=[[196, 246.9, 293.7], [164.8, 196, 246.9], [130.8, 164.8, 196], [146.8, 185, 220]], inst="piano", drums=False),
+}
+def music(total, sr, mood, seed=0):
+    M = MOODS.get(mood, MOODS["chill"]); n = int(total * sr); t = np.arange(n) / sr; out = np.zeros(n)
+    beat = 60 / M["bpm"]; bar = beat * 4; rnd = np.random.default_rng(seed)
+    prog = M["prog"][seed % 4:] + M["prog"][:seed % 4]
+    nb = int(total / bar) + 2
+    for b in range(nb):
+        ch = prog[b % 4]; s0 = b * bar
+        s, e = int(s0 * sr), min(n, int((s0 + bar) * sr))
+        if s >= n: break
+        tt = t[s:e] - s0
+        env = np.minimum(1, tt / 0.4) * np.minimum(1, (bar - tt) / 0.4)
+        out[s:e] += sum(np.sin(2 * np.pi * f / 2 * tt) for f in ch) * env * (0.35 if M["inst"] != "pad" else 0.6) / 3
+        for q in range(8 if M["inst"] in ("pluck", "marimba") else 4):
+            ts = s0 + q * beat / (2 if M["inst"] in ("pluck", "marimba") else 1)
+            a = int(ts * sr); L = int(0.6 * sr)
+            if a >= n: break
+            seg = np.arange(min(L, n - a)) / sr; f = ch[(q * 2) % 3] * (2 if M["inst"] == "marimba" else 1)
+            if M["inst"] == "pluck": w = np.sin(2 * np.pi * f * seg) * np.exp(-seg * 9)
+            elif M["inst"] == "marimba": w = (np.sin(2 * np.pi * f * seg) + 0.4 * np.sin(2 * np.pi * f * 4 * seg) * np.exp(-seg * 30)) * np.exp(-seg * 12)
+            elif M["inst"] == "piano": w = (np.sin(2 * np.pi * f * seg) + 0.5 * np.sin(4 * np.pi * f * seg) + 0.2 * np.sin(6 * np.pi * f * seg)) * np.exp(-seg * 4) * 0.6
+            elif M["inst"] == "pulse": w = np.sin(2 * np.pi * f * seg) * np.exp(-seg * 14) * 0.8
+            else: w = np.sin(2 * np.pi * f * 2 * seg) * np.exp(-seg * 3) * 0.25
+            out[a:a + len(seg)] += w * 0.5
+        if M.get("drums"):
+            for q in range(4):
+                a = int((s0 + q * beat) * sr)
+                if a >= n: break
+                seg = np.arange(min(int(0.25 * sr), n - a)) / sr
+                out[a:a + len(seg)] += np.sin(2 * np.pi * (50 + 60 * np.exp(-seg * 30)) * seg) * np.exp(-seg * 18) * 0.7
+                h = int((s0 + q * beat + beat / 2) * sr)
+                if h < n:
+                    L = min(int(0.05 * sr), n - h); out[h:h + L] += rnd.normal(0, 0.12, L) * np.exp(-np.arange(L) / sr * 80)
+        if M.get("tick"):
+            for q in range(8):
+                a = int((s0 + q * beat / 2) * sr)
+                if a >= n: break
+                L = min(int(0.02 * sr), n - a); out[a:a + L] += np.sin(2 * np.pi * 2000 * np.arange(L) / sr) * 0.25 * np.exp(-np.arange(L) / sr * 200)
+        if M.get("bell") and b % 2 == 0:
+            a = s; seg = np.arange(min(int(2.5 * sr), n - a)) / sr
+            out[a:a + len(seg)] += np.sin(2 * np.pi * ch[2] * 2 * seg) * np.exp(-seg * 1.5) * 0.3
+    fade = np.minimum(1, np.minimum(t / 1.0, (total - t) / 1.5)); out *= np.clip(fade, 0, 1)
+    return (out / (np.max(np.abs(out)) + 1e-9)).astype(np.float32)
+
+VOICE_FX = ("aresample=48000,highpass=f=80,lowpass=f=12000,equalizer=f=200:t=q:w=1:g=2,equalizer=f=3200:t=q:w=1.2:g=3,"
+            "deesser=i=0.4,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,aecho=0.8:0.85:20:0.08,"
+            "loudnorm=I=-14:TP=-1.5:LRA=7")
+
+def build_audio(k, v, wd):
+    auds, durs = [], []; speed = v.get("speed", 0.95)
+    for i, sc in enumerate(v["scenes"]):
+        a, d, sr = scene_audio(k, sc, speed, i == 0); auds.append(a); durs.append(d)
+    voice = np.concatenate(auds); sf.write(f"{wd}/voice_raw.wav", voice, 24000)
+    total = len(voice) / 24000
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{wd}/voice_raw.wav", "-af", VOICE_FX, "-ar", "48000", "-ac", "1",
+                    f"{wd}/voice48.wav"], check=True)
+    vo, _ = sf.read(f"{wd}/voice48.wav"); vo = vo[:int(total * 48000)]
+    if len(vo) < int(total * 48000): vo = np.pad(vo, (0, int(total * 48000) - len(vo)))
+    sf.write(f"{wd}/voice48.wav", vo, 48000)
+    act = vo[np.abs(vo) > 0.02]; vr = np.sqrt(np.mean(act ** 2)) if len(act) else 0.1
+    m = music(total, 48000, v.get("mood", "chill"), hash(v["id"]) % 4)
+    mr = np.sqrt(np.mean(m ** 2)) + 1e-9; m = m * (vr * 10 ** (-20 / 20) / mr)
+    sf.write(f"{wd}/music.wav", m, 48000)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{wd}/voice48.wav", "-i", f"{wd}/music.wav", "-filter_complex",
+                    "[1:a][0:a]sidechaincompress=threshold=0.02:ratio=6:attack=15:release=300[md];"
+                    "[0:a][md]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.89[o]", "-map", "[o]", "-ar", "48000",
+                    f"{wd}/mix.wav"], check=True)
+    return durs
 
 def main(which):
     from kokoro_onnx import Kokoro
@@ -140,36 +695,107 @@ def main(which):
     os.makedirs("out", exist_ok=True)
     for v in VIDEOS:
         if which and v["id"] not in which: continue
+        if "style" not in v:
+            legacy_one(k, v); continue
         wd = f"build/{v['id']}"; os.makedirs(wd, exist_ok=True)
-        auds, durs, sr = [], [], 24000
-        for sc in v["scenes"]:
-            s, sr = k.create(sc["tts"], voice="hm_omega", speed=1.05, lang="hi")
-            s = np.concatenate([np.zeros(int(0.15 * sr)), s, np.zeros(int(0.3 * sr))])
-            d = len(s) / sr; d = math.ceil(d * FPS) / FPS
-            s = np.pad(s, (0, int(d * sr) - len(s)))
-            auds.append(s); durs.append(d)
-        total = sum(durs)
-        voice = np.concatenate(auds)
-        mix = voice * 0.95 + np.pad(m:=music(len(voice) / sr, sr, 0), (0, max(0, len(voice)-len(m))))[:len(voice)]
-        sf.write(f"{wd}/audio.wav", mix, sr)
-        t0 = 0; files = []
-        for i, sc in enumerate(v["scenes"]):
-            out = f"{wd}/s{i}.mp4"
-            render_scene(v, sc, i, len(v["scenes"]), durs[i], t0, total, out)
-            files.append(out); t0 += durs[i]
-        with open(f"{wd}/list.txt", "w") as fh:
-            fh.writelines(f"file '{os.path.abspath(x)}'\n" for x in files)
+        durs = build_audio(k, v, wd)
+        render_video(v, durs, f"{wd}/video.mp4")
         final = f"out/{v['id']}.mp4"
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{wd}/list.txt", "-i", f"{wd}/audio.wav",
-                        "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", final[:-4] + ".tmp.mp4"], check=True)
-        os.rename(final[:-4] + ".tmp.mp4", final)
-        print(v["id"], round(total, 1), "s")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{wd}/video.mp4", "-i", f"{wd}/mix.wav", "-map", "0:v", "-map", "1:a",
+                        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", final], check=True)
+        print(v["id"], v["style"], round(sum(durs), 1), "s", [round(x, 1) for x in durs], flush=True)
+
+def preview(which):
+    os.makedirs("prev", exist_ok=True)
+    for v in VIDEOS:
+        if "style" not in v or (which and v["id"] not in which): continue
+        n = len(v["scenes"])
+        for i, sc in enumerate(v["scenes"]):
+            sc.setdefault("_dur", 3.0)
+            S = STYLES[v["style"]](v, sc, i, n); fr = S["base"](0.5)
+            for lay, ts, anim in S["layers"]: fr.alpha_composite(lay)
+            fr.convert("RGB").resize((W // 3, H // 3)).save(f"prev/{v['id']}_{i}.jpg", quality=80)
+
+# ---------------------------------------------------------------- legacy "classic" template (videos without "style")
+def background(c1, c2, acc, seed):
+    y = np.linspace(0, 1, H)[:, None, None]; x = np.linspace(0, 1, W)[None, :, None]
+    t = np.clip(0.75 * y + 0.25 * x, 0, 1)
+    img = Image.fromarray((np.array(c1) * (1 - t) + np.array(c2) * t).astype(np.uint8)).convert("RGBA")
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov); rnd = random.Random(seed)
+    for _ in range(7):
+        r = rnd.randint(120, 380); cx = rnd.randint(-100, W + 100); cy = rnd.randint(0, H)
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=acc + (rnd.randint(18, 40),))
+    img = Image.alpha_composite(img, ov.filter(ImageFilter.GaussianBlur(60))); g = ImageDraw.Draw(img)
+    for i in range(0, W, 90):
+        for j in range(0, H, 90): g.ellipse((i - 2, j - 2, i + 2, j + 2), fill=(255, 255, 255, 18))
+    return img
+
+def wrap_center(d, text, f, cy, fill, maxw, spacing=12, stroke=0):
+    lines = []
+    for para in text.split("\n"):
+        cur = ""
+        for w in para.split():
+            t = (cur + " " + w).strip()
+            if d.textlength(t, font=f) <= maxw: cur = t
+            else: lines.append(cur); cur = w
+        lines.append(cur)
+    lh = f.size + spacing; y0 = cy - lh * len(lines) / 2
+    for i, l in enumerate(lines):
+        d.text((W / 2, y0 + i * lh + lh / 2), l, font=f, fill=fill, anchor="mm", stroke_width=stroke, stroke_fill=(0, 0, 0))
+    return y0, y0 + lh * len(lines)
+
+def legacy_layers(v, sc, idx, n):
+    c1, c2, acc = v["colors"]; bg = background(c1, c2, acc, hash(v["id"]) % 1000 + idx); d = ImageDraw.Draw(bg)
+    d.text((W / 2, 150), "HAMZA AMEER", font=font("Poppins-Bold.ttf", 44), fill=(255, 255, 255, 235), anchor="mm")
+    cf = font("Poppins-Bold.ttf", 34); tw = d.textlength(v["category"], font=cf)
+    d.rounded_rectangle((W / 2 - tw / 2 - 30, 200, W / 2 + tw / 2 + 30, 262), 31, fill=acc + (255,))
+    d.text((W / 2, 231), v["category"], font=cf, fill=c1, anchor="mm")
+    fg = Image.new("RGBA", (W, H), (0, 0, 0, 0)); fd = ImageDraw.Draw(fg); ecy = 690
+    fd.ellipse((W / 2 - 250, ecy - 250, W / 2 + 250, ecy + 250), fill=(255, 255, 255, 28), outline=acc + (200,), width=6)
+    e = emoji_img(sc["emoji"], 300); fg.alpha_composite(e, (int(W / 2 - e.width / 2), int(ecy - e.height / 2)))
+    if sc.get("badge"):
+        bx, by = W / 2 + 190, ecy - 200
+        fd.ellipse((bx - 75, by - 75, bx + 75, by + 75), fill=acc + (255,), outline=(255, 255, 255), width=6)
+        fd.text((bx, by + 4), sc["badge"], font=font("Poppins-Bold.ttf", 90), fill=c1, anchor="mm")
+    top, bot = wrap_center(fd, sc["title"], font("Poppins-Bold.ttf", 98), 1170, (255, 255, 255), W - 120, 8, stroke=3)
+    sf_ = font("Poppins-Medium.ttf", 46); sy = bot + 95; long_ = fd.textlength(sc["sub"], font=sf_) > W - 170
+    stw = min(W - 100, fd.textlength(sc["sub"], font=sf_) + 70)
+    fd.rounded_rectangle((W / 2 - stw / 2, sy - 50, W / 2 + stw / 2, sy + 50 + (55 if long_ else 0)), 26, fill=(0, 0, 0, 120))
+    wrap_center(fd, sc["sub"], sf_, sy + (27 if long_ else 0), acc + (255,), W - 170, 8)
+    dd = ImageDraw.Draw(bg)
+    for i in range(n):
+        x = W / 2 + (i - (n - 1) / 2) * 50
+        dd.ellipse((x - 10, 1690, x + 10, 1710), fill=(acc + (255,)) if i <= idx else (255, 255, 255, 70))
+    return bg, fg, acc
+
+def legacy_one(k, v):
+    wd = f"build/{v['id']}"; os.makedirs(wd, exist_ok=True); files = []; durs = []; auds = []; sr = 24000
+    for sc in v["scenes"]:
+        s, sr = k.create(sc["tts"], voice="hm_omega", speed=1.05, lang="hi")
+        s = np.concatenate([np.zeros(int(0.15 * sr)), s, np.zeros(int(0.3 * sr))]); d = math.ceil(len(s) / sr * FPS) / FPS
+        auds.append(np.pad(s, (0, int(d * sr) - len(s)))); durs.append(d)
+    total = sum(durs); voice = np.concatenate(auds)
+    m = music(len(voice) / sr, sr, "chill") * 0.08; sf.write(f"{wd}/audio.wav", voice * 0.95 + m[:len(voice)], sr)
+    t0 = 0
+    for i, sc in enumerate(v["scenes"]):
+        bg, fg, acc = legacy_layers(v, sc, i, len(v["scenes"])); nf = int(round(durs[i] * FPS)); out = f"{wd}/s{i}.mp4"
+        p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                              "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+        hold = None
+        for f in range(nf):
+            if f < 12:
+                kk = ease((f + 1) / 12); fr = bg.copy(); a = np.array(fg); a[..., 3] = (a[..., 3] * kk).astype(np.uint8)
+                fr.alpha_composite(Image.fromarray(a), (0, int((1 - kk) * 120))); arr = np.array(fr.convert("RGB"))
+            else:
+                if hold is None: fr = bg.copy(); fr.alpha_composite(fg); hold = np.array(fr.convert("RGB"))
+                arr = hold.copy()
+            prog = (t0 + f / FPS) / total; arr[H - 22:H] = (arr[H - 22:H] * 0.4).astype(np.uint8); arr[H - 22:H, :int(W * prog)] = acc
+            p.stdin.write(arr.tobytes())
+        p.stdin.close(); p.wait(); files.append(out); t0 += durs[i]
+    with open(f"{wd}/list.txt", "w") as fh: fh.writelines(f"file '{os.path.abspath(x)}'\n" for x in files)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{wd}/list.txt", "-i", f"{wd}/audio.wav",
+                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", f"out/{v['id']}.mp4"], check=True)
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["preview"]:
-        for vi, si in [(0, 3), (1, 4), (2, 0)]:
-            v = VIDEOS[vi]; sc = v["scenes"][si]
-            bg, fg, _ = layers(v, sc, si, len(v["scenes"])); bg.alpha_composite(fg)
-            bg.convert("RGB").save(f"prev_{vi}.jpg", quality=85)
-    else:
-        main(sys.argv[1:])
+    if sys.argv[1:2] == ["preview"]: preview(sys.argv[2:])
+    else: main(sys.argv[1:])

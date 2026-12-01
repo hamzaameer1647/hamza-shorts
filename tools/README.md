@@ -7,3 +7,10 @@
 3. Write a new `content.py` (same structure: 3 videos x 6 scenes; `tts` in Devanagari Hindi-Urdu, on-screen text in Roman Urdu; voice hm_omega, lang "hi").
 4. Run `python3 make.py` next to `content.py` and `models/` -> outputs in `out/`.
 5. Copy outputs into `videos/YYYY-MM-DD/`, add topics to `topics.md`, commit and push.
+
+## v2 (2026-12-01): photo styles
+- `make.py` now has 9 photo styles (fullbleed, split, countdown, chat, mythfact, polaroid, map, story, quiz) + the old classic template for videos without a "style" key.
+- Put Wikimedia Commons photos in `photos/` next to make.py; set `CREDITS` (filename -> "Photo: author / license") in content.py.
+- Voice: sentence-by-sentence Kokoro hm_omega (speed 0.95), trimmed clips, pauses, ffmpeg voice polish chain, music mood per video with sidechain ducking, AAC 192k 48 kHz.
+- `python3 make.py preview` writes still previews of every scene to prev/.
+- Render the 10 videos in 2 parallel processes (`nohup`), ~1 min per video.
