@@ -42,3 +42,6 @@
 - 10 Kamai | Voice-over ka kaam (sawal-jawab) | polaroid (blue paper) | Q&A | statement "sirf awaaz se online kaam"
 - Styles now in tools/make.py: classic, fullbleed, split, countdown, chat, mythfact, polaroid, map, story, quiz (9 photo styles).
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
+
+## AI Tools series counter
+- "30 Din 30 AI Tools" series (slot 7, from plans/keywords.md): not started yet. Next slot-7 video = Day 1 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
