@@ -44,4 +44,9 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 7, from plans/keywords.md): not started yet. Next slot-7 video = Day 1 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 7, from plans/keywords.md): Day 1 = NotebookLM (1 Dec evening). Next slot-7 video = Day 2 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+
+## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
+- 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
+- 11 AI | AI se 7 din ka study plan + self-test (students) | chat (yellow) | step-by-step
+- 12 Career | LinkedIn profile AI se (headline before/after, About, skills, sirf sach) | split (blue) | before/after + steps
