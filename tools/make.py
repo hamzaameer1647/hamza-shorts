@@ -591,11 +591,37 @@ def split_tts(text):
     sents = [x.strip() for x in re.split(r"(?<=[।?!\.])\s+", text.strip()) if x.strip()]
     return [[c.strip() for c in re.split(r"(?<=,)\s*", s) if c.strip()] for s in sents]
 
+# Pronunciation fix: English/brand words written in Devanagari are spoken with English (en-us) phonemes.
+# In tts you can also write [English words] in brackets directly.
+LEXICON = {
+    "चैट जी पी टी": "[ChatGPT]", "ओपन ए आई": "[OpenAI]", "जी पी टी": "[GPT]", "ए आई": "[AI]", "एआई": "[AI]",
+    "चैटबॉट": "[chatbot]", "एक्सेल": "[Excel]", "को-पायलट": "[Copilot]", "कोपायलट": "[Copilot]",
+    "यूट्यूबर्स": "[YouTubers]", "यूट्यूब": "[YouTube]", "कैनवा": "[Canva]", "टेम्पलेट्स": "[templates]", "टेम्पलेट": "[template]",
+    "गूगल डॉक्स": "[Google Docs]", "गूगल": "[Google]", "जी बोर्ड": "[Gboard]", "पिक्सवर्स": "[PixVerse]", "क्लिंग": "[Kling]",
+    "पी डी एफ़": "[PDF]", "पी डी एफ": "[PDF]", "सी वी": "[CV]", "लिंक्डइन": "[LinkedIn]", "जेमिनी": "[Gemini]",
+    "फ़्रीलांसिंग": "[freelancing]", "वॉटरमार्क": "[watermark]", "मेगापिक्सल": "[megapixel]",
+}
+_LEX = sorted(LEXICON.items(), key=lambda kv: -len(kv[0]))
+
+def to_phonemes(k, text):
+    for a, b in _LEX: text = text.replace(a, b)
+    if "[" not in text: return None
+    out = []
+    for part in re.split(r"(\[[^\]]+\])", text):
+        if not part.strip(): continue
+        out.append(k.tokenizer.phonemize(part[1:-1], "en-us") if part.startswith("[") else k.tokenizer.phonemize(part, "hi"))
+    return " ".join(out)
+
+def _create(k, text, speed):
+    ph = to_phonemes(k, text)
+    if ph: return k.create(ph, voice="hm_omega", speed=speed, is_phonemes=True)
+    return k.create(text, voice="hm_omega", speed=speed, lang="hi")
+
 def tts_clip(k, text, speed, sr_out=[24000]):
-    s, sr = k.create(text, voice="hm_omega", speed=speed, lang="hi"); sr_out[0] = sr
+    s, sr = _create(k, text, speed); sr_out[0] = sr
     s = trim(np.asarray(s, np.float32), sr); d = len(s) / sr; nch = len(text)
     if d > 0.16 * nch + 1.5 or d < 0.025 * nch:  # broken clip -> regenerate once
-        s2, sr = k.create(text, voice="hm_omega", speed=speed + 0.02, lang="hi"); s2 = trim(np.asarray(s2, np.float32), sr)
+        s2, sr = _create(k, text, speed + 0.02); s2 = trim(np.asarray(s2, np.float32), sr)
         if abs(len(s2) / sr - 0.07 * nch) < abs(d - 0.07 * nch): s = s2
     return s, sr
 

@@ -20,3 +20,7 @@
 - YouTube descriptions must not contain `<` or `>` (use →).
 - If the Publish button stays disabled ("Saving..."), take a screenshot + wait ~8 s (the hidden pane is throttled), then click #done-button again.
 - Video metadata for each day is in videos/<date>/youtube_meta.json (JS can fetch it from the raw URL).
+
+## Pronunciation (2026-12-01)
+- Voice stays hm_omega, speed 0.95, same pauses and audio chain (Hamza chose this).
+- `LEXICON` in make.py: English/brand words written in Devanagari (ए आई, एक्सेल, चैट जी पी टी, यूट्यूबर्स...) are spoken with English phonemes. In tts you can also write `[English words]` in square brackets. Add new words to LEXICON when they sound wrong.
