@@ -108,8 +108,8 @@ VIDEOS = [
   ]},
  {"id": "06_Business_Home_Bakery", "style": "mythfact", "format": "myth vs fact", "mood": "playful", "category": "BUSINESS IDEA",
   "scenes": [
-   {"photo": P("06_1"), "title": "Ghar se Bakery:\n3 galat-fehmiyan", "sub": "Cupcakes, cookies, cakes — chhoti shuruaat",
-    "tts": "घर से बेकरी शुरू करनी है? पहले ये तीन ग़लतफ़हमियाँ दूर कीजिए।"},
+   {"photo": P("06_1"), "title": "Ghar se Bakery:\n4 galat-fehmiyan", "sub": "Cupcakes, cookies, cakes — chhoti shuruaat",
+    "tts": "घर से बेकरी शुरू करनी है? पहले ये चार ग़लतफ़हमियाँ दूर कीजिए।"},
    {"photo": P("06_2"), "myth": "Pehle *dukaan* chahiye", "fact": "Ghar ke oven se, sirf *order* par shuru",
     "tts": "ग़लतफ़हमी: पहले दुकान चाहिए। हक़ीक़त: शुरुआत घर के अवन से, सिर्फ़ ऑर्डर पर की जा सकती है।"},
    {"photo": P("06_3"), "myth": "Bohat saari cheezein banao", "fact": "Sirf 1-2 cheezein *behtareen* banao",
