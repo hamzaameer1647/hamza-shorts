@@ -27,3 +27,12 @@
 
 ## Country data (Pakistan + India)
 - Preferred: vidIQ `vidiq_channel_analytics` (report audience_geography). If the vidIQ tools are not available in the run, open YouTube Studio Analytics in the built-in browser: https://studio.youtube.com/channel/UCc6-_xURqsfBrxKadj5SkHA/analytics/tab-overview/period-default → "Audience" tab → "Top geographies", and log India's share in topics.md.
+
+## v3 (2026-12-02): quality standard
+- Karaoke captions: add `"captions": True` (and optional `"cap_accent"`) to a video and a `"say"` line to every scene: Roman Urdu with the SAME sentence (. ? !) and comma structure as `tts` (run `python3 content.py` to check). Words are timed from the real TTS chunk timings, 2-3 words on screen, current word in the accent colour, white with black outline, at the style's `cap_y` (~1270-1335).
+- Caption-ready styles (titles move to the top in caption mode): fullbleed, story, polaroid, news. chat/split/countdown/mythfact/map/quiz still need a caption mode before use with captions.
+- New style `news` (trending/tech news): TRENDING tag (`"tag"`), headline, photo card, lower-third `sub`, scrolling `"ticker"` text, whip transition.
+- Scene 0 layers are fully visible on the first frame (hook, no fade-in). `*multi word*` highlight spans work now.
+- SFX (original, numpy): whoosh at scene changes + soft pop when text lands, mixed quietly into the voice track (`"sfx": False` to turn off).
+- Video encode crf 18. Keep each video 30-50 s: check with `python3 adur.py <id>` style audio-only run before rendering (7 scenes at speed 0.95 is usually ~50 s+ -> keep tts lines short).
+- Helpers: `tools/adur.py [ids]` prints scene/total durations from audio only (check 30-50 s before the long render); `tools/qa.py out/*.mp4` writes a 5-frame contact sheet per video to qa/ (red lines = y 250, y 1500, x 930) and prints duration, streams and loudness.

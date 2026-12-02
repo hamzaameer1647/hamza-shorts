@@ -11,6 +11,9 @@ Videos WITH a "style" key use the photo styles below. Styles:
   map        - navy travel map grid, route pins, rounded photo card (travel series)
   story      - cinematic letterbox, colour graded photo, subtitles (mini story)
   quiz       - purple quiz board, clue cards, 3-2-1 countdown ring, answer reveal
+  news       - (2026-12-02) tech-news desk: TRENDING tag, headline, photo card, lower-third strip, scrolling ticker
+Karaoke captions: set "captions": True on a video and give every scene "say" (Roman Urdu, same . ? ! , structure as tts).
+  Caption-ready layouts: fullbleed, story, polaroid, news (others ignore the cap band - add a caption mode before using).
 Scene keys: title, sub, tts, photo, badge, kb, and per style: q/a, myth/fact, cap, place, kind(clue|timer|answer), hold.
 Run: python3 make.py [video_id ...]   (needs content.py, models/, photos/)
 """
@@ -73,8 +76,12 @@ def rich_lines(d, text, f, maxw):
     out = []
     for para in text.split("\n"):
         cur, curw = [], ""
-        for w in para.split():
-            hl = "*" in w
+        inside = False
+        for w in para.split():  # *one or more words* = highlighted span
+            st = w.lstrip('"\'(').startswith("*"); en = w.rstrip('"\'),.?!:').endswith("*")
+            hl = inside or st or en
+            if st and not en: inside = True
+            if en: inside = False
             clean = w.replace("*", "")
             t = (curw + " " + clean).strip()
             if d.textlength(t, font=f) <= maxw or not cur:
@@ -186,6 +193,20 @@ def st_fullbleed(v, sc, i, n):
     pill(d, v["category"], fnt("poppins_b", 32), 60, 110, acc + (255,), (15, 15, 15), align="left")
     brand_tag(d, W - 330, 140)
     T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    if v.get("captions"):  # caption mode: title at top, karaoke captions own the lower-middle band
+        top = vgrad(0, 1000, 0.8, 0.0); bot = vgrad(1050, 1700, 0.0, 0.7)
+        y = 270
+        if sc.get("badge"):
+            td.ellipse((70, y, 180, y + 110), fill=acc + (255,))
+            td.text((125, y + 58), sc["badge"], font=fnt("anton", 76), fill=(15, 15, 15), anchor="mm"); y += 130
+        f, ls = fit(td, sc["title"].upper(), "anton", 120, 830, 3)
+        y = draw_rich(td, ls, f, 75, y, align="left", hl=acc, stroke=4)
+        if sc.get("sub"):
+            sf_, sl = fit(td, sc["sub"], "poppins_m", 46, 790, 2); sh = block_h(sl, sf_)
+            td.rounded_rectangle((60, y + 20, 910, y + 20 + sh + 36), 22, fill=(0, 0, 0, 150))
+            draw_rich(td, sl, sf_, 88, y + 38, align="left", fill=(255, 255, 255), hl=acc)
+        credit(d, sc["photo"])
+        return dict(base=base, layers=[(L, 0, "fade"), (T, 0, "up")], acc=acc, cap_y=1300)
     f, ls = fit(td, sc["title"].upper(), "anton", 132, W - 150, 4)
     th = block_h(ls, f); y = 1330 - th
     if sc.get("badge"):
@@ -363,7 +384,8 @@ def paper(col):
 def st_polaroid(v, sc, i, n):
     acc = tuple(v.get("accent", (255, 120, 80))); ink = (34, 34, 40)
     P = paper(tuple(v.get("paper", (244, 236, 222))))
-    img = photo(sc["photo"]); S = 800; ang = [-4, 3.5, -2.5, 4.5, -3, 2][i % 6]
+    cm = bool(v.get("captions")); img = photo(sc["photo"]); S = 580 if cm else 800; ang = [-4, 3.5, -2.5, 4.5, -3, 2][i % 6]
+    PC = 820 if cm else 1050
     def base(p):
         return P.copy()
     # polaroid
@@ -377,18 +399,25 @@ def st_polaroid(v, sc, i, n):
     ImageDraw.Draw(sh).rectangle((40, 50, pol.width + 40, pol.height + 50), fill=(0, 0, 0, 90))
     sh = sh.filter(ImageFilter.GaussianBlur(16)); sh.alpha_composite(pol, (40, 40))
     sh = sh.rotate(ang, resample=Image.BICUBIC, expand=True)
-    Pl = Image.new("RGBA", (W, H)); Pl.alpha_composite(sh, (int(W / 2 - sh.width / 2), int(1050 - sh.height / 2)))
-    pd = ImageDraw.Draw(Pl)
-    pd.polygon([(W / 2 - 90, 560), (W / 2 + 90, 545), (W / 2 + 95, 600), (W / 2 - 85, 615)], fill=(250, 230, 150, 200))  # tape
+    Pl = Image.new("RGBA", (W, H)); Pl.alpha_composite(sh, (int(W / 2 - sh.width / 2), int(PC - sh.height / 2)))
+    pd = ImageDraw.Draw(Pl); ty = PC - (S + 220) / 2 - 20
+    pd.polygon([(W / 2 - 90, ty), (W / 2 + 90, ty - 15), (W / 2 + 95, ty + 40), (W / 2 - 85, ty + 55)], fill=(250, 230, 150, 200))  # tape
     if sc.get("badge"):
         nt = Image.new("RGBA", (170, 170), (255, 225, 80, 255)); nd = ImageDraw.Draw(nt)
         nd.text((85, 85), sc["badge"], font=fnt("comic_b", 110), fill=ink, anchor="mm")
-        nt = nt.rotate(-8, expand=True, resample=Image.BICUBIC); Pl.alpha_composite(nt, (W - 250, 560))
+        nt = nt.rotate(-8, expand=True, resample=Image.BICUBIC); Pl.alpha_composite(nt, (40, int(ty) - 40) if cm else (W - 250, 560))
     L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
     d.text((W / 2, 1820), "~ Hamza Ameer ~", font=fnt("comic_b", 40), fill=ink, anchor="mm")
     d.text((70, 90), v["category"], font=fnt("bitter_b", 34), fill=acc, anchor="lm")
     credit(d, sc["photo"], y=1730, x=70, fill=(90, 90, 90), shadow=False)
     T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    if cm:
+        f, ls = fit(td, sc["title"], "bitter_b", 70, W - 220, 2)
+        draw_rich(td, ls, f, W / 2 - 20, 250 if len(ls) > 1 else 285, fill=ink, hl=ink, hlbox=acc + (150,))
+        if sc.get("sub"):
+            sf_, sl = fit(td, sc["sub"], "comic_b", 42, 740, 2)
+            draw_rich(td, sl, sf_, W / 2 - 20, 1410, fill=ink, hl=acc)
+        return dict(base=base, layers=[(L, 0, "fade"), (Pl, 0, "drop"), (T, 0.1, "fade")], acc=acc, cap_y=1335)
     f, ls = fit(td, sc["title"], "bitter_b", 80, W - 140, 3)
     y0 = 300 - block_h(ls, f) / 2
     draw_rich(td, ls, f, W / 2, y0, fill=ink, hl=ink, hlbox=acc + (150,))
@@ -450,6 +479,15 @@ def st_story(v, sc, i, n):
     d.text((W / 2, H - 120), "Hamza Ameer", font=fnt("crimson_b", 44), fill=(235, 235, 235), anchor="mm")
     credit(d, sc["photo"], y=H - BAR - 50)
     T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    if v.get("captions"):
+        CX = 475  # keep clear of the right-side YouTube buttons (x > 930)
+        f, ls = fit(td, sc["title"], "crimson_b", 92 if i == 0 else 76, 780, 3); hh = block_h(ls, f); y = BAR + 40
+        td.rounded_rectangle((40, y - 16, 910, y + hh + 16), 18, fill=(0, 0, 0, 150))
+        y = draw_rich(td, ls, f, CX, y, fill=(255, 255, 255), hl=acc)
+        if sc.get("sub"):
+            sf_, sl = fit(td, sc["sub"], "crimson_sb", 46, 780, 2)
+            draw_rich(td, sl, sf_, CX, y + 34, fill=(255, 245, 225), hl=acc, stroke=3)
+        return dict(base=base, layers=[(L, 0, "fade"), (T, 0.1, "fade")], acc=acc, cap_y=1290)
     big = i == 0
     f, ls = fit(td, sc["title"], "crimson_b", 96 if big else 74, W - 140, 4)
     hh = block_h(ls, f); y = H - BAR - 160 - hh
@@ -509,8 +547,117 @@ def st_quiz(v, sc, i, n):
         draw_rich(td, sl, sf_, W / 2, y + 20, fill=(230, 220, 255), hl=acc)
     return dict(base=base, layers=[(L, 0, "fade"), (T, 0, "pop")], acc=acc)
 
+def st_news(v, sc, i, n):
+    """NEWS (new 2026-12-02): tech-news desk for trending topics. Red TRENDING tag + headline on top, photo card with
+    Ken Burns, karaoke captions under the card, lower-third fact strip and a scrolling ticker."""
+    acc = tuple(v.get("accent", (255, 59, 48))); bg = tuple(v.get("panel", (12, 14, 22)))
+    yy = np.linspace(0, 1, H)[:, None, None]
+    B = Image.fromarray(np.broadcast_to((np.array(bg) * (1 - yy * 0.4) + np.array((40, 10, 16)) * yy * 0.4), (H, W, 3)).astype(np.uint8)); bd = ImageDraw.Draw(B, "RGBA")
+    for k in range(0, H, 6): bd.line((0, k, W, k), fill=(255, 255, 255, 6))
+    img = photo(sc["photo"]); mode = sc.get("kb", KB_MODES[i % 5]); cx0, cy0, cw, ch = 60, 560, W - 120, 560
+    bd.rounded_rectangle((cx0 - 8, cy0 - 8, cx0 + cw + 8, cy0 + ch + 8), 34, fill=acc + (255,))
+    m = rounded_mask(cw, ch, 28)
+    tick = v.get("ticker", v["category"]) + "   •   "
+    tf = fnt("inter_b", 34); tw = ImageDraw.Draw(B).textlength(tick, font=tf)
+    def base(p):
+        b = B.copy(); b.paste(kb(img, cw, ch, p, mode, 0.12), (cx0, cy0), m); b = b.convert("RGBA")
+        d2 = ImageDraw.Draw(b); d2.rectangle((0, 1530, W, 1600), fill=(255, 255, 255, 235))
+        d2.rectangle((0, 1530, 170, 1600), fill=acc + (255,)); 
+        off = -((p * sc.get("_dur", 5) * 140 + i * 300) % tw)
+        x = 180 + off
+        while x < W:
+            d2.text((x, 1565), tick, font=tf, fill=(20, 20, 28), anchor="lm"); x += tw
+        d2.rectangle((0, 1530, 170, 1600), fill=acc + (255,)); d2.text((85, 1565), "NEWS", font=fnt("inter_xb", 34), fill=(255, 255, 255), anchor="mm")
+        return b
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    pill(d, "● " + v.get("tag", "TRENDING"), fnt("inter_xb", 32), 60, 150, acc + (255,), (255, 255, 255), align="left", radius=10)
+    d.text((W - 160, 180), "HAMZA AMEER", font=fnt("inter_b", 30), fill=(220, 220, 230), anchor="rm")
+    credit(d, sc["photo"], y=cy0 + ch - 44, x=cx0 + 24)
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    f, ls = fit(td, sc["title"], "inter_xb", 82, 850, 3, 50)
+    hh = block_h(ls, f); y0 = 255 + (280 - hh) / 2
+    draw_rich(td, ls, f, 64, y0, align="left", hl=acc)
+    layers = [(L, 0, "fade"), (T, 0, "left")]
+    if sc.get("sub"):
+        S = Image.new("RGBA", (W, H)); sd = ImageDraw.Draw(S)
+        sf_, sl = fit(sd, sc["sub"], "inter_b", 40, 800, 1, 30)
+        sd.rectangle((60, 1422, 72, 1488), fill=acc + (255,)); sd.rectangle((72, 1422, 920, 1488), fill=(0, 0, 0, 200))
+        draw_rich(sd, sl, sf_, 96, 1430, align="left", fill=(255, 255, 255), hl=acc)
+        layers.append((S, 0.35, "left"))
+    if sc.get("badge"):
+        Bg = Image.new("RGBA", (W, H)); bgd = ImageDraw.Draw(Bg)
+        bgd.ellipse((cx0 + 24, cy0 + 24, cx0 + 144, cy0 + 144), fill=acc + (255,), outline=(255, 255, 255), width=5)
+        bgd.text((cx0 + 84, cy0 + 86), sc["badge"], font=fnt("inter_xb", 66), fill=(255, 255, 255), anchor="mm")
+        layers.append((Bg, 0.15, "pop"))
+    return dict(base=base, layers=layers, acc=acc, cap_y=1270)
+
 STYLES = dict(fullbleed=st_fullbleed, split=st_split, countdown=st_countdown, chat=st_chat, mythfact=st_mythfact,
-              polaroid=st_polaroid, map=st_map, story=st_story, quiz=st_quiz)
+              polaroid=st_polaroid, map=st_map, story=st_story, quiz=st_quiz, news=st_news)
+
+# ---------------------------------------------------------------- karaoke captions (2026-12-02)
+# Scene key "say": Roman Urdu text of the tts with the SAME sentence (. ? !) and comma structure. Shown 2-3 words at a time,
+# current word in the accent colour, white text with thick black outline, centred at the style's cap_y (lower-middle band).
+CAP_FONT, CAP_SIZE, CAP_MAXW, CAP_X = "mont_xb", 78, 780, 520
+def _split_say(text):
+    sents = [x.strip() for x in re.split(r"(?<=[\.?!।])\s+", text.strip()) if x.strip()]
+    return [[c.strip() for c in re.split(r"(?<=,)\s*", s) if c.strip()] for s in sents]
+
+def caption_words(sc):
+    say = sc.get("say"); ct = sc.get("_chunk_t")
+    if not say or not ct: return []
+    roman = _split_say(say); words = []
+    def spread(ws, a, b):
+        tot = sum(len(w) + 2 for w in ws) or 1; t = a
+        for w in ws:
+            d = (b - a) * (len(w) + 2) / tot; words.append([w, t, t + d]); t += d
+    if len(roman) == len(ct):
+        for rs, cs in zip(roman, ct):
+            if len(rs) == len(cs):
+                for rc, (a, b) in zip(rs, cs): spread(rc.split(), a, b)
+            else: spread(" ".join(rs).split(), cs[0][0], cs[-1][1])
+    else:
+        spread(" ".join(" ".join(r) for r in roman).split(), ct[0][0][0], ct[-1][-1][1])
+    return words
+
+def caption_groups(sc):
+    ws = caption_words(sc); groups = []; cur = []
+    for w in ws:
+        brk = cur and (len(cur) >= 3 or sum(len(x[0]) for x in cur) + len(w[0]) > 17 or cur[-1][0][-1] in ",.?!")
+        if brk: groups.append(cur); cur = []
+        cur.append(w)
+    if cur: groups.append(cur)
+    out = []
+    for gi, g in enumerate(groups):
+        a = max(0, g[0][1] - 0.08); nxt = groups[gi + 1][0][1] - 0.08 if gi + 1 < len(groups) else None
+        b = nxt if (nxt is not None and nxt - g[-1][2] < 0.7) else g[-1][2] + 0.35
+        out.append((a, b, g))
+    return out
+
+_capc = {}
+def caption_img(key, g, ai, acc):
+    k = (key, ai)
+    if k in _capc: return _capc[k]
+    f = fnt(CAP_FONT, CAP_SIZE); im = Image.new("RGBA", (W, 300)); d = ImageDraw.Draw(im)
+    txt = [w[0].upper() for w in g]; sp = d.textlength(" ", font=f)
+    while sum(d.textlength(t, font=f) for t in txt) + sp * (len(txt) - 1) > CAP_MAXW and f.size > 44: f = fnt(CAP_FONT, f.size - 6)
+    tw = sum(d.textlength(t, font=f) for t in txt) + sp * (len(txt) - 1); x = CAP_X - tw / 2
+    for j, t in enumerate(txt):
+        col = acc if j == ai else (255, 255, 255)
+        d.text((x + 4, 154), t, font=f, fill=(0, 0, 0, 160), anchor="lm", stroke_width=10, stroke_fill=(0, 0, 0, 160))
+        d.text((x, 150), t, font=f, fill=col, anchor="lm", stroke_width=8, stroke_fill=(0, 0, 0))
+        x += d.textlength(t, font=f) + sp
+    _capc[k] = im; return im
+
+def draw_caption(fr, groups, t, cap_y, acc, sid):
+    for gi, (a, b, g) in enumerate(groups):
+        if a <= t < b:
+            ai = max([j for j, w in enumerate(g) if w[1] - 0.05 <= t] or [0])
+            im = caption_img((sid, gi), g, ai, acc); e = (t - a) / 0.12
+            if e < 1:
+                s = 0.8 + 0.2 * ease_back(max(0.0, e)); sm = im.resize((int(W * s), int(300 * s)), Image.BILINEAR)
+                fr.alpha_composite(sm, (int((W - sm.width) / 2 + (CAP_X - W / 2) * (1 - s)), int(cap_y - sm.height / 2)))
+            else: fr.alpha_composite(im, (0, int(cap_y - 150)))
+            return
 
 # ---------------------------------------------------------------- animation & render
 def ease(t): return 1 - (1 - t) ** 3
@@ -537,6 +684,10 @@ def transition(prev, cur, k, kind):
         if off <= 0: return prev
         if off >= W: return cur
         return np.concatenate([prev[:, off:], cur[:, W - off:]], axis=1)
+    if kind == "whip":  # fast slide with motion blur
+        off = int(W * ease(k)); fr = np.concatenate([prev[:, off:], cur[:, W - off:]], axis=1) if 0 < off < W else (prev if off <= 0 else cur)
+        if 0.1 < k < 0.9: fr = np.array(Image.fromarray(fr).filter(ImageFilter.BoxBlur(10)))
+        return fr
     if kind == "wipe":
         x = int(W * ease(k)); out = prev.copy(); out[:, :x] = cur[:, :x]; return out
     if kind == "flash":
@@ -550,29 +701,32 @@ def transition(prev, cur, k, kind):
     return (prev * (1 - k) + cur * k).astype(np.uint8)
 
 STYLE_TRANS = dict(fullbleed="zoom", split="slide", countdown="flash", chat="fade", mythfact="wipe",
-                   polaroid="slide", map="fade", story="fade", quiz="flash")
+                   polaroid="slide", map="fade", story="fade", quiz="flash", news="whip")
 
 def render_video(v, durs, out):
     style = STYLES[v["style"]]; n = len(v["scenes"]); total = sum(durs)
     trans = v.get("transition", STYLE_TRANS[v["style"]]); TF = 9
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-                          "-i", "-", "-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
+                          "-i", "-", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", out], stdin=subprocess.PIPE)
     prev_last = None; t0 = 0
     for i, sc in enumerate(v["scenes"]):
         sc["_dur"] = durs[i]
         S = style(v, sc, i, n); acc = S["acc"]
         nf = int(round(durs[i] * FPS))
+        groups = caption_groups(sc) if v.get("captions") else []
+        cap_acc = tuple(v.get("cap_accent", (255, 221, 0)))
         for f in range(nf):
             t = f / FPS; fr = S["base"](f / max(1, nf - 1))
             for lay, ts, anim in S["layers"]:
-                k = (t - ts) * FPS / ANIM_F
+                k = 1.0 if i == 0 else (t - ts) * FPS / ANIM_F  # scene 0: hook text fully visible on the very first frame
                 if k <= 0: continue
                 im, off = apply_anim(lay, k, anim)
                 fr.alpha_composite(im, (max(0, off[0]), max(0, off[1]))) if off[0] >= 0 and off[1] >= 0 else fr.alpha_composite(
                     im.crop((max(0, -off[0]), max(0, -off[1]), W, H)), (max(0, off[0]), max(0, off[1])))
+            if groups: draw_caption(fr, groups, t, S.get("cap_y", 1300), cap_acc, (v["id"], i))
             arr = np.asarray(fr.convert("RGB")).copy()
             if prev_last is not None and f < TF:
-                arr = transition(prev_last, arr, (f + 1) / (TF + 1), trans)
+                arr = np.array(transition(prev_last, arr, (f + 1) / (TF + 1), trans))
             if v["style"] != "story":
                 prog = (t0 + t) / total
                 arr[H - 12:H] = (arr[H - 12:H] * 0.35).astype(np.uint8); arr[H - 12:H, :int(W * prog)] = acc
@@ -600,6 +754,15 @@ LEXICON = {
     "गूगल डॉक्स": "[Google Docs]", "गूगल": "[Google]", "जी बोर्ड": "[Gboard]", "पिक्सवर्स": "[PixVerse]", "क्लिंग": "[Kling]",
     "पी डी एफ़": "[PDF]", "पी डी एफ": "[PDF]", "सी वी": "[CV]", "लिंक्डइन": "[LinkedIn]", "जेमिनी": "[Gemini]",
     "फ़्रीलांसिंग": "[freelancing]", "वॉटरमार्क": "[watermark]", "मेगापिक्सल": "[megapixel]",
+    # 2026-12-02
+    "स्किल्स": "[skills]", "कीवर्ड्स": "[keywords]", "पिवट टेबल": "[pivot table]", "मिसिंग": "[missing]",
+    "रिक्वायरमेंट्स": "[requirements]", "टेक्स्ट": "[text]", "व्हाट्सऐप": "[WhatsApp]", "शेड्यूल": "[schedule]",
+    "फ़ीचर": "[feature]", "सेंड बटन": "[send button]", "बर्थडे विश": "[birthday wish]", "विश": "[wish]",
+    "अपडेट": "[update]", "डेड सी": "[Dead Sea]", "पेट्रा": "[Petra]", "ग्रुप": "[group]",
+    "स्पाइरल बाइंडिंग": "[spiral binding]", "बाइंडिंग": "[binding]", "लेमिनेशन": "[lamination]", "स्कैन": "[scan]",
+    "प्रिंटर कॉपियर": "[printer copier]", "स्टेशनरी": "[stationery]", "फ़ोटोकॉपी": "[photocopy]", "प्रिंट": "[print]",
+    "पॉडकास्ट": "[podcast]", "वेबसाइट": "[website]", "सोर्स": "[source]", "नोट्स": "[notes]", "टूल्स": "[tools]",
+    "ऑनलाइन": "[online]", "टाइपिंग": "[typing]", "अप्लाई": "[apply]", "ऐड": "[ad]",
 }
 _LEX = sorted(LEXICON.items(), key=lambda kv: -len(kv[0]))
 
@@ -627,15 +790,16 @@ def tts_clip(k, text, speed, sr_out=[24000]):
 
 def scene_audio(k, sc, speed, first):
     sr = 24000; parts = [np.zeros(int((0.05 if first else 0.15) * sr), np.float32)]
-    sents = split_tts(sc["tts"]); starts = []
+    sents = split_tts(sc["tts"]); starts = []; ct = []
     for si, chunks in enumerate(sents):
-        starts.append(sum(len(x) for x in parts) / sr)
+        starts.append(sum(len(x) for x in parts) / sr); ct.append([])
         for ci, c in enumerate(chunks):
-            s, sr = tts_clip(k, c, speed); parts.append(s)
+            s, sr = tts_clip(k, c, speed); a0 = sum(len(x) for x in parts) / sr; parts.append(s)
+            ct[-1].append((a0, a0 + len(s) / sr))
             if ci < len(chunks) - 1: parts.append(np.zeros(int(0.22 * sr), np.float32))
         if si < len(sents) - 1: parts.append(np.zeros(int(0.4 * sr), np.float32))
     parts.append(np.zeros(int((0.5 + sc.get("hold", 0)) * sr), np.float32))
-    sc["_sent_t"] = starts
+    sc["_sent_t"] = starts; sc["_chunk_t"] = ct
     a = np.concatenate(parts); d = math.ceil(len(a) / sr * FPS) / FPS
     return np.pad(a, (0, int(round(d * sr)) - len(a))), d, sr
 
@@ -694,6 +858,23 @@ VOICE_FX = ("aresample=48000,highpass=f=80,lowpass=f=12000,equalizer=f=200:t=q:w
             "deesser=i=0.4,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,aecho=0.8:0.85:20:0.08,"
             "loudnorm=I=-14:TP=-1.5:LRA=7")
 
+def sfx_track(durs, sr=48000, seed=1):
+    """Original synthesized SFX: whoosh at every scene change, soft pop when each scene's text lands."""
+    n = int(sum(durs) * sr) + sr; out = np.zeros(n); rnd = np.random.default_rng(seed); t0 = 0
+    L = int(0.38 * sr); tt = np.arange(L) / sr
+    noise = rnd.normal(0, 1, L); env = np.sin(np.pi * tt / tt[-1]) ** 2
+    sweep = np.sin(2 * np.pi * np.cumsum(300 + 2200 * (tt / tt[-1]) ** 2) / sr)
+    wh = noise * env * 0.6 + sweep * env * 0.15
+    wh = np.convolve(wh, np.ones(6) / 6, "same"); wh = wh / np.max(np.abs(wh))
+    P = int(0.09 * sr); tp = np.arange(P) / sr
+    pop = np.sin(2 * np.pi * (900 * tp - 2500 * tp ** 2)) * np.exp(-tp * 45)
+    for i, d in enumerate(durs):
+        if i > 0:
+            a = max(0, int((t0 - 0.2) * sr)); out[a:a + L] += wh * 0.10
+        a = int((t0 + 0.12) * sr); out[a:a + P] += pop * 0.08
+        t0 += d
+    return out[:int(sum(durs) * sr)]
+
 def build_audio(k, v, wd):
     auds, durs = [], []; speed = v.get("speed", 0.95)
     for i, sc in enumerate(v["scenes"]):
@@ -704,6 +885,8 @@ def build_audio(k, v, wd):
                     f"{wd}/voice48.wav"], check=True)
     vo, _ = sf.read(f"{wd}/voice48.wav"); vo = vo[:int(total * 48000)]
     if len(vo) < int(total * 48000): vo = np.pad(vo, (0, int(total * 48000) - len(vo)))
+    if v.get("sfx", True):
+        fx = sfx_track(durs); fx = np.pad(fx, (0, max(0, len(vo) - len(fx))))[:len(vo)]; vo = vo + fx * np.sqrt(np.mean(vo[np.abs(vo) > 0.02] ** 2)) / 0.12
     sf.write(f"{wd}/voice48.wav", vo, 48000)
     act = vo[np.abs(vo) > 0.02]; vr = np.sqrt(np.mean(act ** 2)) if len(act) else 0.1
     m = music(total, 48000, v.get("mood", "chill"), hash(v["id"]) % 4)
@@ -740,6 +923,9 @@ def preview(which):
             sc.setdefault("_dur", 3.0)
             S = STYLES[v["style"]](v, sc, i, n); fr = S["base"](0.5)
             for lay, ts, anim in S["layers"]: fr.alpha_composite(lay)
+            if v.get("captions") and sc.get("say"):
+                g = [[w, 0, 1] for w in sc["say"].split()[:3]]
+                fr.alpha_composite(caption_img(("prev", v["id"], i), g, 1, tuple(v.get("cap_accent", (255, 221, 0)))), (0, int(S.get("cap_y", 1300) - 150)))
             fr.convert("RGB").resize((W // 3, H // 3)).save(f"prev/{v['id']}_{i}.jpg", quality=80)
 
 # ---------------------------------------------------------------- legacy "classic" template (videos without "style")
