@@ -1,0 +1,32 @@
+# Photo credits 2026-12-02 (all Wikimedia Commons)
+
+- hs_2026-12-02_01_1.jpg — Laptop on a neat desk (Unsplash).jpg — Norbert Levajsics — CC0 — https://commons.wikimedia.org/wiki/File:Laptop_on_a_neat_desk_(Unsplash).jpg
+- hs_2026-12-02_01_2.jpg — Man writing on paper (Unsplash).jpg — Olu Eletu — CC0 — https://commons.wikimedia.org/wiki/File:Man_writing_on_paper_(Unsplash).jpg
+- hs_2026-12-02_01_3.jpg — Brainstorming over paper (Unsplash).jpg — Helloquence — CC0 — https://commons.wikimedia.org/wiki/File:Brainstorming_over_paper_(Unsplash).jpg
+- hs_2026-12-02_01_4.jpg — Desks in an open office space (Unsplash).jpg — Crew — CC0 — https://commons.wikimedia.org/wiki/File:Desks_in_an_open_office_space_(Unsplash).jpg
+- hs_2026-12-02_01_5.jpg — Typing on a laptop (Unsplash).jpg — Simon Hattinga Verschure — CC0 — https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg
+- hs_2026-12-02_01_6.jpg — Magnifying glass on antique table.jpg — Stéphane Magnenat — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Magnifying_glass_on_antique_table.jpg
+- hs_2026-12-02_02_1.jpg — Photocopy Shop, SCU Grand Complex 20130928.jpg — Solomon203 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Photocopy_Shop,_SCU_Grand_Complex_20130928.jpg
+- hs_2026-12-02_02_10.jpg — Coil binding.jpg — Limoca — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Coil_binding.jpg
+- hs_2026-12-02_02_2.jpg — Photocopying shop, Altrincham.JPG — Rept0n1x — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Photocopying_shop,_Altrincham.JPG
+- hs_2026-12-02_02_3.jpg — 6 reams of paper stacked on the floor.jpg — Sage Ross (WMF) — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:6_reams_of_paper_stacked_on_the_floor.jpg
+- hs_2026-12-02_02_4.jpg — Stationery (24064316583).jpg — Alex Liivet — CC0 — https://commons.wikimedia.org/wiki/File:Stationery_(24064316583).jpg
+- hs_2026-12-02_02_5.jpg — The Closest Photocopier (3594209596).jpg — Dennis Sylvester Hurd — CC0 — https://commons.wikimedia.org/wiki/File:The_Closest_Photocopier_(3594209596).jpg
+- hs_2026-12-02_02_6.jpg — Photocopy stands in a university.jpg — Kela Khalifa — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Photocopy_stands_in_a_university.jpg
+- hs_2026-12-02_02_7.jpg — Spriral Binding.jpg — Kiranravikumar — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Spriral_Binding.jpg
+- hs_2026-12-02_02_8.jpg — Poster laminating.jpg — U.S. Air Force photo by Senior Airman Anthony Sanchelli — Public domain — https://commons.wikimedia.org/wiki/File:Poster_laminating.jpg
+- hs_2026-12-02_02_9.jpg — Laser Printer Top Open.JPG — Connor.delaney6 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Laser_Printer_Top_Open.JPG
+- hs_2026-12-02_03_1.jpg — The Treasury, Petra, Jordan1.jpg — Diego Delso — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:The_Treasury,_Petra,_Jordan1.jpg
+- hs_2026-12-02_03_2.jpg — Wadi Rum landscape and a camel (12465347644).jpg — Jorge Láscar — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Wadi_Rum_landscape_and_a_camel_(12465347644).jpg
+- hs_2026-12-02_03_3.jpg — Dead Sea, Jordan 02.jpg — Bernard Gagnon — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Dead_Sea,_Jordan_02.jpg
+- hs_2026-12-02_03_4.jpg — Temple of Hercules, Amman Citadel 01.jpg — Mohammad hajeer — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Temple_of_Hercules,_Amman_Citadel_01.jpg
+- hs_2026-12-02_03_5.jpg — Jerash, Oval Plaza (6738144433).jpg — Arian Zwegers — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Jerash,_Oval_Plaza_(6738144433).jpg
+- hs_2026-12-02_04_1.jpg — Man on a smartphone (Unsplash).jpg — Gilles Lambert — CC0 — https://commons.wikimedia.org/wiki/File:Man_on_a_smartphone_(Unsplash).jpg
+- hs_2026-12-02_04_2.jpg — Smartphone and coffee (Unsplash).jpg — Maliha Mannan — CC0 — https://commons.wikimedia.org/wiki/File:Smartphone_and_coffee_(Unsplash).jpg
+- hs_2026-12-02_04_3.jpg — Alarm Clock (Unsplash).jpg — Raul Petri — CC0 — https://commons.wikimedia.org/wiki/File:Alarm_Clock_(Unsplash).jpg
+- hs_2026-12-02_04_4.jpg — Monthly schedule (Unsplash).jpg — Eric Rothermel — CC0 — https://commons.wikimedia.org/wiki/File:Monthly_schedule_(Unsplash).jpg
+- hs_2026-12-02_04_5.jpg — Birthday Cake with Candles (Unsplash M20ylqCzSZw).jpg — Annie Spratt — CC0 — https://commons.wikimedia.org/wiki/File:Birthday_Cake_with_Candles_(Unsplash_M20ylqCzSZw).jpg
+- hs_2026-12-02_04_6.jpg — City night lights. (Unsplash).jpg — Arkady Lifshits — CC0 — https://commons.wikimedia.org/wiki/File:City_night_lights._(Unsplash).jpg
+- hs_2026-12-02_04_7.jpg — Round analog clock (Unsplash).jpg — Eder Pozo Pérez — CC0 — https://commons.wikimedia.org/wiki/File:Round_analog_clock_(Unsplash).jpg
+- NotebookLM Day 1 re-render uses images/2026-12-01-evening/hs_2026-12-01_e1_1..4.jpg (credits in that folder)
+- Downloaded but NOT used (photo QA: brand logo / identifiable person / off-topic): 01_1, 01_4, 02_1, 02_2, 02_3, 02_6, 02_8, 04_3, 04_6
