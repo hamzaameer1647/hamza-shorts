@@ -11,7 +11,7 @@
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
 
 ## Travel series counter
-- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan. Next travel video = Day 6 (increase by 1 each day).
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand. Next travel video = Day 7 (increase by 1 each day).
 
 ## 2026-11-29 (trending)
 - Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
@@ -44,18 +44,15 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (re-made 2 Dec with karaoke captions, published 2 Dec). Next = Day 2 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec). Next = Day 3 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
 - 11 AI | AI se 7 din ka study plan + self-test (students) | chat (yellow) | step-by-step
 - 12 Career | LinkedIn profile AI se (headline before/after, About, skills, sirf sach) | split (blue) | before/after + steps
 
-## Pending uploads queue (made 1 Dec evening, blocked by YouTube daily upload limit; Hamza: "baad mein ek ek karke daal do")
-Use ONE entry per day, in this order, IN PLACE OF the matching slot (it counts in the day's 5). Remove the entry from this list once it is Public.
-NOTE 2 Dec: these were made BEFORE the 2 Dec quality standard (no karaoke captions, first frame fades in). Check one frame first; if it falls clearly below the standard, re-render the same script with captions ("captions": True + "say" lines, as done for NotebookLM Day 1 on 2 Dec) or drop it.
-1. 2026-12-03, slot 1 (AI): 11_AI_Study_Plan — upload from videos/2026-12-01-evening/ (title/desc in its youtube_meta.json). Script in tools/content_2026-12-01-evening.py; style chat is NOT caption-ready yet (add a caption mode to st_chat or re-render in fullbleed/story).
-2. 2026-12-04, slot 1 (Career): 12_Career_LinkedIn_AI — upload from videos/2026-12-01-evening/ (title/desc in its youtube_meta.json). Style split is NOT caption-ready yet.
+## Pending uploads queue
+- (empty) 3 Dec: both queued 1 Dec evening videos (11_AI_Study_Plan, 12_Career_LinkedIn_AI) were removed: they use the OLD slow voice (speed 0.95, long pauses) and have no captions, so they fall below the quality standard. Their topics (AI study plan, LinkedIn profile with AI) are still unused on YouTube and may be re-made fresh later.
 
 ## Performance log 2026-12-02 (YouTube Studio views, Shorts of last 7 days)
 - Top 3: Ghar se Online Tuition 30 (Business, classic, step-by-step, hook "jo aata hai wohi sikha kar kamao"); Day 4 Egypt 25 (Travel, map style, travel spots, series hook); 50 page PDF AI trick 23 (AI, classic, step-by-step, question hook). Next: Canva templates 21 (split), Excel formula 21 (chat), Bakery 20 (mythfact), Tiffin 20.
@@ -70,3 +67,16 @@ NOTE 2 Dec: these were made BEFORE the 2 Dec quality standard (no karaoke captio
 - 04 Trending | WhatsApp Scheduled Messages (announced 25 Nov 2026, global rollout over coming weeks; long-press send, 10 min-14 days, chats + groups) | news (NEW style) | news explainer | scenario "raat 12 baje ki wish, par neend?"
 - 05 AI Tools Day 1 | NotebookLM (re-made with captions; queue entry 1) | fullbleed (captions) | step-by-step series | bold promise "notes ab podcast ban jayenge"
 - New this week: style "news" + karaoke captions + SFX in tools/make.py (caption-ready: fullbleed, story, polaroid, news).
+
+## Performance log 2026-12-03 (YouTube Studio views, Shorts of last 7 days; checked ~16:30 Riyadh)
+- Top 3: AI se CV check (job ad match) 75 (Career, story + captions, before/after, question hook "Har job par ek hi CV?"); Print + Photocopy center 50 (Business, fullbleed + captions, Q&A, observation hook); Canva templates 33 (Kamai, split, step-by-step). Next: Tuition 30, Urdu voice typing 29, Egypt 26.
+- Bottom 3: AI Quiz 4 (quiz), 2-Minute Rule 4, GTA 6 4 (old). Of 2 Dec (less than 1 day old): Jordan 7, NotebookLM 8, WhatsApp schedule 8.
+- Lesson: the 2 Dec quality standard (captions + instant hook) works: both niche videos jumped to 50-75 views in a day. Job/CV + small business Q&A are the strongest. Today: CV service (kamai) + AI PPT trick (work/study) + more captions everywhere.
+- Countries (Studio > Audience > Top geographies, last 28 days): Pakistan 24.7%, Saudi Arabia 8.6%; India not listed yet (share unknown, too few views). vidIQ tools not available in this run.
+
+## 2026-12-03 (5 Shorts, voice 1.20 sentence-mode, all with karaoke captions) — slot | topic | style | format | hook
+- 01 AI | AI se PPT ka dhaancha 2 minute mein (topic+time+slides, heading + 3 points, speaker notes, facts khud check) | fullbleed | before/after | scenario question "Kal presentation hai, ek bhi slide nahi bani?"
+- 02 Kamai | Ghar se CV banane ki service (3 sample CV, pehle grahak paas mein, online kaam dikhao, sirf sach, no guarantee) | story | mini story | statement "Har fresher ko ek achhi CV chahiye"
+- 03 Travel | Day 6 Thailand (Grand Palace, Wat Arun, Phi Phi Islands, Doi Suthep, bonus Railay Beach) | map (NEW caption mode) | travel spots | series hook
+- 04 Trending | Spotify Wrapped 2026 (live 2 Dec; Listening Receipts, Time Machine, Top Artist Trading Card, Audio Twin 18+; update app, free + Premium) | countdown (NEW caption mode) | top-4 countdown | surprising "Aap ka poora saal, ab ek story mein"
+- 05 AI Tools Day 2 | Perplexity (free plan; sawal Hindi/English, jawab + source links, follow-up sawal; source khud check) | polaroid | step-by-step series | bold promise "Aisa AI jo jawab ke saath saboot bhi de"

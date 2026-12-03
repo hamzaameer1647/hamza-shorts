@@ -13,7 +13,7 @@ Videos WITH a "style" key use the photo styles below. Styles:
   quiz       - purple quiz board, clue cards, 3-2-1 countdown ring, answer reveal
   news       - (2026-12-02) tech-news desk: TRENDING tag, headline, photo card, lower-third strip, scrolling ticker
 Karaoke captions: set "captions": True on a video and give every scene "say" (Roman Urdu, same . ? ! , structure as tts).
-  Caption-ready layouts: fullbleed, story, polaroid, news (others ignore the cap band - add a caption mode before using).
+  Caption-ready layouts: fullbleed, story, polaroid, news, map, countdown (2026-12-03). split/chat/mythfact/quiz still need a caption mode.
 Scene keys: title, sub, tts, photo, badge, kb, and per style: q/a, myth/fact, cap, place, kind(clue|timer|answer), hold.
 Run: python3 make.py [video_id ...]   (needs content.py, models/, photos/)
 """
@@ -254,6 +254,7 @@ def st_split(v, sc, i, n):
     return dict(base=base, layers=[(L, 0, "fade"), (T, 0, "left"), (Ls, 0.3, "fade")], acc=acc)
 
 def st_countdown(v, sc, i, n):
+    if v.get("captions"): return st_countdown_cap(v, sc, i, n)
     acc = tuple(v.get("accent", (255, 64, 129))); bg = tuple(v.get("panel", (20, 20, 30)))
     B = Image.new("RGB", (W, H), bg); bd = ImageDraw.Draw(B, "RGBA")
     for k in range(-H, W + H, 120): bd.line((k, 0, k + H, H), fill=(255, 255, 255, 10), width=40)
@@ -279,6 +280,36 @@ def st_countdown(v, sc, i, n):
         sf_, sl = fit(td, sc["sub"], "poppins_m", 46, W - 160, 2)
         draw_rich(td, sl, sf_, W / 2, y + 16, fill=(220, 220, 230), hl=acc)
     return dict(base=base, layers=[(L, 0, "fade"), (T, 0, "pop")], acc=acc)
+
+def st_countdown_cap(v, sc, i, n):
+    """Countdown caption mode (2026-12-03): rank number + title in the top band, framed photo card in the middle,
+    karaoke captions under the card (cap_y ~1370). Scenes without "badge" show "big" text (e.g. a year) or no number."""
+    acc = tuple(v.get("accent", (255, 64, 129))); bg = tuple(v.get("panel", (20, 20, 30)))
+    B = Image.new("RGB", (W, H), bg); bd = ImageDraw.Draw(B, "RGBA")
+    for k in range(-H, W + H, 120): bd.line((k, 0, k + H, H), fill=(255, 255, 255, 10), width=40)
+    bd.ellipse((-300, 1500, 500, 2300), fill=acc + (40,))
+    Y0, CH = 540, 620
+    bd.rounded_rectangle((70, Y0 - 12, W - 150 + 12, Y0 + CH + 12), 40, fill=(255, 255, 255, 255))
+    img = photo(sc["photo"]); mode = sc.get("kb", ["in", "out", "left", "right"][i % 4]); cw, ch = W - 232, CH
+    m = rounded_mask(cw, ch, 30)
+    def base(p):
+        b = B.copy(); b.paste(kb(img, cw, ch, p, mode), (82, Y0), m); return b.convert("RGBA")
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    brand_tag(d, 70, 110, f=fnt("archivo", 32))
+    cf = fnt("archivo", 28); pill(d, v["category"], cf, W - 150 - d.textlength(v["category"], font=cf) - 56, 84, acc + (255,), bg, align="left")
+    credit(d, sc["photo"], y=Y0 + CH - 40, x=100)
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    big = sc.get("badge") or sc.get("big", ""); x0 = 70
+    if big:
+        bf = fnt("archivo", 250 if len(big) <= 2 else 170)
+        td.text((70, 395), big, font=bf, fill=acc + (255,), anchor="lm", stroke_width=6, stroke_fill=(0, 0, 0))
+        x0 = 70 + td.textlength(big, font=bf) + 34
+    f, ls = fit(td, sc["title"], "archivo", 76 if big else 84, W - 150 - x0, 3)
+    th = block_h(ls, f); draw_rich(td, ls, f, x0, 395 - th / 2, align="left", hl=acc)
+    if sc.get("sub"):
+        sf_, sl = fit(td, sc["sub"], "poppins_m", 40, W - 240, 1)
+        draw_rich(td, sl, sf_, (W - 80) / 2, Y0 + CH + 40, fill=(225, 225, 235), hl=acc)
+    return dict(base=base, layers=[(L, 0, "fade"), (T, 0, "pop")], acc=acc, cap_y=1400)
 
 def bubble(d, text, f, x, y, maxw, fill, tfill, side):
     ls = rich_lines(d, text, f, maxw); lh = int(f.size * 1.25)
@@ -442,7 +473,8 @@ def st_map(v, sc, i, n):
     for k, (x, y) in enumerate(pins):
         r = 18 if k == i else 10
         bd.ellipse((x - r, y - r, x + r, y + r), fill=(acc + (255,)) if k <= i else (255, 255, 255, 80))
-    img = photo(sc["photo"]); mode = sc.get("kb", KB_MODES[i % 5]); cw, ch = W - 120, 860
+    cm = bool(v.get("captions"))  # caption mode (2026-12-03): shorter card, title under it, karaoke band at y~1335
+    img = photo(sc["photo"]); mode = sc.get("kb", KB_MODES[i % 5]); cw, ch = W - 120, (600 if cm else 860)
     m = rounded_mask(cw, ch, 44)
     bd.rounded_rectangle((52, 402, W - 52, 402 + ch + 16), 50, fill=(255, 255, 255, 255))
     def base(p):
@@ -451,11 +483,15 @@ def st_map(v, sc, i, n):
     pill(d, v["category"], fnt("mont_xb", 36), W / 2, 110, acc + (255,), bg)
     d.text((W / 2, 230), "HAMZA AMEER • TRAVEL", font=fnt("mont_b", 30), fill=(200, 210, 230), anchor="mm")
     comp = emoji_img("🧭", 70); L.alpha_composite(comp, (W - 130, 205))
-    credit(d, sc["photo"], y=1240, x=84)
+    credit(d, sc["photo"], y=(402 + ch - 44) if cm else 1240, x=84)
     T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
     if sc.get("place"):
         pin = emoji_img("📍", 64); T.alpha_composite(pin, (90, 300))
         td.text((170, 335), sc["place"], font=fnt("mont_xb", 52), fill=(255, 255, 255), anchor="lm")
+    if cm:
+        f, ls = fit(td, sc["title"], "mont_xb", 70, 800, 2)
+        draw_rich(td, ls, f, W / 2 - 40, 1050, hl=acc)
+        return dict(base=base, layers=[(L, 0, "fade"), (T, 0, "up")], acc=acc, cap_y=1345)
     f, ls = fit(td, sc["title"], "mont_xb", 76, W - 140, 2)
     y = draw_rich(td, ls, f, W / 2, 1310, hl=acc)
     if sc.get("sub"):
@@ -788,17 +824,22 @@ def tts_clip(k, text, speed, sr_out=[24000]):
         if abs(len(s2) / sr - 0.07 * nch) < abs(d - 0.07 * nch): s = s2
     return s, sr
 
+# 2026-12-03: normal Shorts pace (viewers said 0.95 was too slow)
+VOICE_SPEED, PAUSE_COMMA, PAUSE_SENT, PAUSE_SCENE = 1.20, 0.10, 0.15, 0.20
+VOICE_CHUNKS = False  # True = old mode: one TTS call per comma chunk + PAUSE_COMMA (slower, exact caption chunk timing)
+
 def scene_audio(k, sc, speed, first):
-    sr = 24000; parts = [np.zeros(int((0.05 if first else 0.15) * sr), np.float32)]
+    sr = 24000; parts = [np.zeros(int(0.05 * sr), np.float32)]
     sents = split_tts(sc["tts"]); starts = []; ct = []
+    if not VOICE_CHUNKS: sents = [[" ".join(ch)] for ch in sents]  # whole sentence per TTS call: Kokoro's own comma pauses, ~15% faster
     for si, chunks in enumerate(sents):
         starts.append(sum(len(x) for x in parts) / sr); ct.append([])
         for ci, c in enumerate(chunks):
             s, sr = tts_clip(k, c, speed); a0 = sum(len(x) for x in parts) / sr; parts.append(s)
             ct[-1].append((a0, a0 + len(s) / sr))
-            if ci < len(chunks) - 1: parts.append(np.zeros(int(0.22 * sr), np.float32))
-        if si < len(sents) - 1: parts.append(np.zeros(int(0.4 * sr), np.float32))
-    parts.append(np.zeros(int((0.5 + sc.get("hold", 0)) * sr), np.float32))
+            if ci < len(chunks) - 1: parts.append(np.zeros(int(PAUSE_COMMA * sr), np.float32))
+        if si < len(sents) - 1: parts.append(np.zeros(int(PAUSE_SENT * sr), np.float32))
+    parts.append(np.zeros(int((PAUSE_SCENE + sc.get("hold", 0)) * sr), np.float32))
     sc["_sent_t"] = starts; sc["_chunk_t"] = ct
     a = np.concatenate(parts); d = math.ceil(len(a) / sr * FPS) / FPS
     return np.pad(a, (0, int(round(d * sr)) - len(a))), d, sr
@@ -876,7 +917,7 @@ def sfx_track(durs, sr=48000, seed=1):
     return out[:int(sum(durs) * sr)]
 
 def build_audio(k, v, wd):
-    auds, durs = [], []; speed = v.get("speed", 0.95)
+    auds, durs = [], []; speed = v.get("speed", VOICE_SPEED)
     for i, sc in enumerate(v["scenes"]):
         a, d, sr = scene_audio(k, sc, speed, i == 0); auds.append(a); durs.append(d)
     voice = np.concatenate(auds); sf.write(f"{wd}/voice_raw.wav", voice, 24000)

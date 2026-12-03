@@ -36,3 +36,10 @@
 - SFX (original, numpy): whoosh at scene changes + soft pop when text lands, mixed quietly into the voice track (`"sfx": False` to turn off).
 - Video encode crf 18. Keep each video 30-50 s: check with `python3 adur.py <id>` style audio-only run before rendering (7 scenes at speed 0.95 is usually ~50 s+ -> keep tts lines short).
 - Helpers: `tools/adur.py [ids]` prints scene/total durations from audio only (check 30-50 s before the long render); `tools/qa.py out/*.mp4` writes a 5-frame contact sheet per video to qa/ (red lines = y 250, y 1500, x 930) and prints duration, streams and loudness.
+
+## v4 (2026-12-03): faster voice + more caption-ready styles
+- Voice pace: `VOICE_SPEED` (default 1.20), `PAUSE_COMMA` 0.10 s, `PAUSE_SENT` 0.15 s, `PAUSE_SCENE` 0.20 s (+0.05 s lead-in) at the top of the voice section in make.py. Hamza's brief said speed 1.12 with 0.10/0.20/0.25 pauses, but measured at 1.12 the videos came out at only 2.2-2.5 spoken words/s (target 2.6-3.2), so the default was raised to 1.20 with slightly shorter pauses. Videos with many English/brand names (travel, trending) speak slower: give them `"speed": 1.26` in content.py. If it ever sounds rushed, drop back towards 1.12.
+- `VOICE_CHUNKS = False` (new default): each SENTENCE is one Kokoro call (Kokoro's own comma pauses, ~15% faster and more natural). Captions then spread the sentence's words over the sentence by length. `True` = old per-comma-chunk mode.
+- `tools/adur.py` now uses the real speed and prints words/second (from the `say` words) - check >= 2.6 before rendering.
+- Caption mode for `map` (shorter photo card, title under it, captions at y~1345) and `countdown` (rank number + title in the top band, card in the middle, captions at y~1400; scene key `big` shows e.g. "2026" when there is no `badge`). Caption-ready now: fullbleed, story, polaroid, news, map, countdown.
+- With only 2 CPUs, render at most 2-3 videos in parallel (5 at once is slower overall).
