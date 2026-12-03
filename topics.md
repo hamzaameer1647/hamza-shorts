@@ -80,3 +80,4 @@
 - 03 Travel | Day 6 Thailand (Grand Palace, Wat Arun, Phi Phi Islands, Doi Suthep, bonus Railay Beach) | map (NEW caption mode) | travel spots | series hook
 - 04 Trending | Spotify Wrapped 2026 (live 2 Dec; Listening Receipts, Time Machine, Top Artist Trading Card, Audio Twin 18+; update app, free + Premium) | countdown (NEW caption mode) | top-4 countdown | surprising "Aap ka poora saal, ab ek story mein"
 - 05 AI Tools Day 2 | Perplexity (free plan; sawal Hindi/English, jawab + source links, follow-up sawal; source khud check) | polaroid | step-by-step series | bold promise "Aisa AI jo jawab ke saath saboot bhi de"
+- Upload status 2026-12-03: all 5 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA), ~17:10-17:25 Riyadh. Pace measured 2.5-2.7 words/s (Roman say words / audio length).
