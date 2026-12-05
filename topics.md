@@ -52,9 +52,7 @@
 - 12 Career | LinkedIn profile AI se (headline before/after, About, skills, sirf sach) | split (blue) | before/after + steps
 
 ## Pending uploads queue
-- 5 Dec, 03_Travel_Day7_UAE (Travel slot): a PRIVATE draft "Day 7: UAE - ..." (video id _t-qZsCRrU4) exists in Studio but the upload was cut off when Hamza's computer went offline (duration 0). Delete nothing; check the draft: if it shows processing finished and plays, set it Public; otherwise upload videos/2026-12-05/03_Travel_Day7_UAE.mp4 fresh with title/desc from videos/2026-12-05/youtube_meta.json (then the broken draft can be left private). Counts as the Travel slot (do NOT make a new travel video that day; next new travel = Day 8).
-- 5 Dec, 04_Trending_Google_Pillowfort (Trending slot): upload videos/2026-12-05/04_Trending_Google_Pillowfort.mp4 with title/desc from youtube_meta.json.
-- 5 Dec, 05_AITools_Day3_Napkin_AI (AI Tools slot): upload videos/2026-12-05/05_AITools_Day3_Napkin_AI.mp4 with title/desc from youtube_meta.json (Day 3 goes out before the new Day 4).
+- (empty) 5 Dec: all three 5 Dec entries (03 UAE, 04 Pillowfort, 05 Napkin AI) are now Public.
 - (empty) 3 Dec: both queued 1 Dec evening videos (11_AI_Study_Plan, 12_Career_LinkedIn_AI) were removed: they use the OLD slow voice (speed 0.95, long pauses) and have no captions, so they fall below the quality standard. Their topics (AI study plan, LinkedIn profile with AI) are still unused on YouTube and may be re-made fresh later.
 
 ## Performance log 2026-12-02 (YouTube Studio views, Shorts of last 7 days)
@@ -101,4 +99,4 @@
 - 03 Travel | Day 7 UAE (Burj Khalifa 828 m, Sheikh Zayed Grand Mosque, Louvre Abu Dhabi, Jebel Jais, bonus Dubai Creek abra) | polaroid | travel spots | series hook
 - 04 Trending | Google Pillowfort (Google Labs, 3 Dec 2026; idea/sketch se playable 2D/3D game, pause + draw edits, share link/remix; rollout US, India, Japan, Mexico, Nigeria, Pakistan, Philippines, 18+) | news | news explainer | bold promise "game ke liye coding nahi, sirf idea"
 - 05 AI Tools Day 3 | Napkin AI (free plan, weekly credits; text » mind map / flowchart / infographic; PNG + PDF export) | countdown | top-3 countdown (series) | surprising "lamba text, ek click mein diagram"
-- Upload status 2026-12-05: 01 LinkedIn + 02 Mobile repair uploaded and Public (~07:40 Riyadh). Then Hamza's computer went offline during upload 03, so 03/04/05 are in the Pending uploads queue (a retry was scheduled for later today).
+- Upload status 2026-12-05: 01 LinkedIn + 02 Mobile repair uploaded and Public (~07:40 Riyadh). Then Hamza's computer went offline during upload 03, so 03/04/05 waited. Retry ~08:45-09:00 Riyadh: 03 UAE draft (_t-qZsCRrU4) set Public, 04 Pillowfort (gbDSXVybXWk) and 05 Napkin AI (6AUXmmK-SbY) uploaded Public. All 5 of 5 Dec are Public. Note: a duplicate PRIVATE draft "04 Trending Google Pillowfort" (-n35sVCLavg) was created by an interrupted upload call; it stays private (Hamza can delete it in Studio).
