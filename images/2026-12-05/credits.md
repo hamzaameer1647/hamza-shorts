@@ -1,0 +1,29 @@
+# Photo credits 2026-12-05 (Wikimedia Commons)
+
+- hs_2026-12-05_01_c2.jpg: Unknown author (Unsplash) / CC0 - https://commons.wikimedia.org/wiki/File:Desktop_with_laptop_and_calculator_(Unsplash).jpg
+- hs_2026-12-05_01_c3.jpg: Colin / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg
+- hs_2026-12-05_01_c4.jpg: Simon Hattinga Verschure / CC0 - https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg
+- hs_2026-12-05_01_c5.jpg: www.Pixel.la Free Stock Photos / CC0 - https://commons.wikimedia.org/wiki/File:Hand-laptop-notebook-typing_(23698140194).jpg
+- hs_2026-12-05_01_c6.jpg: rawpixel.com / CC0 - https://commons.wikimedia.org/wiki/File:Business_agreement_handshake_at_coffee_shop.jpg
+- hs_2026-12-05_02_c11.jpg: James Bastow / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Electronics_workbench.jpg
+- hs_2026-12-05_02_c3.jpg: Anthony O'Neil / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Mobile_kiosk_repairs_mobiles_-_geograph.org.uk_-_4677181.jpg
+- hs_2026-12-05_02_c4.jpg: Victorgrigas / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Cellphone_repair_kiosk,_Colaba,_Mumbai.jpg
+- hs_2026-12-05_02_c5.jpg: germanium / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Build_a_buffer_-_step_2._Socket_soldered_to_board_(2007-03-10_20.51.41_by_germanium).jpg
+- hs_2026-12-05_02_c8.jpg: Triskal / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:SHIFT6mq_Repair.jpg
+- hs_2026-12-05_02_c9.jpg: oomlout / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Precision_Screwdriver_Set_2.jpg
+- hs_2026-12-05_03_c1.jpg: Tim Reckmann / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(18241030269).jpg
+- hs_2026-12-05_03_c10.jpg: Tashmetova808 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Mountain_view_with_blue_sky_and_cloud,_Jebel_Jais,_Ras_al_Khaimah,_UAE.jpg
+- hs_2026-12-05_03_c11.jpg: Phil6007 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Abras_in_Dubai_Creek!.jpg
+- hs_2026-12-05_03_c2.jpg: ECWiki1 / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Burj_Khalifa_Dubai,_UAE_at_Sunset_001_by_Eric_Chamchoum.jpg
+- hs_2026-12-05_03_c4.jpg: Guilhem Vellut / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Grand_Mosque_@_Abu_Dhabi_(15856602738).jpg
+- hs_2026-12-05_03_c7.jpg: Davide Mauro / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Louvre_Abu_Dhabi_01.jpg
+- hs_2026-12-05_03_c8.jpg: Boubloub / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:LouvreAD_tree.jpg
+- hs_2026-12-05_04_c1.jpg: Propeterson / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Isometric_Pixel_Art_by_Peterson_Freitas_(enlarged).gif
+- hs_2026-12-05_04_c5.jpg: Sergey A. Demidov / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Sergey_A._Demidov_-_Sketchbook_Yenot_-_2020_-_Drawing_2.jpg
+- hs_2026-12-05_04_c6.jpg: Reza Almanda / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:M-tech_Gamepad_Joystick_(52711424910).jpg
+- hs_2026-12-05_04_c8.jpg: KK IN HK / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Laptop_computer.jpg
+- hs_2026-12-05_05_c1.jpg: Vin Crosbie / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:A_%27Two_Way%27_Whiteboard_at_Newhouse_III_(2035894088).jpg
+- hs_2026-12-05_05_c2.jpg: ThelmOSO / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Heksy_edukacyjne-mapa_my%C5%9Bli.jpg
+- hs_2026-12-05_05_c3.jpg: DERDAKI ILIAS / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:WikiCamp_Morocco_2026_Day_3_-_Video_conference_interface_displayed_on_projector_screen_in_meeting_room_-_0055.jpg
+- hs_2026-12-05_05_c5.jpg: KK IN HK / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Laptop_computer.jpeg
+- hs_2026-12-05_05_c6.jpg: Preply.com Images / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:English_Tutor.jpg

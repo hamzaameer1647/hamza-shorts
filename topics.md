@@ -11,7 +11,7 @@
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
 
 ## Travel series counter
-- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand. Next travel video = Day 7 (increase by 1 each day).
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec). Next travel video = Day 8 (increase by 1 each day).
 
 ## 2026-11-29 (trending)
 - Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
@@ -44,7 +44,7 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec). Next = Day 3 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec). Next = Day 4 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
@@ -81,3 +81,20 @@
 - 04 Trending | Spotify Wrapped 2026 (live 2 Dec; Listening Receipts, Time Machine, Top Artist Trading Card, Audio Twin 18+; update app, free + Premium) | countdown (NEW caption mode) | top-4 countdown | surprising "Aap ka poora saal, ab ek story mein"
 - 05 AI Tools Day 2 | Perplexity (free plan; sawal Hindi/English, jawab + source links, follow-up sawal; source khud check) | polaroid | step-by-step series | bold promise "Aisa AI jo jawab ke saath saboot bhi de"
 - Upload status 2026-12-03: all 5 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA), ~17:10-17:25 Riyadh. Pace measured 2.5-2.7 words/s (Roman say words / audio length).
+
+## Note 2026-12-04
+- No batch on 4 Dec: the scheduled run (4 Dec 16:17 Riyadh) only fired on 5 Dec ~07:10 Riyadh, so the 5 Dec batch was made then.
+
+## Performance log 2026-12-05 (YouTube Studio views, Shorts of last 7 days; checked ~07:15 Riyadh)
+- Top 3: AI se PPT 2 minute 86 (AI, fullbleed + captions, before/after, scenario question hook); AI se CV check 78 (Career, story, before/after, question hook); Print + Photocopy center 57 (Business, fullbleed, Q&A, observation hook). Next: Perplexity Day 2 43 (polaroid), Spotify Wrapped 40 (countdown), Canva templates 38, NotebookLM 37.
+- Bottom 3: AI Quiz 4, 2-Minute Rule 4, GTA 6 4 (old). Weak recent: CV service kamai story 9, Voice-over Q&A 9, Interview story 8, Jordan 13, WhatsApp schedule 14.
+- Avg view % (vidIQ, 28 Nov-4 Dec): about 33-60%; best retention Day 4 Egypt (~60%) and NotebookLM (~62%).
+- Lesson: "AI se <office/job task>" with a concrete before/after is the clear winner (PPT, CV check). Business Q&A on fullbleed works; kamai mini-stories underperform. Today: LinkedIn AI (career before/after) + Mobile repair (fullbleed Q&A).
+- Countries (vidIQ audience_geography, 7 Nov-4 Dec): Pakistan 169 views (50%), India 109 (32%), Saudi Arabia 59 (18%). India's views are low-engagement so far (14 engaged views, avg 11 s); per-video India data not available yet.
+
+## 2026-12-05 (5 Shorts, voice 1.20 sentence mode, karaoke captions on all) — slot | topic | style | format | hook
+- 01 Career | AI se LinkedIn profile (headline "Student" » skill + kaam, About 3 lines, job ad keywords sirf sach, hafte mein ek post) | story | before/after | question "headline sirf Student hai?"
+- 02 Business | Mobile repair ki dukaan (kaam, seekhein kahan, saman, ghar/counter se shuru, imaandari; no income guarantee) | fullbleed | Q&A (5 sawal) | observation "har ghar mein ek kharab phone"
+- 03 Travel | Day 7 UAE (Burj Khalifa 828 m, Sheikh Zayed Grand Mosque, Louvre Abu Dhabi, Jebel Jais, bonus Dubai Creek abra) | polaroid | travel spots | series hook
+- 04 Trending | Google Pillowfort (Google Labs, 3 Dec 2026; idea/sketch se playable 2D/3D game, pause + draw edits, share link/remix; rollout US, India, Japan, Mexico, Nigeria, Pakistan, Philippines, 18+) | news | news explainer | bold promise "game ke liye coding nahi, sirf idea"
+- 05 AI Tools Day 3 | Napkin AI (free plan, weekly credits; text » mind map / flowchart / infographic; PNG + PDF export) | countdown | top-3 countdown (series) | surprising "lamba text, ek click mein diagram"
