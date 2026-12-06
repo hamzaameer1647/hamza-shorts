@@ -1,0 +1,27 @@
+# Photo credits 2026-12-06 (all Wikimedia Commons)
+
+- hs_2026-12-06_01_c2.jpg — Stubacca — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Home_office_small_office.JPG
+- hs_2026-12-06_01_c3.jpg — JESHOOTS.COM — CC0 — https://commons.wikimedia.org/wiki/File:White_work_table_with_notes,_smartphone_and_laptop_(Unsplash).jpg
+- hs_2026-12-06_01_c5.jpg — Alejandro Escamilla — CC0 — https://commons.wikimedia.org/wiki/File:Late_2010_MacBook_Air.jpg
+- hs_2026-12-06_02_c2.jpg — Mouryan — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_store_inside_Moazzam_Jahi_Market_in_Hyderabad.jpg
+- hs_2026-12-06_02_c3.jpg — Naeem Subhani — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Awami_General_Store_-_panoramio.jpg
+- hs_2026-12-06_02_c4.jpg — Felipe Skroski — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Street_shop_for_sweets,_mithai_Rajasthan_India.jpg
+- hs_2026-12-06_02_c5.jpg — McKay Savage — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:India_-_Hyderabad_-_139_-_colourful_shops_(3920191611).jpg
+- hs_2026-12-06_02_c7.jpg — ThibautRe — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Person_capturing_a_sunset_on_a_smartphone.jpg
+- hs_2026-12-06_02_c8.jpg — Vancouver Bites! — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Bakery_Window_Display_(5338966789).jpg
+- hs_2026-12-06_03_c1.jpg — CEphoto, Uwe Aranas — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-03.jpg
+- hs_2026-12-06_03_c3.jpg — CEphoto, Uwe Aranas — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Yogyakarta_Indonesia_Prambanan-temple-complex-23.jpg
+- hs_2026-12-06_03_c5.jpg — CEphoto, Uwe Aranas — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Brantan_Bali_Pura-Ulun-Danu-Bratan-01.jpg
+- hs_2026-12-06_03_c6.jpg — CEphoto, Uwe Aranas — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Tanah-Lot_Bali_Indonesia_Pura-Tanah-Lot-01.jpg
+- hs_2026-12-06_03_c7.jpg — Thomas Fuhrmann — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Gunung_Bromo_sunrise_-_Indonesia.jpg
+- hs_2026-12-06_03_c9.jpg — Jakub Hałun — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0911_2638.jpg
+- hs_2026-12-06_03_c10.jpg — Charles J. Sharp — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Komodo_dragon_(Varanus_komodoensis).jpg
+- hs_2026-12-06_04_c2.jpg — Santeri Viinamäki — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Smartphone_with_case_cover_on_table.jpg
+- hs_2026-12-06_04_c3.jpg — Ben White — CC0 — https://commons.wikimedia.org/wiki/File:Woman_shooting_ocean_sunset_(Unsplash).jpg
+- hs_2026-12-06_04_c6.jpg — Unsplash contributor — CC0 — https://commons.wikimedia.org/wiki/File:Family_watching_beach_sunset_(Unsplash).jpg
+- hs_2026-12-06_04_c7.jpg — Santeri Viinamäki — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_blank_white_screen.jpg
+- hs_2026-12-06_05_c1.jpg — Myotus — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Microphones_in_SPNN_Podcast_studio-01.jpg
+- hs_2026-12-06_05_c2.jpg — Lchader — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Audio_mixer_close_up.jpg
+- hs_2026-12-06_05_c3.jpg — Rodrigo César — Public domain — https://commons.wikimedia.org/wiki/File:Mixing_console.jpg
+- hs_2026-12-06_05_c6.jpg — Max Rayden — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mixing_and_mastering.jpg
+- hs_2026-12-06_05_c7.jpg — Jason Meredith — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Cables_%26_Monitor_headphones,_Downtown_Recording.jpg

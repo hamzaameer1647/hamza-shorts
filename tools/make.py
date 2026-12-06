@@ -12,8 +12,9 @@ Videos WITH a "style" key use the photo styles below. Styles:
   story      - cinematic letterbox, colour graded photo, subtitles (mini story)
   quiz       - purple quiz board, clue cards, 3-2-1 countdown ring, answer reveal
   news       - (2026-12-02) tech-news desk: TRENDING tag, headline, photo card, lower-third strip, scrolling ticker
+  beforeafter- (2026-12-06) title band, photo card, PEHLE (red) vs AB (green) comparison cards; keys before/after/after_at/after_sent (sentence index when AB pops in)
 Karaoke captions: set "captions": True on a video and give every scene "say" (Roman Urdu, same . ? ! , structure as tts).
-  Caption-ready layouts: fullbleed, story, polaroid, news, map, countdown (2026-12-03). split/chat/mythfact/quiz still need a caption mode.
+  Caption-ready layouts: fullbleed, story, polaroid, news, map, countdown (2026-12-03), beforeafter (2026-12-06). split/chat/mythfact/quiz still need a caption mode.
 Scene keys: title, sub, tts, photo, badge, kb, and per style: q/a, myth/fact, cap, place, kind(clue|timer|answer), hold.
 Run: python3 make.py [video_id ...]   (needs content.py, models/, photos/)
 """
@@ -520,9 +521,10 @@ def st_story(v, sc, i, n):
         f, ls = fit(td, sc["title"], "crimson_b", 92 if i == 0 else 76, 780, 3); hh = block_h(ls, f); y = BAR + 40
         td.rounded_rectangle((40, y - 16, 910, y + hh + 16), 18, fill=(0, 0, 0, 150))
         y = draw_rich(td, ls, f, CX, y, fill=(255, 255, 255), hl=acc)
-        if sc.get("sub"):
-            sf_, sl = fit(td, sc["sub"], "crimson_sb", 46, 780, 2)
-            draw_rich(td, sl, sf_, CX, y + 34, fill=(255, 245, 225), hl=acc, stroke=3)
+        if sc.get("sub"):  # 2026-12-06: sub in its own solid dark box (thin serif was hard to read over bright photos)
+            sf_, sl = fit(td, sc["sub"], "inter_b", 40, 760, 2, 30); sh = block_h(sl, sf_)
+            td.rounded_rectangle((70, y + 30, 880, y + 30 + sh + 28), 16, fill=(0, 0, 0, 205))
+            draw_rich(td, sl, sf_, CX, y + 44, fill=(255, 245, 225), hl=acc)
         return dict(base=base, layers=[(L, 0, "fade"), (T, 0.1, "fade")], acc=acc, cap_y=1290)
     big = i == 0
     f, ls = fit(td, sc["title"], "crimson_b", 96 if big else 74, W - 140, 4)
@@ -627,8 +629,53 @@ def st_news(v, sc, i, n):
         layers.append((Bg, 0.15, "pop"))
     return dict(base=base, layers=layers, acc=acc, cap_y=1270)
 
+def st_beforeafter(v, sc, i, n):
+    """BEFOREAFTER (new 2026-12-06, caption-ready): title band on top, rounded photo card with Ken Burns, and under it a
+    PEHLE (red) vs AB (green) comparison row. Scene keys "before" / "after" (short Roman Hindi); the AB card pops in at the
+    2nd sentence (or "after_at" s). Scenes without before/after get a taller photo card + "sub" line. Karaoke captions y~1400."""
+    acc = tuple(v.get("accent", (0, 200, 140))); bg = tuple(v.get("panel", (14, 18, 30)))
+    red, green = (226, 64, 64), (36, 178, 98)
+    yy = np.linspace(0, 1, H)[:, None, None]
+    B = Image.fromarray(np.broadcast_to(np.array(bg) * (1 - yy * 0.35) + np.array(acc) * yy * 0.12, (H, W, 3)).astype(np.uint8))
+    bd = ImageDraw.Draw(B, "RGBA")
+    for k in range(0, W + H, 90): bd.line((k, 0, k - H, H), fill=(255, 255, 255, 7), width=2)
+    ba = bool(sc.get("before") or sc.get("after"))
+    cx0, cy0, cw = 60, 450, W - 120; ch = 470 if ba else 640
+    bd.rounded_rectangle((cx0 - 8, cy0 - 8, cx0 + cw + 8, cy0 + ch + 8), 40, fill=(255, 255, 255, 255))
+    img = photo(sc["photo"]); mode = sc.get("kb", KB_MODES[i % 5]); m = rounded_mask(cw, ch, 32)
+    def base(p):
+        b = B.copy(); b.paste(kb(img, cw, ch, p, mode, 0.12), (cx0, cy0), m); return b.convert("RGBA")
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    cf = fnt("inter_xb", 30); pill(d, v["category"], cf, 60, 110, acc + (255,), bg, align="left")
+    d.text((900, 140), "HAMZA AMEER", font=fnt("inter_b", 28), fill=(220, 225, 235), anchor="rm")
+    credit(d, sc["photo"], y=cy0 + ch - 42, x=cx0 + 22)
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    f, ls = fit(td, sc["title"], "inter_xb", 80, 840, 2, 48); hh = block_h(ls, f)
+    draw_rich(td, ls, f, 64, 205 + (220 - hh) / 2, align="left", hl=acc)
+    layers = [(L, 0, "fade"), (T, 0, "left")]
+    if ba:
+        y0, y1 = cy0 + ch + 30, cy0 + ch + 30 + 275
+        for key, x0, col, lab, ts in (("before", 60, red, "PEHLE ✗", 0.1), ("after", 500, green, "AB ✓", None)):
+            if not sc.get(key): continue
+            C = Image.new("RGBA", (W, H)); cd = ImageDraw.Draw(C)
+            cd.rounded_rectangle((x0, y0, x0 + 420, y1), 28, fill=(255, 255, 255, 245))
+            cd.rounded_rectangle((x0, y0, x0 + 420, y0 + 66), 28, fill=col + (255,)); cd.rectangle((x0, y0 + 40, x0 + 420, y0 + 66), fill=col + (255,))
+            cd.text((x0 + 210, y0 + 34), lab, font=fnt("dejavu_b", 36), fill=(255, 255, 255), anchor="mm")
+            tf, tl = fit(cd, sc[key], "inter_b", 40, 370, 4, 26)
+            draw_rich(cd, tl, tf, x0 + 210, y0 + 66 + (209 - block_h(tl, tf)) / 2, fill=(25, 25, 30), hl=col)
+            if ts is None: ts = sc.get("after_at", next(iter(sc.get("_sent_t", [])[sc.get("after_sent", 1):]), 1.2))
+            layers.append((C, ts, "pop" if key == "after" else "up"))
+        return dict(base=base, layers=layers, acc=acc, cap_y=1400)
+    if sc.get("sub"):
+        S = Image.new("RGBA", (W, H)); sd = ImageDraw.Draw(S)
+        sf_, sl = fit(sd, sc["sub"], "inter_b", 42, 820, 2, 30); sh = block_h(sl, sf_)
+        sd.rounded_rectangle((60, cy0 + ch + 30, 920, cy0 + ch + 30 + sh + 30), 22, fill=acc + (235,))
+        draw_rich(sd, sl, sf_, 490, cy0 + ch + 45, fill=bg, hl=(255, 255, 255))
+        layers.append((S, 0.25, "up"))
+    return dict(base=base, layers=layers, acc=acc, cap_y=1400)
+
 STYLES = dict(fullbleed=st_fullbleed, split=st_split, countdown=st_countdown, chat=st_chat, mythfact=st_mythfact,
-              polaroid=st_polaroid, map=st_map, story=st_story, quiz=st_quiz, news=st_news)
+              polaroid=st_polaroid, map=st_map, story=st_story, quiz=st_quiz, news=st_news, beforeafter=st_beforeafter)
 
 # ---------------------------------------------------------------- karaoke captions (2026-12-02)
 # Scene key "say": Roman Urdu text of the tts with the SAME sentence (. ? !) and comma structure. Shown 2-3 words at a time,
@@ -737,7 +784,7 @@ def transition(prev, cur, k, kind):
     return (prev * (1 - k) + cur * k).astype(np.uint8)
 
 STYLE_TRANS = dict(fullbleed="zoom", split="slide", countdown="flash", chat="fade", mythfact="wipe",
-                   polaroid="slide", map="fade", story="fade", quiz="flash", news="whip")
+                   polaroid="slide", map="fade", story="fade", quiz="flash", news="whip", beforeafter="wipe")
 
 def render_video(v, durs, out):
     style = STYLES[v["style"]]; n = len(v["scenes"]); total = sum(durs)

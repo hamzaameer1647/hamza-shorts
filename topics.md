@@ -11,7 +11,7 @@
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
 
 ## Travel series counter
-- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec). Next travel video = Day 8 (increase by 1 each day).
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec). Next travel video = Day 9 (increase by 1 each day).
 
 ## 2026-11-29 (trending)
 - Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
@@ -44,7 +44,7 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec). Next = Day 4 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec). Next = Day 5 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
@@ -100,3 +100,18 @@
 - 04 Trending | Google Pillowfort (Google Labs, 3 Dec 2026; idea/sketch se playable 2D/3D game, pause + draw edits, share link/remix; rollout US, India, Japan, Mexico, Nigeria, Pakistan, Philippines, 18+) | news | news explainer | bold promise "game ke liye coding nahi, sirf idea"
 - 05 AI Tools Day 3 | Napkin AI (free plan, weekly credits; text » mind map / flowchart / infographic; PNG + PDF export) | countdown | top-3 countdown (series) | surprising "lamba text, ek click mein diagram"
 - Upload status 2026-12-05: 01 LinkedIn + 02 Mobile repair uploaded and Public (~07:40 Riyadh). Then Hamza's computer went offline during upload 03, so 03/04/05 waited. Retry ~08:45-09:00 Riyadh: 03 UAE draft (_t-qZsCRrU4) set Public, 04 Pillowfort (gbDSXVybXWk) and 05 Napkin AI (6AUXmmK-SbY) uploaded Public. All 5 of 5 Dec are Public. Note: a duplicate PRIVATE draft "04 Trending Google Pillowfort" (-n35sVCLavg) was created by an interrupted upload call; it stays private (Hamza can delete it in Studio).
+
+## Performance log 2026-12-06 (YouTube Studio views, Shorts of last 7 days; checked ~16:20 Riyadh)
+- Top 3: Google Pillowfort 126 (Trending, news style, news explainer, bold-promise hook "game ke liye coding nahi, sirf idea"; launch that named India + Pakistan); AI se PPT 2 minute 89 (AI, fullbleed, before/after, scenario question hook); AI se CV check 78 (Career, story, before/after, question hook). Next: LinkedIn headline 65 (story, before/after), Print + Photocopy 57, Perplexity Day 2 44, Spotify Wrapped 41.
+- Bottom 3 (recent): Interview AI story 8, Voice-over Q&A 9, CV service story 11 / UAE Day 7 11 (polaroid). Old: AI Quiz 4.
+- Avg view % (vidIQ, 29 Nov-5 Dec): mostly 32-60%; best Bakery myth/fact 62%, Egypt 53%, Print center 40%.
+- Lesson: a fresh tech launch that clearly works in India + Pakistan is the new #1 (Pillowfort 126). "AI se <office task>" before/after stays strong. Kamai mini-stories and polaroid travel are weakest -> today: kamai as numbered steps (countdown), travel back on map style (Egypt/Thailand did better on map), trending = Android launch with country notes, new before/after style for the AI trick.
+- Countries (vidIQ audience_geography, 8 Nov-5 Dec): Pakistan 230 views (44%), India 201 (39%), Saudi Arabia 87 (17%). India's share is rising (32% on 5 Dec) but engagement is low (37 engaged views, avg 12 s). Per-video India filter returned no usable data yet.
+
+## 2026-12-06 (5 Shorts, voice 1.20-1.36 sentence mode, karaoke captions on all) — slot | topic | style | format | hook
+- 01 AI | AI se professional message (chhutti + kaam late before/after; prompt "chhota, polite aur professional banao"; naam/tareekh/time khud check) | beforeafter (NEW style) | before/after | question "Boss ko message likhne mein darr lagta hai?"
+- 02 Kamai | Dukaanon ka social media sambhalo (free sample page, phone photo tips, AI caption + post plan, fees likh kar; no income guarantee) | countdown | step-by-step (4 steps) | observation "mohalle ki har dukaan ko Instagram/WhatsApp par grahak chahiye"
+- 03 Travel | Day 8 Indonesia (Borobudur, Prambanan, Ulun Danu Bratan, Mount Bromo, bonus Komodo dragon; end Tanah Lot) | map | travel spots | series hook + "17 hazaar se zyada islands"
+- 04 Trending | Android December 2026 Drop (1 Dec): Tap to Share (Google Photos; Pixel, Xiaomi 17/18 Pro, Oppo Find X10, Motorola; Samsung later), Photos video maker (global), Family group in Settings (global); desc notes Android Auto Gemini + Ask Family Link not in Pakistan | fullbleed | top-3 list | news "Google ne Android mein 7 naye features daale" 
+- 05 AI Tools Day 4 | ElevenLabs (free plan 10k credits/month ~10 min TTS; sound effects, music, speech to text; free = no commercial use; don't clone voices without permission) | story | Q&A (series) | surprising "Mic nahi, studio nahi, phir bhi saaf awaaz!"
+- Pace (Roman say words / audio): 2.78, 2.86, 2.82, 2.65, 2.79 words/s. Durations 40.3 / 42.7 / 33.7 / 34.4 / 40.5 s.
