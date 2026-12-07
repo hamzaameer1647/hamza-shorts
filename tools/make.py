@@ -986,7 +986,25 @@ def build_audio(k, v, wd):
                     f"{wd}/mix.wav"], check=True)
     return durs
 
+# 2026-12-07: Hamza's strict instruction - these words must never appear (voice, captions, on-screen text, titles, descriptions).
+BANNED_WORDS = ["punwaran", "pun waran", "pun-waran", "punvaran", "panwaran", "punwaaran", "पुनवारण", "पुन्वारन", "पनवारन", "पुनवारन", "पुन वारण"]
+def check_banned(extra_texts=()):
+    """Fail the build if a banned word appears anywhere in content.py (all string values) or in extra texts (titles/descriptions)."""
+    def walk(o):
+        if isinstance(o, str): yield o
+        elif isinstance(o, dict):
+            for x in o.values(): yield from walk(x)
+        elif isinstance(o, (list, tuple)):
+            for x in o: yield from walk(x)
+    norm = lambda s: re.sub(r"[\s\-_]+", "", s.lower())
+    bad = [norm(b) for b in BANNED_WORDS]
+    for s in list(walk(VIDEOS)) + list(walk(CREDITS)) + list(walk(getattr(content, "META_YT", {}))) + list(extra_texts):
+        n = norm(s)
+        for b in bad:
+            if b in n: raise SystemExit(f"BANNED WORD found ({b!r}) in: {s[:120]!r}")
+
 def main(which):
+    check_banned()
     from kokoro_onnx import Kokoro
     k = Kokoro("models/kokoro-v1.0.onnx", "models/voices-v1.0.bin")
     os.makedirs("out", exist_ok=True)
@@ -1097,5 +1115,5 @@ def legacy_one(k, v):
                     "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", f"out/{v['id']}.mp4"], check=True)
 
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["preview"]: preview(sys.argv[2:])
+    if sys.argv[1:2] == ["preview"]: check_banned(); preview(sys.argv[2:])
     else: main(sys.argv[1:])

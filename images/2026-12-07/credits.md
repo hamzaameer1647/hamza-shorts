@@ -1,0 +1,32 @@
+# Photo credits 2026-12-07 (Wikimedia Commons)
+
+- hs_2026-12-07_01_4.jpg: Breather / CC0 - https://commons.wikimedia.org/wiki/File:Minimalist_meeting_room_(Unsplash).jpg
+- hs_2026-12-07_01_12.jpg: www.Pixel.la Free Stock Photos / CC0 - https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg
+- hs_2026-12-07_01_13.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Person_writing_in_notebook_while_using_laptop_at_a_modern_workspace.jpg
+- hs_2026-12-07_01_20.jpg: Basile Morin / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Reception_desks_of_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg
+- hs_2026-12-07_01_30.jpg: www.Pixel.la Free Stock Photos / CC0 - https://commons.wikimedia.org/wiki/File:Coffee-iphone-laptop-notebook_(24030510540).jpg
+- hs_2026-12-07_02_4.jpg: Arjun01 / Public domain - https://commons.wikimedia.org/wiki/File:Potted_Aloe_vera_plant.jpg
+- hs_2026-12-07_02_11.jpg: Spnq / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Epipremnum_aureum_(Marble_Queen)_houseplant_(2).png
+- hs_2026-12-07_02_21.jpg: Judgefloro / CC0 - https://commons.wikimedia.org/wiki/File:5904Farm_Ready_Seedling_Facility_East_West_Seed_Philippines_21.jpg
+- hs_2026-12-07_02_25.jpg: Mutney / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Plants_for_sale_at_Dobbies_Garden_Centre,_Lelant,_Cornwall_-_October_2025.jpg
+- hs_2026-12-07_02_28.jpg: RubyGoes / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Plant_Shop_(31829366850).jpg
+- hs_2026-12-07_02_29.jpg: Joseph Mischyshyn / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Moycullen_-_Handcraft_Shop_-_Potted_Plants_by_Vine-Covered_Wall_-_geograph.org.uk_-_3769061.jpg
+- hs_2026-12-07_02_34.jpg: Acabashi / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Copped_Hall_kitchen_walled_garden,_plant_pot_stack,_Essex,_England.jpg
+- hs_2026-12-07_03_0.jpg: Dang Son / CC0 - https://commons.wikimedia.org/wiki/File:12-Chureito-pagoda-and-Mount-Fuji-Japan_(29677439878).jpg
+- hs_2026-12-07_03_2.jpg: Supanut Arunoprayote / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Chureito_Pagoda_and_Mount_Fuji_20241022.jpg
+- hs_2026-12-07_03_4.jpg: Basile Morin / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg
+- hs_2026-12-07_03_12.jpg: Jaycangel / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Kinkaku-ji_the_Golden_Temple_in_Kyoto_overlooking_the_lake_-_high_rez.JPG
+- hs_2026-12-07_03_16.jpg: Basile Morin / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Water_reflection_of_Kinkaku-ji_Temple_with_blue_sky_and_white_clouds,_Kyoto,_Japan.jpg
+- hs_2026-12-07_03_20.jpg: Gorgo / Public domain - https://commons.wikimedia.org/wiki/File:Himeji_Castle_0804_1.jpg
+- hs_2026-12-07_03_32.jpg: Benh LIEU SONG / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Arashiyama_Bamboo_Grove_Benh_2018-10-17.jpg
+- hs_2026-12-07_04_0.jpg: Alejandro Escamilla / CC0 - https://commons.wikimedia.org/wiki/File:Iphone,_macbook_and_smartphone_on_a_table_(Unsplash).jpg
+- hs_2026-12-07_04_2.jpg: JESHOOTS.COM / CC0 - https://commons.wikimedia.org/wiki/File:White_work_table_with_notes,_smartphone_and_laptop_(Unsplash).jpg
+- hs_2026-12-07_04_3.jpg: Gabriel Santiago / CC0 - https://commons.wikimedia.org/wiki/File:Colored_pen_and_smartphone_on_a_table_(Unsplash_36nRvt6EP2I).jpg
+- hs_2026-12-07_04_5.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Morning_setting_with_a_banana,_vintage_clock,_and_smartphone_on_a_table_during_bright_daylight.jpg
+- hs_2026-12-07_04_13.jpg: Stimpy / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Departure_board_in_gates_A_at_Zurich_International_Airport.jpg
+- hs_2026-12-07_04_15.jpg: Fuzz (Pixabay) / CC0 - https://commons.wikimedia.org/wiki/File:Kieran.jpg
+- hs_2026-12-07_04_23.jpg: Kurt Kaiser / CC0 - https://commons.wikimedia.org/wiki/File:Bed_in_hotel_room_2.jpg
+- hs_2026-12-07_05_1.jpg: Unknown author (Unsplash) / CC0 - https://commons.wikimedia.org/wiki/File:Desktop_with_laptop_and_calculator_(Unsplash).jpg
+- hs_2026-12-07_05_12.jpg: PattayaPatrol / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:DFC_6358_Interior_of_a_converted_aircraft_cabin_featuring_a_long_conference_table_with_black_chairs_overhead_bins_and_passenger_seats_still_visible_along_the_sides_set_up_as_a_meeting_or_training_space.jpg
+- hs_2026-12-07_05_15.jpg: DERDAKI ILIAS / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wikicamp_Morocco_2026_Day_2_-_Workshop_session_in_a_conference_room_-_125.jpg
+- hs_2026-12-07_05_29.jpg: evergladesnps (NPS) / Public domain - https://commons.wikimedia.org/wiki/File:Multipurpose_room_at_the_Guy_Bradley_Visitor_Center_(53412702349).jpg
