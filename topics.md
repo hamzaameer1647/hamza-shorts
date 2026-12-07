@@ -11,7 +11,7 @@
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
 
 ## Travel series counter
-- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec). Next travel video = Day 9 (increase by 1 each day).
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec). Next travel video = Day 10 (increase by 1 each day).
 
 ## 2026-11-29 (trending)
 - Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
@@ -44,7 +44,7 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec). Next = Day 5 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec). Next = Day 6 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
@@ -116,3 +116,20 @@
 - 05 AI Tools Day 4 | ElevenLabs (free plan 10k credits/month ~10 min TTS; sound effects, music, speech to text; free = no commercial use; don't clone voices without permission) | story | Q&A (series) | surprising "Mic nahi, studio nahi, phir bhi saaf awaaz!"
 - Pace (Roman say words / audio): 2.78, 2.86, 2.82, 2.65, 2.79 words/s. Durations 40.3 / 42.7 / 33.7 / 34.4 / 40.5 s.
 - Upload status 2026-12-06: all 5 uploaded and Public on channel "Hamza Ameer" (~17:25-17:40 Riyadh): 01 eE_g9hcejZA, 02 MCBoIyaDToc, 03 w9_-NeWrPuw, 04 ndTAEEIdr7o, 05 1a6hdCmLCPM. Photos came via the canvas/base64 fallback (browser downloads did not reach Downloads today).
+
+## Performance log 2026-12-07 (YouTube Studio views, Shorts of last 7 days; checked ~16:20 Riyadh)
+- Top 3: Google Pillowfort 131 (Trending, news style, news explainer, bold-promise hook; launch naming India + Pakistan); AI se PPT 2 minute 90 (AI, fullbleed, before/after, scenario question hook); AI se CV check 78 (Career, story, before/after, question hook). Next: LinkedIn headline 66, Print + Photocopy 58, AI professional message 49 (1 day old, beforeafter), Perplexity Day 2 45, Spotify Wrapped 42, Indonesia Day 8 40 (1 day old, map - best travel start so far).
+- Bottom 3: AI Quiz 4 (quiz), Interview AI story 8, Voice-over Q&A 9. Weak recent: ElevenLabs Day 4 12 (story), UAE Day 7 13 (polaroid), CV service story 13, Jordan 13.
+- Avg view % (vidIQ, 30 Nov-6 Dec): mostly 30-60%; best Bakery myth/fact 62%, Thailand 59%, Canva templates 59%, Egypt 53%; PPT 38%, CV check 32% (big views, lower retention). Only 1 subscriber gained from Shorts in the week (Print center).
+- Lesson: AI launches usable in India/Pakistan + "AI se <office/job task>" stay #1; story style keeps underperforming (ElevenLabs, Interview, CV service) -> no story today. Myth/fact had best retention -> used for business. Travel on map/countdown beats polaroid.
+- Countries (Studio > Audience > Top geographies, last 28 days): Pakistan 29.5%, India 22.2%, Saudi Arabia 7.3%. vidIQ credits ran out after one call (audience_geography failed: "Not enough credits"), so Studio fallback was used; per-video India data not available.
+
+## 2026-12-07 (5 Shorts, voice 1.20-1.34 sentence mode, karaoke captions on all) — slot | topic | style | format | hook
+- 01 Career | "Tell me about yourself" ka 30 second jawab AI se (CV + job ad do, 3 hisse: abhi/seekha/ye job kyun, example commerce graduate + Excel/Tally, sirf sach, 3 baar practice) | fullbleed | step-by-step + example | question/problem "Interview ka pehla sawal... yahin atak jaate hain"
+- 02 Business | Ghar ki chhat/balcony se plant nursery (4 galat baatein: badi zameen, har paudha khareedna, koi bhi paudha, dukaan zaroori; bonus gift plants; no income guarantee) | polaroid (green paper) | myth vs fact | observation question "chhat ya balcony khaali hai?"
+- 03 Travel | Day 9 Japan (top-5 countdown: Arashiyama bamboo, Himeji Castle 400+ saal, Kinkaku-ji, Fushimi Inari torii, Mount Fuji 3776 m from Chureito Pagoda) | countdown | top-5 countdown | series hook
+- 04 Trending | Tasks in Gemini free (India free from 17 Nov 2026, 190 countries from 2 Dec 2026 except EEA/UK/Switzerland/Nigeria; briefing, flight/hotel price watch, research report; Chat » Task; 15 tasks at once free; 18+; calls/payments US only; Pakistan: check app) | news | news explainer | bold promise "Gemini ab aap ke kaam khud karega, free"
+- 05 AI Tools Day 5 | Gamma (free plan 400 AI credits one-time, up to 10 cards per generation, PPT/PDF export on free, Made with Gamma badge) | beforeafter | step-by-step (series) | bold promise "Ek line likho, poori presentation taiyaar"
+- Pace (Roman say words / audio): 2.87, 2.72, 2.79, 3.11, 2.65 words/s. Durations 44.6 / 41.5 / 40.8 / 44.7 / 40.7 s.
+- Upload status 2026-12-07: all 5 uploaded and Public on channel "Hamza Ameer" (~16:55-17:10 Riyadh): 01 qi_SggHry1Y, 02 WwVBFcvibR8, 03 hJFvx29Eor8, 04 DU9ot515ojE, 05 WiQGICWYWR0. Photos via canvas/base64 fallback (browser downloads still do not reach Downloads).
+- make.py: BANNED_WORDS guard added (the word Hamza banned may never appear; build fails if it does).
