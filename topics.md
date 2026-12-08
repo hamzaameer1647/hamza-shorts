@@ -11,7 +11,7 @@
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
 
 ## Travel series counter
-- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec). Next travel video = Day 10 (increase by 1 each day).
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec). Next travel video = Day 11 (increase by 1 each day).
 
 ## 2026-11-29 (trending)
 - Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
@@ -44,7 +44,7 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec). Next = Day 6 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec). Next = Day 7 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
@@ -133,3 +133,18 @@
 - Pace (Roman say words / audio): 2.87, 2.72, 2.79, 3.11, 2.65 words/s. Durations 44.6 / 41.5 / 40.8 / 44.7 / 40.7 s.
 - Upload status 2026-12-07: all 5 uploaded and Public on channel "Hamza Ameer" (~16:55-17:10 Riyadh): 01 qi_SggHry1Y, 02 WwVBFcvibR8, 03 hJFvx29Eor8, 04 DU9ot515ojE, 05 WiQGICWYWR0. Photos via canvas/base64 fallback (browser downloads still do not reach Downloads).
 - make.py: BANNED_WORDS guard added (the word Hamza banned may never appear; build fails if it does).
+
+## Performance log 2026-12-08 (YouTube Studio views, Shorts of last 7 days; checked ~16:25 Riyadh)
+- Top 3: Google Pillowfort 131 (Trending, news style, news explainer, bold-promise hook); AI se PPT 2 minute 90 (AI, fullbleed, before/after, scenario question hook); AI se CV check 78 (Career, story, before/after). Next: LinkedIn headline 66, AI professional message 50 (beforeafter), Perplexity Day 2 45, Spotify Wrapped 43, Indonesia Day 8 41 (map), Dukaan Instagram 36 (countdown, 1 comment), Plant nursery 34 in <1 day (polaroid, myth vs fact - best day-1 start of 7 Dec).
+- Bottom 3: Japan Day 9 4 (countdown travel, 1 day old), Gamma Day 5 6 (beforeafter series), Tell me about yourself 9 (fullbleed). Old: AI Quiz 4.
+- Lesson: travel on map style (Indonesia 41) far beats countdown travel (Japan 4) -> Day 10 back on map. Kamai with a fresh angle (plant nursery myth/fact 34 on day 1) works; AI Tools series is weak on day 1 -> stronger everyday-use hook today (English line fix). vidIQ credits still empty (audience_geography failed: "Not enough credits") -> Studio fallback.
+- Countries (Studio > Audience > Top geographies, last 28 days): Pakistan 33.3%, India 20.8%, Saudi Arabia 6.8%. Per-video India data not available.
+
+## 2026-12-08 (5 Shorts, voice 1.20-1.36 sentence mode, karaoke captions on all) — slot | topic | style | format | hook
+- 01 AI | Haath se likhi list ki photo » Excel table (ChatGPT/Gemini, prompt "table banao: item, quantity, rate, total", copy-paste Excel/Google Sheets, total khud check) | beforeafter | before/after + steps | question "haath se likhi list, 10 second mein Excel table?"
+- 02 Kamai | Ghar se mehndi lagaane ka kaam, shaadi season (kya chahiye, kaise seekhein, grahak Instagram/WhatsApp, rate simple vs dulhan, sirf natural mehndi + patch test; no income guarantee) | fullbleed | Q&A (5 sawal) | observation "shaadi ka season hai, mehndi walon ki maang"
+- 03 Travel | Day 10 Switzerland (Matterhorn 4478 m, Jungfraujoch 3454 m Top of Europe station, Lucerne Chapel Bridge, Lauterbrunnen 72 jharne + Staubbach, Chillon Castle Lake Geneva; end Jungfrau view) | map | travel spots | series hook
+- 04 Trending | Instagram AI label rule (2 Dec 2026, per TheStreet/Droidfeats/Online-Tech-Tips: unlabeled realistic AI photo/video not recommended to non-followers in Explore/Reels; post stays; cartoon/animation/minor AI edits exempt; repeat = whole profile loses recommendations; label does not reduce reach; region not stated by Meta) | countdown | top-3 list (news) | warning question "Instagram par AI photo daalte ho?"
+- 05 AI Tools Day 6 | QuillBot Paraphraser (free: 125 words per go, Standard + Fluency modes per QuillBot help center; example "I am wanting leave tomorrow" » "I would like to take leave tomorrow"; check meaning) | polaroid (blue paper) | step-by-step + example (series) | question "angrezi ka vaakya ajeeb lagta hai?"
+- Pace (Roman say words / audio): 2.71, 2.72, 2.64, 2.85, 2.67 words/s. Durations 38.8 / 41.5 / 36.0 / 37.6 / 37.5 s.
+- Upload status 2026-12-08: all 5 uploaded Public on channel "Hamza Ameer" (~16:45-17:05 Riyadh): 01 -HX15VeoQVg, 02 eEpu7sLXAOw, 03 K7uDkACQKPc, 04 AIBnMWkMsQE, 05 (QuillBot) processing at check time. Photos via canvas/base64 fallback (browser downloads still do not reach Downloads).
