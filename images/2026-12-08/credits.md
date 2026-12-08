@@ -1,0 +1,29 @@
+# Photo credits 2026-12-08 (Wikimedia Commons)
+
+- hs_2026-12-08_01_0.jpg: Tookapic / CC0 - https://commons.wikimedia.org/wiki/File:Pen-writing-notes-studying.jpg
+- hs_2026-12-08_01_3.jpg: psubhashish / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Hindi_notations_on_products,_stationery_shop,_Delhi.jpeg
+- hs_2026-12-08_01_6.jpg: Alejandro Escamilla / CC0 - https://commons.wikimedia.org/wiki/File:Man_typing_on_laptop_(Unsplash).jpg
+- hs_2026-12-08_01_7.jpg: Alejandro Escamilla / CC0 - https://commons.wikimedia.org/wiki/File:Man_with_smartphone_and_laptop_(Unsplash).jpg
+- hs_2026-12-08_01_10.jpg: Simon Hattinga Verschure / CC0 - https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg
+- hs_2026-12-08_02_12.jpg: Jyothis / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mehndi_design.jpg
+- hs_2026-12-08_02_13.jpg: Obusaranya sekar / CC0 - https://commons.wikimedia.org/wiki/File:Mehndi_design_photography.jpg
+- hs_2026-12-08_02_15.jpg: akshatsgi / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Henna_on_the_hand_of_a_bride,_India_(2016).jpg
+- hs_2026-12-08_02_17.jpg: Apurv013 / CC0 - https://commons.wikimedia.org/wiki/File:Brides_hand_full_of_Mehendi.jpg
+- hs_2026-12-08_02_20.jpg: Iramuthusamy / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Bridal_Mehndi.JPG
+- hs_2026-12-08_02_23.jpg: S.Elaiyaraja / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Natural_Hand_Design_for_South_India.jpg
+- hs_2026-12-08_03_24.jpg: Sam Ferrara / CC0 - https://commons.wikimedia.org/wiki/File:Matterhorn_sunset_2016_(Unsplash).jpg
+- hs_2026-12-08_03_26.jpg: Ximonic (Simo Rasanen) / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Matterhorn_as_seen_from_Zermatt,_Wallis,_Switzerland,_2012_August.jpg
+- hs_2026-12-08_03_27.jpg: Leonhard Lenz / CC0 - https://commons.wikimedia.org/wiki/File:Jungfrau_seen_from_viewpoint_Sphinx_at_Jungfraujoch_2022-10-02_01.jpg
+- hs_2026-12-08_03_28.jpg: Roy Egloff / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:CH.BE.Grindelwald_2021-04-20_Jungfraujoch_Sphinx-Observatory.jpg
+- hs_2026-12-08_03_30.jpg: Godot13 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Chapel_Bridge_(Kapellbr%C3%BCcke),_Lucerne,_Switzerland_02.jpg
+- hs_2026-12-08_03_32.jpg: Sabrina Schreiber / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lauterbrunnen_Staubbach_Falls.jpg
+- hs_2026-12-08_03_33.jpg: Giles Laurent / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg
+- hs_2026-12-08_03_35.jpg: Daniel Schwen / CC BY-SA 2.5 - https://commons.wikimedia.org/wiki/File:CH_Landwasser_2.jpg
+- hs_2026-12-08_04_36.jpg: James Sutton / CC0 - https://commons.wikimedia.org/wiki/File:Smartphone_photographer_(Unsplash).jpg
+- hs_2026-12-08_04_39.jpg: David Revoy / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Penciling_on_Wacom_Cintiq_13HD_by_David_Revoy.jpg
+- hs_2026-12-08_04_40.jpg: Spnq / CC0 - https://commons.wikimedia.org/wiki/File:Minimalistic_workspace_with_tablet.jpg
+- hs_2026-12-08_04_42.jpg: Santeri Viinamaki / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_blank_white_screen.jpg
+- hs_2026-12-08_05_43.jpg: www.Pixel.la Free Stock Photos / CC0 - https://commons.wikimedia.org/wiki/File:Hand-laptop-notebook-typing_(23698140194).jpg
+- hs_2026-12-08_05_44.jpg: Gary Todd / CC0 - https://commons.wikimedia.org/wiki/File:Sias_Library_-_Students_Studying_2017.jpg
+- hs_2026-12-08_05_46.jpg: Milica Buha / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Serbian-English_and_English-Serbian_dictionaries.jpg
+- hs_2026-12-08_05_47.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Focused_individual_working_on_a_laptop_at_a_desk_with_a_planner_and_smartphone_in_a_cozy_indoor_setting.jpg
