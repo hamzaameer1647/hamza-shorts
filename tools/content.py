@@ -116,10 +116,10 @@ VIDEOS = [
  {"id": "04_Trending_Instagram_AI_Label", "style": "countdown", "format": "top-3 list (news)", "mood": "tense", "speed": 1.28,
   "category": "TRENDING • INSTAGRAM", "accent": (225, 48, 108), "panel": (24, 12, 22), "captions": True, "cap_accent": (255, 90, 150),
   "scenes": [
-   {"photo": P("04_42"), "big": "NEW", "title": "Instagram ka *naya AI rule*", "sub": "AI photo daalte ho? Ye jaan lo",
+   {"photo": P("04_42"), "big": "NEW", "title": "*Naya AI rule*", "sub": "Instagram par AI photo daalte ho? Ye jaan lo",
     "tts": "[Instagram] पर ए आई वाली फ़ोटो डालते हो? तो ये नया [rule] जान लो!",
     "say": "Instagram par AI wali photo daalte ho? To ye naya rule jaan lo!"},
-   {"photo": P("04_36"), "big": "2 DEC", "title": "Bina label = *no reach*", "sub": "Asli jaisi AI photo/video • naye log nahi dekhenge",
+   {"photo": P("04_36"), "title": "2 Dec se: bina label = *no reach*", "sub": "Asli jaisi AI photo/video • naye log nahi dekhenge",
     "tts": "दो दिसंबर से, असली जैसी दिखने वाली ए आई फ़ोटो या वीडियो पर [label] नहीं, तो वो नए लोगों को [recommend] नहीं होगी।",
     "say": "2 December se, asli jaisi dikhne wali AI photo ya video par label nahi, to wo naye logon ko recommend nahi hogi."},
    {"photo": P("04_40"), "badge": "3", "title": "Post *hategi nahi*", "sub": "Bas Explore aur Reels suggestions se bahar",
