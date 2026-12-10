@@ -166,3 +166,5 @@
 - 04 Trending | Nano Banana 3 (Google, 8 Dec 2026; Gemini app, rolling out globally, free with limits, 18+; select one object and edit, transparent background, split into layers; SynthID watermark) | news | news explainer (3 features) | news/bold promise "photo ki koi bhi cheez, ek tap mein badlo"
 - 05 AI Tools Day 7 | Suno (suno.com/app, idea likho » Create; free plan 50 credits daily per Suno help; free songs personal/non-commercial, cannot be monetized) | countdown | step-by-step + free plan (series) | bold promise "ek line likho, AI poora gaana bana dega"
 - New style this week: "ticket" (boarding-pass header, photo card, passport stamp with place name).
+- Pace (Roman say words / audio): ~3.0, ~2.9, ~2.7, 3.05, 2.87 words/s. Durations 43.8 / 44.6 / 39.5 / 41.7 / 35.9 s.
+- Upload status 2026-12-10: all 5 uploaded and Public on channel "Hamza Ameer" (~07:25-07:50 Riyadh): 01 JzFGTYyDXiM, 02 AWX1JVB7tQg, 03 qNhGffbetZA, 04 pV9wXCYhUx0, 05 SnoaMRb1woY. Hamza's computer dropped offline for ~3 min during upload 02; it finished fine after reconnect. Photos via canvas/base64 fallback.
