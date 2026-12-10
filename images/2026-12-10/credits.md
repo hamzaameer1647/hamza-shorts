@@ -1,0 +1,30 @@
+# Photo credits 2026-12-10 (Wikimedia Commons)
+
+- hs_2026-12-10_01_c.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Woman_working_on_her_laptop._External_hard_drive_plugged_into_the_laptop.jpg
+- hs_2026-12-10_01_d.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Middle-aged_woman_using_a_smartphone_with_laptop.jpg
+- hs_2026-12-10_01_e.jpg: perzon seo / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Business_man_and_woman_handshake_in_work_office.jpg
+- hs_2026-12-10_01_f.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Nurse_taking_notes_while_working_on_a_laptop_in_a_medical_office.jpg
+- hs_2026-12-10_02_a.jpg: Papori Bora / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Three_glass_jars_filled_with_homemade_Indian_pickles.jpg
+- hs_2026-12-10_02_b.jpg: Cloud2225 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Homemade_Mango_pickle_North_Indian_style.jpg
+- hs_2026-12-10_02_c.jpg: Nithyasrm / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Mango_pickle_picture.JPG
+- hs_2026-12-10_02_d.jpg: ShahadatHossain / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Mango_pickle_02.jpg
+- hs_2026-12-10_02_e.jpg: Chrystledsouza / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lemon_pickle_(_sweet).JPG
+- hs_2026-12-10_02_f.jpg: Bhaskaranaidu / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Lemon_paccadi.JPG
+- hs_2026-12-10_03_a.jpg: Nicholas Hartmann / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_panorama.jpg
+- hs_2026-12-10_03_b.jpg: Ank Kumar / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Colosseum_exterior_at_night,_Rome,_Italy_(Ank_Kumar)_04.jpg
+- hs_2026-12-10_03_c.jpg: Saffron Blaze / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Rialto_Bridge_Grand_Canal.jpg
+- hs_2026-12-10_03_d.jpg: Saffron Blaze / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Venice_Gondola_Grand_Canal.jpg
+- hs_2026-12-10_03_e.jpg: Saffron Blaze / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:The_Leaning_Tower_of_Pisa_SB.jpeg
+- hs_2026-12-10_03_f.jpg: Nan Palmero / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Florence_Cathedral_-_Duomo_-_Cathedral_of_Santa_Maria_del_Fiore_(51351264861).jpg
+- hs_2026-12-10_03_g.jpg: Glen MacLarty / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Positano-Amalfi_Coast-Italy.jpg
+- hs_2026-12-10_04_a.jpg: Santeri Viinamaki / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_blank_white_screen.jpg
+- hs_2026-12-10_04_b.jpg: Dimitri Tyan / CC0 - https://commons.wikimedia.org/wiki/File:Seeing_the_world_through_the_camera_(Unsplash).jpg
+- hs_2026-12-10_04_c.jpg: Takashi Hososhima / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Traditional_cell_phone_vs_Smart_phone_(8591987743).jpg
+- hs_2026-12-10_04_d.jpg: Dietmar Rabich / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Viktorkirmes_auf_dem_Overbergplatz_--_2014_--_3742.jpg
+- hs_2026-12-10_04_e.jpg: Raniel Diaz / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:It%27s_Beginning_to_Look_A_Lot_Like_Christmas!_(6507951677).jpg
+- hs_2026-12-10_05_b.jpg: Will Fisher / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Neumann_U87_Condenser_Microphone_on_the_piano_-_Studio_A,_In_Your_Ear_Studios.jpg
+- hs_2026-12-10_05_c.jpg: Lilla Frerichs / CC0 - https://commons.wikimedia.org/wiki/File:Ibanez_TCY20EVV_Talman_Acoustic-Electric_Guitar_(Vintage_Violin_finish)_close-up.jpg
+- hs_2026-12-10_05_g.jpg: Lukasz Kobus, European Commission / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:A_tuning_fork_placed_on_sheet_music.jpg
+- hs_2026-12-10_05_h.jpg: Paul Joseph / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Marantz_turntable,_closeup_on_headshell.jpg
+- hs_2026-12-10_05_i.jpg: muzyczny.pl / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Instrument_perkusyjny_TABLA_firmy_Meinl.jpg
+- hs_2026-12-10_05_j.jpg: Naveed.yzi / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Tabla,_musical_instrument..JPG

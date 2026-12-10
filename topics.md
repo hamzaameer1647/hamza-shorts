@@ -11,7 +11,7 @@
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
 
 ## Travel series counter
-- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec). Next travel video = Day 11 (increase by 1 each day).
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec). Next travel video = Day 12 (increase by 1 each day).
 
 ## 2026-11-29 (trending)
 - Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
@@ -44,7 +44,7 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec). Next = Day 7 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec). Next = Day 8 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
@@ -148,3 +148,21 @@
 - 05 AI Tools Day 6 | QuillBot Paraphraser (free: 125 words per go, Standard + Fluency modes per QuillBot help center; example "I am wanting leave tomorrow" » "I would like to take leave tomorrow"; check meaning) | polaroid (blue paper) | step-by-step + example (series) | question "angrezi ka vaakya ajeeb lagta hai?"
 - Pace (Roman say words / audio): 2.71, 2.72, 2.64, 2.85, 2.67 words/s. Durations 38.8 / 41.5 / 36.0 / 37.6 / 37.5 s.
 - Upload status 2026-12-08: all 5 uploaded Public on channel "Hamza Ameer" (~16:45-17:05 Riyadh): 01 -HX15VeoQVg, 02 eEpu7sLXAOw, 03 K7uDkACQKPc, 04 AIBnMWkMsQE, 05 5MO-_gs5a6M (~17:15). Note: the first 05 upload attempt got an empty file (blob set before the fetch finished) and shows "Processing abandoned" in Studio > Content > Videos (not public) - Hamza can delete it there. Photos via canvas/base64 fallback (browser downloads still do not reach Downloads).
+
+## Note 2026-12-09
+- No batch on 9 Dec: the scheduled run (9 Dec 16:17 Riyadh) only fired on 10 Dec ~06:54 Riyadh, so the 10 Dec batch was made then.
+
+## Performance log 2026-12-10 (YouTube Studio views, Shorts of last 7 days; checked ~07:00 Riyadh)
+- Top 3: Google Pillowfort 132 (Trending, news style, news explainer, bold-promise hook; launch naming India + Pakistan); AI se PPT 2 minute 91 (AI, fullbleed, before/after, scenario question hook); LinkedIn headline 66 (Career, story, before/after, question hook). Next: AI professional message 50, Perplexity Day 2 45, Mehndi kamai 44 (fullbleed Q&A, best of 8 Dec), Spotify Wrapped 44, Indonesia Day 8 41, Plant nursery 36 (polaroid myth/fact), Dukaan Instagram 36.
+- Bottom 3: AI se Excel table (handwritten list) 1 (beforeafter, 8 Dec), Instagram AI label 5 (countdown news), Japan Day 9 5 (countdown travel). Also weak: Gamma Day 5 6, QuillBot Day 6 7, Switzerland Day 10 8.
+- Studio "Recent video performance": QuillBot Day 6 had 86% average viewed (good retention, low reach).
+- Lesson: kamai/business on fullbleed Q&A or polaroid myth/fact keeps working (Mehndi 44, Nursery 36); fresh Google AI launches usable in India + Pakistan stay #1 -> today Nano Banana 3 on news style. Countdown style for news/travel is weak -> not used for those today. AI Tools series weak on day 1 -> fun everyday tool (Suno songs) with bold-promise hook.
+- Countries (Studio > Insights > Audience > Top geographies, last 28 days): Pakistan 34.0%, India 19.8%, Saudi Arabia 6.5%. vidIQ credits still empty ("Not enough credits"). Studio: 10 subscribers total, 1.3K views in 28 days, audience 25-34 male.
+
+## 2026-12-10 (5 Shorts, voice 1.23-1.31 sentence mode, karaoke captions on all) — slot | topic | style | format | hook
+- 01 Career | AI se cover letter 1 minute mein (job ad + CV do, phone/pata hata kar; prompt "150 words, simple English, sirf meri CV"; pehli line apni; sirf sach) | fullbleed | before/after + steps | problem question "job form ne cover letter maanga, atak gaye?"
+- 02 Business | Ghar ka achaar business (4 galat baatein: badi factory, 10 flavour, dukaan zaroori, license nahi chahiye; bonus label + tareekh + saaf jar; FSSAI / soobe ki food authority in desc; no income guarantee) | polaroid (cream paper) | myth vs fact | statement "ghar ka achaar, sab taareef karte hain?"
+- 03 Travel | Day 11 Italy (Colosseum ~2000 saal 50k+ log, Venice nahrein, Pisa jhuki meenar, Florence Duomo ~600 saal, Positano Amalfi) | ticket (NEW style) | travel spots | series hook
+- 04 Trending | Nano Banana 3 (Google, 8 Dec 2026; Gemini app, rolling out globally, free with limits, 18+; select one object and edit, transparent background, split into layers; SynthID watermark) | news | news explainer (3 features) | news/bold promise "photo ki koi bhi cheez, ek tap mein badlo"
+- 05 AI Tools Day 7 | Suno (suno.com/app, idea likho » Create; free plan 50 credits daily per Suno help; free songs personal/non-commercial, cannot be monetized) | countdown | step-by-step + free plan (series) | bold promise "ek line likho, AI poora gaana bana dega"
+- New style this week: "ticket" (boarding-pass header, photo card, passport stamp with place name).

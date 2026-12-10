@@ -12,9 +12,10 @@ Videos WITH a "style" key use the photo styles below. Styles:
   story      - cinematic letterbox, colour graded photo, subtitles (mini story)
   quiz       - purple quiz board, clue cards, 3-2-1 countdown ring, answer reveal
   news       - (2026-12-02) tech-news desk: TRENDING tag, headline, photo card, lower-third strip, scrolling ticker
+  ticket     - (2026-12-10) travel boarding pass header (v["country"]), photo card, rotated passport stamp with sc["place"], captions
   beforeafter- (2026-12-06) title band, photo card, PEHLE (red) vs AB (green) comparison cards; keys before/after/after_at/after_sent (sentence index when AB pops in)
 Karaoke captions: set "captions": True on a video and give every scene "say" (Roman Urdu, same . ? ! , structure as tts).
-  Caption-ready layouts: fullbleed, story, polaroid, news, map, countdown (2026-12-03), beforeafter (2026-12-06). split/chat/mythfact/quiz still need a caption mode.
+  Caption-ready layouts: fullbleed, story, polaroid, news, map, countdown (2026-12-03), beforeafter (2026-12-06), ticket (2026-12-10). split/chat/mythfact/quiz still need a caption mode.
 Scene keys: title, sub, tts, photo, badge, kb, and per style: q/a, myth/fact, cap, place, kind(clue|timer|answer), hold.
 Run: python3 make.py [video_id ...]   (needs content.py, models/, photos/)
 """
@@ -674,8 +675,60 @@ def st_beforeafter(v, sc, i, n):
         layers.append((S, 0.25, "up"))
     return dict(base=base, layers=layers, acc=acc, cap_y=1400)
 
+def st_ticket(v, sc, i, n):
+    """TICKET (new 2026-12-10, caption-ready, travel): boarding-pass header (series + country + route), rounded photo card with
+    Ken Burns, a rotated passport-style stamp with the place name that pops in, title under the card, karaoke captions y~1350."""
+    acc = tuple(v.get("accent", (255, 120, 70))); bg = tuple(v.get("panel", (10, 40, 52)))
+    yy = np.linspace(0, 1, H)[:, None, None]
+    B = Image.fromarray(np.broadcast_to(np.array(bg) * (1 - yy * 0.45) + np.array((4, 10, 18)) * yy * 0.45, (H, W, 3)).astype(np.uint8))
+    bd = ImageDraw.Draw(B, "RGBA")
+    rnd = random.Random(7)
+    for _ in range(90):
+        x, y = rnd.randint(0, W), rnd.randint(0, H); r = rnd.choice((2, 2, 3))
+        bd.ellipse((x - r, y - r, x + r, y + r), fill=(255, 255, 255, 30))
+    for k in range(3):  # dotted flight arcs
+        for t in np.linspace(0, 1, 40)[::2]:
+            x = -60 + (W + 120) * t; y = 1720 + k * 60 - math.sin(t * math.pi) * (120 + k * 40)
+            bd.ellipse((x - 3, y - 3, x + 3, y + 3), fill=(255, 255, 255, 50))
+    # boarding pass
+    tx0, ty0, tx1, ty1 = 50, 90, W - 50, 340
+    bd.rounded_rectangle((tx0, ty0, tx1, ty1), 30, fill=(250, 246, 236, 255))
+    bd.rounded_rectangle((tx0, ty0, tx0 + 26, ty1), 0, fill=acc + (255,))
+    for yv in range(ty0 + 18, ty1 - 10, 22): bd.line((760, yv, 760, yv + 10), fill=(120, 120, 120, 255), width=3)
+    for cx in (760,):
+        bd.ellipse((cx - 22, ty0 - 22, cx + 22, ty0 + 22), fill=bg + (255,)); bd.ellipse((cx - 22, ty1 - 22, cx + 22, ty1 + 22), fill=tuple(int(c * 0.6) for c in bg) + (255,))
+    f1 = fnt("mont_xb", 30); f2 = fnt("mont_b", 24)
+    bd.text((100, 128), v["category"], font=f1, fill=acc, anchor="lm")
+    bd.text((100, 172), "BOARDING PASS • HAMZA AMEER", font=f2, fill=(110, 110, 120), anchor="lm")
+    cf, cl = fit(bd, v.get("country", "").upper(), "anton", 104, 600, 1, 60)
+    bd.text((100, 265), v.get("country", "").upper(), font=cf, fill=(20, 24, 34), anchor="lm")
+    pl = emoji_img("✈️", 74); B.paste(pl, (800, 150), pl)
+    bd.text((842, 278), f"{i + 1}/{n}", font=fnt("mont_xb", 40), fill=(20, 24, 34), anchor="mm")
+    cx0, cy0, cw, ch = 60, 400, W - 120, 760
+    bd.rounded_rectangle((cx0 - 10, cy0 - 10, cx0 + cw + 10, cy0 + ch + 10), 44, fill=(255, 255, 255, 255))
+    img = photo(sc["photo"]); mode = sc.get("kb", KB_MODES[i % 5]); m = rounded_mask(cw, ch, 36)
+    def base(p):
+        b = B.copy(); b.paste(kb(img, cw, ch, p, mode, 0.14), (cx0, cy0), m); return b.convert("RGBA")
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    credit(d, sc["photo"], y=cy0 + ch - 44, x=cx0 + 26)
+    layers = [(L, 0, "fade")]
+    if sc.get("place"):
+        S = Image.new("RGBA", (460, 460)); sd = ImageDraw.Draw(S); col = acc + (235,)
+        sd.ellipse((20, 20, 440, 440), outline=col, width=12); sd.ellipse((50, 50, 410, 410), outline=col, width=4)
+        pf, pls = fit(sd, sc["place"].upper(), "anton", 70, 300, 2, 36)
+        draw_rich(sd, pls, pf, 230, 230 - block_h(pls, pf) / 2, fill=col, hl=col)
+        sd.text((230, 92), "★ VISITED ★", font=fnt("mont_xb", 28), fill=col, anchor="mm")
+        sd.text((230, 372), v.get("country", "").upper(), font=fnt("mont_xb", 30), fill=col, anchor="mm")
+        S = S.rotate(-14, resample=Image.BICUBIC, expand=False).resize((330, 330), Image.LANCZOS)
+        SL = Image.new("RGBA", (W, H)); SL.alpha_composite(S, (W - 410, cy0 + 30)); layers.append((SL, 0.3, "pop"))
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    f, ls = fit(td, sc["title"], "mont_xb", 72, 900, 2, 44)
+    draw_rich(td, ls, f, W / 2, 1195, hl=acc, stroke=3)
+    layers.append((T, 0, "up"))
+    return dict(base=base, layers=layers, acc=acc, cap_y=1440)
+
 STYLES = dict(fullbleed=st_fullbleed, split=st_split, countdown=st_countdown, chat=st_chat, mythfact=st_mythfact,
-              polaroid=st_polaroid, map=st_map, story=st_story, quiz=st_quiz, news=st_news, beforeafter=st_beforeafter)
+              polaroid=st_polaroid, map=st_map, story=st_story, quiz=st_quiz, news=st_news, beforeafter=st_beforeafter, ticket=st_ticket)
 
 # ---------------------------------------------------------------- karaoke captions (2026-12-02)
 # Scene key "say": Roman Urdu text of the tts with the SAME sentence (. ? !) and comma structure. Shown 2-3 words at a time,
@@ -784,7 +837,7 @@ def transition(prev, cur, k, kind):
     return (prev * (1 - k) + cur * k).astype(np.uint8)
 
 STYLE_TRANS = dict(fullbleed="zoom", split="slide", countdown="flash", chat="fade", mythfact="wipe",
-                   polaroid="slide", map="fade", story="fade", quiz="flash", news="whip", beforeafter="wipe")
+                   polaroid="slide", map="fade", story="fade", quiz="flash", news="whip", beforeafter="wipe", ticket="whip")
 
 def render_video(v, durs, out):
     style = STYLES[v["style"]]; n = len(v["scenes"]); total = sum(durs)

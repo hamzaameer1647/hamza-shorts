@@ -59,3 +59,8 @@
 - Upload flow that worked best: after navigating to the upload URL, start the GitHub raw fetch into `window.__bl[id]` in the background (6-18 MB takes 10-30 s in the hidden pane), poll in a separate call, then set the File on input[type=file] ONLY when window.__bl[id] is a Blob over 1 MB (8 Dec: setting it while still 'loading' uploaded an empty file -> "Processing abandoned"). One long call that fetches + waits for the title box can time out (45 s limit).
 - After clicking #done-button, the "Video uploading" dialog means the upload is still running: do not navigate away until the dialog says "Video processing".
 - Banned word guard unchanged (BANNED_WORDS in make.py; meta.py also runs make.check_banned on titles + descriptions).
+
+## v8 (2026-12-10): new style "ticket"
+- New caption-ready travel style `ticket`: boarding-pass header (series category + big `v["country"]` + scene counter), large rounded photo card with Ken Burns, rotated passport stamp with `sc["place"]` that pops in at 0.3 s (top-right of the card), title under the card, karaoke captions at y~1440. Transition: whip.
+- Voice unchanged (VOICE_SPEED 1.20 default, 1.23-1.31 per video for 2.6-3.1 words/s). BANNED_WORDS guard unchanged (the banned word must never appear; build and meta.py fail if it does).
+- Photo transfer: browser `<a download>` still does not reach Downloads (10 Dec) -> canvas/WebP base64 fallback (v6/v7) used again; contact sheets of 330px thumbs (load 4 at a time; 300px thumbs got errors).
