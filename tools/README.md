@@ -64,3 +64,9 @@
 - New caption-ready travel style `ticket`: boarding-pass header (series category + big `v["country"]` + scene counter), large rounded photo card with Ken Burns, rotated passport stamp with `sc["place"]` that pops in at 0.3 s (top-right of the card), title under the card, karaoke captions at y~1440. Transition: whip.
 - Voice unchanged (VOICE_SPEED 1.20 default, 1.23-1.31 per video for 2.6-3.1 words/s). BANNED_WORDS guard unchanged (the banned word must never appear; build and meta.py fail if it does).
 - Photo transfer: browser `<a download>` still does not reach Downloads (10 Dec) -> canvas/WebP base64 fallback (v6/v7) used again; contact sheets of 330px thumbs (load 4 at a time; 300px thumbs got errors).
+
+## v9 (2026-12-12): faster photo transfer
+- Browser `<a download>` still does not reach Downloads. Canvas/WebP fallback: keep each photo's data URL (short side 1200, quality stepped down to < 480k chars) in `window.__B`, then return GROUPS of photos per javascript_tool call as `PH|key|0|1|dataURL|END` lines, with each call kept under ~560,000 chars (a 1.3M-char result was cut to 262k). `tools/dec.py` (dec12 version) decodes every `PH|...|END` match in the tool-results files. 31 photos took ~23 calls.
+- Use the API `thumburl` (iiurlwidth=1600) directly; rewriting the URL to `/1600px-` fails to decode for some files.
+- Avoid photos with a visible Apple logo / iPhone (dropped 2 today) and clapperboards with real crew names.
+- Voice unchanged (VOICE_SPEED 1.20 default, 1.24-1.32 per video). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).

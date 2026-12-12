@@ -11,7 +11,7 @@
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
 
 ## Travel series counter
-- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec). Next travel video = Day 12 (increase by 1 each day).
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec). Next travel video = Day 13 (increase by 1 each day).
 
 ## 2026-11-29 (trending)
 - Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
@@ -44,7 +44,7 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec). Next = Day 8 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec). Next = Day 9 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
@@ -168,3 +168,21 @@
 - New style this week: "ticket" (boarding-pass header, photo card, passport stamp with place name).
 - Pace (Roman say words / audio): ~3.0, ~2.9, ~2.7, 3.05, 2.87 words/s. Durations 43.8 / 44.6 / 39.5 / 41.7 / 35.9 s.
 - Upload status 2026-12-10: all 5 uploaded and Public on channel "Hamza Ameer" (~07:25-07:50 Riyadh): 01 JzFGTYyDXiM, 02 AWX1JVB7tQg, 03 qNhGffbetZA, 04 pV9wXCYhUx0, 05 SnoaMRb1woY. Hamza's computer dropped offline for ~3 min during upload 02; it finished fine after reconnect. Photos via canvas/base64 fallback.
+
+## Note 2026-12-11
+- No batch on 11 Dec: the scheduled run (11 Dec 16:17 Riyadh) only fired on 12 Dec ~06:38 Riyadh, so the 12 Dec batch was made then.
+
+## Performance log 2026-12-12 (YouTube Studio views, Shorts of last 7 days; checked ~06:45 Riyadh)
+- Top 3: Google Pillowfort 133 (Trending, news style, news explainer, bold-promise hook; launch naming India + Pakistan); LinkedIn headline 67 (Career, story, before/after, question hook); AI professional message 50 (AI, beforeafter, before/after, question hook). Next: Mehndi kamai 48 (fullbleed Q&A), Indonesia Day 8 41 (map), Plant nursery 36, Dukaan Instagram 36, Napkin AI Day 3 26, Gemini Tasks 21, Suno Day 7 18.
+- Bottom 3: AI se Excel table 1 (beforeafter), Achaar business 4 (polaroid myth/fact, 10 Dec), Italy Day 11 5 (ticket) / Japan Day 9 5 / Instagram AI label 5. Also weak 10 Dec: Nano Banana 3 7 (news), Cover letter 7 (fullbleed).
+- Lesson: the 10 Dec batch (uploaded ~07:30 Riyadh, not India prime time) is the weakest day so far (4-18 views); travel on map beats ticket/countdown -> Day 12 on map; kamai on fullbleed Q&A (Mehndi 48) -> video editing on fullbleed Q&A; beforeafter used for a student AI trick (study plan). Trending = India Year in Search (big India search moment) on polaroid; AI Tools Day 8 = free AI video generator (top vidIQ keyword).
+- Countries (Studio > Audience > Top geographies, last 28 days): Pakistan 32.5%, India 18.9%, Saudi Arabia 6.2%. vidIQ credits still empty ("Not enough credits"). Audience 25-34 male. Per-video India data not available.
+
+## 2026-12-12 (5 Shorts, voice 1.24-1.32 sentence mode, karaoke captions on all) — slot | topic | style | format | hook
+- 01 AI | AI se 7 din ka study plan (syllabus do, prompt "paper 7 din baad, roz 2 ghante, mushkil chapter pehle", roz 5 sawal ka quiz, aakhri din revision, kitaab se milao) | beforeafter | before/after + steps | scenario question "paper mein 7 din bache hain?"
+- 02 Kamai | Ghar baithe video editing ka kaam (kya chahiye, kya seekhein, pehla grahak, portfolio + freelancing profile, kamai ki koi guarantee nahi, fake paid courses se bacho; no app named - CapCut is banned in India) | fullbleed | Q&A (5 sawal) | observation "har dukaan aur creator ko Reels/Shorts chahiye"
+- 03 Travel | Day 12 Saudi Arabia (Hegra ~2000 saal / Saudi ki pehli UNESCO site, Elephant Rock AlUla, Edge of the World near Riyadh, Al-Balad Jeddah UNESCO, Masmak qila museum; end Riyadh skyline) | map | travel spots | series hook
+- 04 Trending | Google India Year in Search 2026 (9 Dec 2026, per Google India blog + Beebom + Deccan Herald: 1 Gold rate today, 2 IPL, WPL, FIFA WC, NPCI, 6 Silver rate today, T20 WC, 67, 9 Google Gemini, 10 Claude; ChatGPT not in top 10; India-only list) | polaroid | top list | curiosity question "India ne 2026 mein kya search kiya? jawab AI nahi"
+- 05 AI Tools Day 8 | Google Flow (labs.google/flow; free 50 credits/day no rollover, Veo 3.1 Lite 720p clip ~10 credits per Scrimba + Higgsfield; 18+, supported regions, SynthID) | news | step-by-step + free plan (series) | bold promise "ek line likho, AI video bana dega, free"
+- Pace (Roman say words / audio): 3.03, 2.90, 2.76, 2.89, 2.78 words/s. Durations 44.2 / 44.8 / 44.2 / 41.2 / 41.7 s.
+- Upload status 2026-12-12: all 5 uploaded and Public on channel "Hamza Ameer" (~07:25-07:45 Riyadh): 01 -1xIE4J5tBg, 02 ZHU_kB3mQgc, 03 IcL_wPSH8F4, 04 IObphRqJAoo, 05 yqfAFubK8Qk. Photos via canvas/WebP base64 fallback (2-3 photos per javascript_tool call, each call < ~560k chars).
