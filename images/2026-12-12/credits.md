@@ -1,0 +1,29 @@
+# Photo credits 2026-12-12 (Wikimedia Commons)
+
+- hs_2026-12-12_01_a.jpg: JESHOOTS.COM / CC0 - https://commons.wikimedia.org/wiki/File:White_work_table_with_notes,_smartphone_and_laptop_(Unsplash).jpg
+- hs_2026-12-12_01_b.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Desk_with_notebook_pens_and_glasses.jpg
+- hs_2026-12-12_01_c.jpg: Eric Rothermel / CC0 - https://commons.wikimedia.org/wiki/File:Monthly_schedule_(Unsplash).jpg
+- hs_2026-12-12_01_d.jpg: Solise / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Small_black_alarm_clock_on_a_desk.jpg
+- hs_2026-12-12_01_e.jpg: lecroitg / CC0 - https://commons.wikimedia.org/wiki/File:Test-986769_640.jpg
+- hs_2026-12-12_01_f.jpg: Kari Shea / CC0 - https://commons.wikimedia.org/wiki/File:Laptop_and_books_(Unsplash).jpg
+- hs_2026-12-12_02_a.jpg: deavmi / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Camera_tripod.jpg
+- hs_2026-12-12_02_d.jpg: W.carter / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Ring_light_in_Torp_shopping_mall,_Uddevalla.jpg
+- hs_2026-12-12_02_f.jpg: Fabrizio Verrecchia / CC0 - https://commons.wikimedia.org/wiki/File:Tiny_video_camera_(Unsplash).jpg
+- hs_2026-12-12_03_a.jpg: Richard Mortel / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Qasr_al-Farid,_Hegra_(Madain_Salih),_1st_cent._CE,_Saudi_Arabia_(5).jpg
+- hs_2026-12-12_03_b.jpg: Richard Mortel / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Elephant_Rock_2020.jpg
+- hs_2026-12-12_03_c.jpg: Saudi Press Agency (SPA) / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Elephant_rock,_Al-%27Ula_(2024).jpg
+- hs_2026-12-12_03_d.jpg: S0lL0 TRAVELER / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Edge_of_the_World.jpg
+- hs_2026-12-12_03_e.jpg: xiquinhosilva / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Old_Jeddah_-_55362178648.jpg
+- hs_2026-12-12_03_f.jpg: B.alotaby / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg
+- hs_2026-12-12_03_g.jpg: Francisco Anzola / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Masmak_Fort_(12753717253).jpg
+- hs_2026-12-12_04_a.jpg: A S M Jobaer / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Gold_bangles_with_intricate_patterns_in_a_jewelry_display_Bangladesh_01.jpg
+- hs_2026-12-12_04_b.jpg: Snd3054 / CC0 - https://commons.wikimedia.org/wiki/File:Branch_Mint_Sovereigns.jpg
+- hs_2026-12-12_04_c.jpg: Javs1233 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Barsapara_Cricket_Stadium_match_under_floodlights.jpg
+- hs_2026-12-12_04_d.jpg: Vyacheslav Argenberg / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Silver_coins,_Rostov-on-Don,_Russia.jpg
+- hs_2026-12-12_04_f.jpg: A S M Jobaer / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Gold_bangles_with_intricate_patterns_in_a_jewelry_display_Bangladesh_02.jpg
+- hs_2026-12-12_05_a.jpg: nick@ / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Film_reel._Kodachrome_movie_film_roll_cameras_only_Daylight_type._Baugnez_44_Historical_Center_WW2_museum_2012.jpg
+- hs_2026-12-12_05_b.jpg: Joe Haupt / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Vintage_Wollensak_8mm_Movie_Camera,_Model_53_(12103066903).jpg
+- hs_2026-12-12_05_c.jpg: Dairui Chen / CC0 - https://commons.wikimedia.org/wiki/File:Guangzhou_at_night_-_2017.jpg
+- hs_2026-12-12_05_d.jpg: Jakob Owens / CC0 - https://commons.wikimedia.org/wiki/File:Lens_Flare_(Unsplash).jpg
+- hs_2026-12-12_05_e.jpg: John P Salvatore / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:DLP_Home_Theatre_Projector.jpg
+- hs_2026-12-12_05_f.jpg: Jakob Owens / CC0 - https://commons.wikimedia.org/wiki/File:Camera_Lens_Reflections_(Unsplash).jpg
