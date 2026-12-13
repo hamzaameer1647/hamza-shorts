@@ -11,7 +11,7 @@
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
 
 ## Travel series counter
-- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec). Next travel video = Day 13 (increase by 1 each day).
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec), Day 13 = Sri Lanka (13 Dec). Next travel video = Day 14 (increase by 1 each day).
 
 ## 2026-11-29 (trending)
 - Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
@@ -44,7 +44,7 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec). Next = Day 9 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec), Day 9 = Photomath (13 Dec). Next = Day 10 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
@@ -186,3 +186,19 @@
 - 05 AI Tools Day 8 | Google Flow (labs.google/flow; free 50 credits/day no rollover, Veo 3.1 Lite 720p clip ~10 credits per Scrimba + Higgsfield; 18+, supported regions, SynthID) | news | step-by-step + free plan (series) | bold promise "ek line likho, AI video bana dega, free"
 - Pace (Roman say words / audio): 3.03, 2.90, 2.76, 2.89, 2.78 words/s. Durations 44.2 / 44.8 / 44.2 / 41.2 / 41.7 s.
 - Upload status 2026-12-12: all 5 uploaded and Public on channel "Hamza Ameer" (~07:25-07:45 Riyadh): 01 -1xIE4J5tBg, 02 ZHU_kB3mQgc, 03 IcL_wPSH8F4, 04 IObphRqJAoo, 05 yqfAFubK8Qk. Photos via canvas/WebP base64 fallback (2-3 photos per javascript_tool call, each call < ~560k chars).
+
+## Performance log 2026-12-13 (YouTube Studio views, Shorts of last 7 days; checked ~16:25 Riyadh)
+- Top 3: AI se 7 din ka study plan 247 in ~1.5 days (AI/student, beforeafter, before/after + steps, scenario question hook "paper mein 7 din bache hain?") - BREAKOUT, best video ever; AI professional message 50 (AI, beforeafter, before/after, question hook); Mehndi kamai 48 (Kamai, fullbleed, Q&A). Next: Plant nursery 36, Gemini Tasks 21, Suno Day 7 21, Google Flow Day 8 17, Android Drop 17.
+- Bottom 3: AI se Excel table 2 (beforeafter), Video editing kamai 3 (fullbleed Q&A, 12 Dec), Italy Day 11 5 / Japan Day 9 5 / Instagram AI label 5.
+- Lesson: students + exams + AI is the strongest topic by far (study plan 247). Today leans into it: Board Exam 2027 AI revision (trending), Photomath (AI Tools Day 9, beforeafter like the winner), AI English interview practice (career). Time slot 16:17 Riyadh run worked (12 Dec batch at 07:30 still gave the breakout, so topic > time).
+- Countries (Studio > Audience > Top geographies, last 28 days): Pakistan 27.1%, India 15.8%, Saudi Arabia 5.2%. vidIQ credits still empty ("Not enough credits"). Audience 25-34 male. Per-video India data not available.
+
+## 2026-12-13 (5 Shorts, voice 1.26-1.32 sentence mode, karaoke captions on all) — slot | topic | style | format | hook
+- 01 Career | AI se English interview practice (ChatGPT/Gemini voice mode; prompt "mera English interview lo, galti par aasaan tareeqe se sudhaaro"; example "I am having 2 years experience" » "I have 2 years of experience"; "ise behtar kaise boloon?"; sirf sach, roz 10 min) | fullbleed | before/after + steps | problem question "Interview English mein hai, atak jaate ho?"
+- 02 Business | Ghar se gift hamper business, shaadi + New Year season (theme, wholesale saamaan + sealed/expiry, sample photo WhatsApp/Instagram, office bulk orders; no income guarantee, daam pehle tay) | countdown | step-by-step (4 steps) | season observation "shaadi aur naye saal ka season"
+- 03 Travel | Day 13 Sri Lanka (Sigiriya ~200 m / ~1500 saal, Nine Arch Bridge Ella, Galle Fort 400+ saal + lighthouse, Nuwara Eliya chai ke baagh, Yala safari haathi/tendua) | story (first travel on story) | travel spots | series hook
+- 04 Trending | CBSE Board Exam 2027 (date sheet: 16 Feb 2027 start 10:30, Class 10 till 9 March, Class 12 till 9 April; per News On AIR + Republic World) + 3 AI revision tips (mock test, galtiyon ki list, aasaan bhasha); Pakistan: apne board ki date sheet | news | news + 3 tips | countdown fact "sirf 65 din bache!"
+- 05 AI Tools Day 9 | Photomath (Google; step-by-step solutions free per Google Photomath help, Plus paid = animated tutorials/hints; pehle khud hal karo) | beforeafter | before/after + steps (series) | problem question "ganit ka sawal atak gaya?"
+- Pace (Roman say words / audio): 2.77, 3.01, 2.66, 3.03, 2.80 words/s. Durations 41.2 / 41.8 / 43.2 / 43.4 / 42.8 s.
+- make.py: story caption mode takes optional scene key "tsize" (title font size) so long series titles fit on 2 lines.
+- Upload status 2026-12-13: all 5 uploaded and Public on channel "Hamza Ameer" (~16:55-17:15 Riyadh): 01 u_XjFylJNHc, 02 52zJMb-8bC4, 03 ikeZA0s_DpQ, 04 j0no9Hxu4cg, 05 k0Jypt-_NHA. Photos via canvas/WebP base64 fallback (31 photos).

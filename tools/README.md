@@ -70,3 +70,8 @@
 - Use the API `thumburl` (iiurlwidth=1600) directly; rewriting the URL to `/1600px-` fails to decode for some files.
 - Avoid photos with a visible Apple logo / iPhone (dropped 2 today) and clapperboards with real crew names.
 - Voice unchanged (VOICE_SPEED 1.20 default, 1.24-1.32 per video). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
+
+## v10 (2026-12-13): story title size
+- `story` caption mode: optional scene key `"tsize"` sets the title font size (default 92 for scene 0, 76 others). Use e.g. 84 so "Roz Ek Mulk • Day N" stays on one line. Story label at the top uses `v["chapter"]` (default "KAHANI").
+- Voice unchanged (VOICE_SPEED 1.20 default, 1.26-1.32 per video). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
+- Photos: same canvas/WebP fallback (v9), 2-3 photos per javascript_tool call; crop away camera-brand stamps (e.g. "OPPO" corner watermark) before use.
