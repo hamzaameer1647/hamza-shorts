@@ -1,0 +1,33 @@
+# Photo credits 2026-12-13 (Wikimedia Commons)
+
+- hs_2026-12-13_01_a.jpg: Crew / CC0 - https://commons.wikimedia.org/wiki/File:Small_conference_room_(Unsplash).jpg
+- hs_2026-12-13_01_b.jpg: Breather / CC0 - https://commons.wikimedia.org/wiki/File:Minimalist_meeting_room_(Unsplash).jpg
+- hs_2026-12-13_01_c.jpg: wu yi / CC0 - https://commons.wikimedia.org/wiki/File:Headphones_and_smartphone_(Unsplash).jpg
+- hs_2026-12-13_01_d.jpg: Freddy Castro / CC0 - https://commons.wikimedia.org/wiki/File:Coffee,_notebooks_and_pen_(Unsplash).jpg
+- hs_2026-12-13_01_e.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Modern_office_space_featuring_a_desk,_chairs,_and_plants.jpg
+- hs_2026-12-13_01_f.jpg: Markus Spiske / CC0 - https://commons.wikimedia.org/wiki/File:Laptop_on_wood_(Unsplash).jpg
+- hs_2026-12-13_02_b.jpg: Suyash Dwivedi / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:A_basket_of_fruits.jpg
+- hs_2026-12-13_02_c.jpg: W.carter / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Gift_wrapping_with_long_white_silk_ribbon.jpg
+- hs_2026-12-13_02_d.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Brown_gift_box_with_red_ribbon_and_bow.jpg
+- hs_2026-12-13_02_e.jpg: Praveen from Bangalore, India / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Gift_(4344132308).jpg
+- hs_2026-12-13_02_g.jpg: Loneshieling / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Wrapped_gift.jpg
+- hs_2026-12-13_03_a.jpg: Yourusernamewillbepublic2 / CC0 - https://commons.wikimedia.org/wiki/File:Sigiriya_rock_from_a_distance.jpg
+- hs_2026-12-13_03_b.jpg: Zarniwoop und Zarquon / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Sigiriya_from_Pidurangala_2023.jpg
+- hs_2026-12-13_03_c.jpg: Ravindu Thaksara / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Nine-Arch_Bridge_in_Sri_Lanka.jpg
+- hs_2026-12-13_03_d.jpg: Dr.S.Rajivraja / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Nine_Arch_Bridge,_Demodara_Ella.jpg
+- hs_2026-12-13_03_e.jpg: Jan Kranendonk / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Galle_Fort_wall_and_lighthouse.jpg
+- hs_2026-12-13_03_f.jpg: Bergentroll / CC0 - https://commons.wikimedia.org/wiki/File:Tea-plantation_Nuwara_Eliya-2567.jpg
+- hs_2026-12-13_03_g.jpg: Charles J. Sharp / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Sri_Lankan_elephant_(Elephas_maximus_maximus)_females_and_calf.jpg
+- hs_2026-12-13_04_a.jpg: Addjimedu / CC0 - https://commons.wikimedia.org/wiki/File:BACK_VIEW_OF_STUDENTS_WRITING_EXAMINATION_IN_AUGUSTINE_UNIVERSITY,_ILARA_EPE,_EPE,_LAGOS_STATE.jpg
+- hs_2026-12-13_04_b.jpg: Addjimedu / CC0 - https://commons.wikimedia.org/wiki/File:SIDE_VIEW_OF_STUDENTS_WRITING_EXAMINATION_IN_AUGUSTINE_UNIVERSITY,_ILARA_EPE,_EPE,_LAGOS_STATE.jpg
+- hs_2026-12-13_04_c.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Cozy_study_space_with_an_open_book,_fresh_apple,_and_laptop_on_a_desk_in_bright_natural_light.jpg
+- hs_2026-12-13_04_d.jpg: Aaron Willard / CC0 - https://commons.wikimedia.org/wiki/File:Wall_Clock_MET_80840.jpg
+- hs_2026-12-13_04_e.jpg: Nayakyashraj / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Students_at_a_school_in_Bangalore,_India_learning_to_code_on_Progate.jpg
+- hs_2026-12-13_04_f.jpg: Dietmar Rabich / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Buntstifte_--_2021_--_9148.jpg
+- hs_2026-12-13_05_a.jpg: Wallpoper / Public domain - https://commons.wikimedia.org/wiki/File:Pure-mathematics-formul%C3%A6-blackboard.jpg
+- hs_2026-12-13_05_b.jpg: Jacob Rus / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Blackboard_bold_on_a_blackboard.jpg
+- hs_2026-12-13_05_c.jpg: Ericamack1986 / CC0 - https://commons.wikimedia.org/wiki/File:Canadian_homework_example.jpg
+- hs_2026-12-13_05_d.jpg: MichaelMaggs / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Colouring_pencils.jpg
+- hs_2026-12-13_05_e.jpg: Andrzej 22 (derivative) / CC0 - https://commons.wikimedia.org/wiki/File:Black(green)board-eqns.jpg
+- hs_2026-12-13_05_f.jpg: Tobin from Rochester, NY, USA / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:2000_Notebook,_Pages_4-5.jpg
+- hs_2026-12-13_05_g.jpg: ben o'bro / CC0 - https://commons.wikimedia.org/wiki/File:Capturing_the_moment_(Unsplash_SV7YxAOP4GQ).jpg

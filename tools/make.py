@@ -519,7 +519,7 @@ def st_story(v, sc, i, n):
     T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
     if v.get("captions"):
         CX = 475  # keep clear of the right-side YouTube buttons (x > 930)
-        f, ls = fit(td, sc["title"], "crimson_b", 92 if i == 0 else 76, 780, 3); hh = block_h(ls, f); y = BAR + 40
+        f, ls = fit(td, sc["title"], "crimson_b", sc.get("tsize", 92 if i == 0 else 76), 780, 3); hh = block_h(ls, f); y = BAR + 40
         td.rounded_rectangle((40, y - 16, 910, y + hh + 16), 18, fill=(0, 0, 0, 150))
         y = draw_rich(td, ls, f, CX, y, fill=(255, 255, 255), hl=acc)
         if sc.get("sub"):  # 2026-12-06: sub in its own solid dark box (thin serif was hard to read over bright photos)
