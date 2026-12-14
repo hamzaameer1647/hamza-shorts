@@ -11,7 +11,7 @@
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
 
 ## Travel series counter
-- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec), Day 13 = Sri Lanka (13 Dec). Next travel video = Day 14 (increase by 1 each day).
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec), Day 13 = Sri Lanka (13 Dec), Day 14 = Nepal (14 Dec). Next travel video = Day 15 (increase by 1 each day).
 
 ## 2026-11-29 (trending)
 - Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
@@ -44,7 +44,7 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec), Day 9 = Photomath (13 Dec). Next = Day 10 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec), Day 9 = Photomath (13 Dec), Day 10 = Adobe Podcast Enhance Speech (14 Dec). Next = Day 11 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
@@ -202,3 +202,19 @@
 - Pace (Roman say words / audio): 2.77, 3.01, 2.66, 3.03, 2.80 words/s. Durations 41.2 / 41.8 / 43.2 / 43.4 / 42.8 s.
 - make.py: story caption mode takes optional scene key "tsize" (title font size) so long series titles fit on 2 lines.
 - Upload status 2026-12-13: all 5 uploaded and Public on channel "Hamza Ameer" (~16:55-17:15 Riyadh): 01 u_XjFylJNHc, 02 52zJMb-8bC4, 03 ikeZA0s_DpQ, 04 j0no9Hxu4cg, 05 k0Jypt-_NHA. Photos via canvas/WebP base64 fallback (31 photos).
+
+## Performance log 2026-12-14 (YouTube Studio views, Shorts of last 7 days; checked ~16:25 Riyadh)
+- Top 3: AI se 7 din ka study plan 262 (AI/student, beforeafter, before/after + steps, scenario question hook) - still the breakout; AI professional message 50 (AI, beforeafter, before/after, question hook); Mehndi kamai 48 (Kamai, fullbleed, Q&A). Best day-1 of 13 Dec: Board Exam 2027 AI revision 27 (news, countdown-fact hook "sirf 65 din bache!"), Gift hamper 15 (countdown steps).
+- Bottom 3: AI se English interview practice 1 (fullbleed, 13 Dec), Photomath Day 9 1 (beforeafter series, 13 Dec), AI se Excel table 1 (beforeafter, 8 Dec). Also weak: Sri Lanka Day 13 3 (story travel), Video editing kamai 3.
+- Lesson: students + board exam + AI keeps winning (study plan 262, Board Exam 27 in <1 day) -> today slot 1 = AI se purane paper ke important topics (beforeafter, like the winner). Story travel weak -> Nepal back on map. Kamai as myth/fact polaroid (nursery 36 worked). Trending = fresh AI launch usable in India (Canva Cora, free users incl. India) like Pillowfort.
+- Countries (Studio > Insights > Audience > Top geographies, last 28 days): Pakistan 27.1%, India 24.4% (up from 15.8%), Saudi Arabia 5.9%. vidIQ credits still empty ("Not enough credits"). Studio: 10 subscribers, 1.7K views in 28 days, audience 25-34 male. Per-video India data not available.
+
+## 2026-12-14 (5 Shorts, voice 1.28-1.35 sentence mode, karaoke captions on all) — slot | topic | style | format | hook
+- 01 AI | AI se purane paper ke important topics (5 saal ke paper ki photo/PDF, prompt "kaunsa topic kitni baar aaya, list banao", inhi topics se 5 naye sawal, sirf andaaza - poora syllabus padho) | beforeafter | before/after + steps | scenario question "Board ka paper paas hai, aur kitaab bahut moti?"
+- 02 Kamai | Ghar baithe typing / data entry ka kaam: 4 galat baatein (fees maange = ruk jao, speed + spelling zaroori, copy-paste se laakhon nahi / no income guarantee, kaam paas ke office/coaching/dukaan se bhi; bonus Hindi/Urdu typing) | polaroid (lavender paper) | myth vs fact | question + warning "warna paise doob sakte hain"
+- 03 Travel | Day 14 Nepal (Mount Everest 8849 m, Boudhanath Stupa Kathmandu UNESCO, Bhaktapur Durbar Square, Pokhara Phewa jheel + Machhapuchhre, Chitwan ek seeng wala gainda) | map | travel spots | series hook
+- 04 Trending | Canva Cora AI design agent (8 Dec 2026 per 9to5Mac + Gizbot; one chat » presentation/poster/post/website, one brief » menu + business card + website, everything editable, Brand Kit from website/PDF; Free + Pro, India in first wave, global gradual rollout, free has limits) | fullbleed | news explainer (3 features) | news/bold promise "ek line likho, poora design taiyaar, free walon ko bhi"
+- 05 AI Tools Day 10 | Adobe Podcast Enhance Speech (browser, free Adobe account, upload phone recording/MP3, AI removes noise + echo, download; free has daily limit, video files = paid per Adobe FAQ + review) | countdown | step-by-step + free plan (series) | bold promise "shor wali recording, studio jaisi saaf awaaz"
+- Pace (Roman say words / audio): 3.03, 3.05, 2.81, 2.98, 2.90 words/s. Durations 42.6 / 44.2 / 36.7 / 44.7 / 44.5 s.
+- make.py: polaroid caption-mode title narrowed (max 760 px) so it stays left of x=930.
+- Upload status 2026-12-14: all 5 uploaded and Public on channel "Hamza Ameer" (~17:15-17:25 Riyadh): 01 XF8OGiJRL_4, 02 KcwrgYYJtlc, 03 L_MhJCoUIu8, 04 jS7FqzPwmIA, 05 xFHzYleNlNM. Photos via canvas/WebP base64 fallback (30 fetched, 27 used; dropped 1 with an iPhone/brand, 2 with posters/artwork). Uploads done one after another in the same Studio page (Create » Upload videos), blobs fetched once.
