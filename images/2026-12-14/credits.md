@@ -1,0 +1,29 @@
+# Photo credits 2026-12-14 (Wikimedia Commons)
+
+- hs_2026-12-14_01_a.jpg: Ch. Maderthoner / CC0 - https://commons.wikimedia.org/wiki/File:Old_Books_01.JPG
+- hs_2026-12-14_01_b.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Person_writing_in_notebook_while_using_laptop_at_a_modern_workspace.jpg
+- hs_2026-12-14_01_c.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Desk_with_notebook_pens_and_glasses.jpg
+- hs_2026-12-14_01_d.jpg: Sajibur / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Exam_hall_SOMC.jpg
+- hs_2026-12-14_01_e.jpg: Ajia4ty / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Exam_paper_1.jpg
+- hs_2026-12-14_01_f.jpg: mycurrency.com / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Stack_of_school_books_on_top_of_a_table.jpg
+- hs_2026-12-14_02_a.jpg: Cangjie6 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Keyboard_with_fingers.jpg
+- hs_2026-12-14_02_b.jpg: Peter Placzek / CC0 - https://commons.wikimedia.org/wiki/File:Computer_Keyboard_Simultaneous_Keys_Above.jpg
+- hs_2026-12-14_02_c.jpg: Fabian Irsara / CC0 - https://commons.wikimedia.org/wiki/File:Hands_on_a_laptop_keyboard_(Unsplash).jpg
+- hs_2026-12-14_02_d.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:A_hand_is_pressing_keys_on_a_laptop_keyboard.jpg
+- hs_2026-12-14_02_e.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Workspace_setup_with_a_computer_monitor_and_desk_lamp_in_an_office_environment.jpg
+- hs_2026-12-14_02_f.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Hands_are_typing_on_a_laptop_keyboard_while_a_clock_rests_next_to_the_device.jpg
+- hs_2026-12-14_03_a.jpg: Nabin K. Sapkota / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Boudha_Stupa_2018_04.jpg
+- hs_2026-12-14_03_b.jpg: Jean-Marie Hullot / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Phewa_Lake_in_Pokhara_(15715573565).jpg
+- hs_2026-12-14_03_c.jpg: Luca Galuzzi (Lucag) / CC BY-SA 2.5 - https://commons.wikimedia.org/wiki/File:Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg
+- hs_2026-12-14_03_d.jpg: Charles J. Sharp / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_(Rhinoceros_unicornis)_4.jpg
+- hs_2026-12-14_03_e.jpg: Nyeta / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:View_of_the_Bhaktapur_Durbar_Square123.jpg
+- hs_2026-12-14_03_f.jpg: Rajivkilanashrestha / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Mt._Machhapuchchhre_%26_Phewa_Lake.jpg
+- hs_2026-12-14_04_b.jpg: Mike Beltzner / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:My_new_workspace_(3810862061).jpg
+- hs_2026-12-14_04_c.jpg: Wikideas1 / CC0 - https://commons.wikimedia.org/wiki/File:Dual_touch_screen_flat.png
+- hs_2026-12-14_04_d.jpg: PattayaPatrol / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:DFC_2241_Cozy_corner_of_a_small_caf%C3%A9_with_a_counter_stools_a_wall_clock_and_a_refrigerated_display_stocked_with_drinks.jpg
+- hs_2026-12-14_04_f.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Coffee_and_workspace_setup_on_a_desk_during_a_productive_morning_session.jpg
+- hs_2026-12-14_05_a.jpg: Myotus / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Microphones_in_SPNN_Podcast_studio-01.jpg
+- hs_2026-12-14_05_b.jpg: Myotus / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Microphone_in_SPNN_Podcast_studio.jpg
+- hs_2026-12-14_05_c.jpg: Tim Wilson / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:The_Podcave_home_studio_update_(179160280).jpg
+- hs_2026-12-14_05_d.jpg: Myotus / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Microphones_in_SPNN_Podcast_studio.jpg
+- hs_2026-12-14_05_f.jpg: Tim Wilson / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:The_Podcave_(76894378).jpg

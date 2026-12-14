@@ -445,8 +445,8 @@ def st_polaroid(v, sc, i, n):
     credit(d, sc["photo"], y=1730, x=70, fill=(90, 90, 90), shadow=False)
     T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
     if cm:
-        f, ls = fit(td, sc["title"], "bitter_b", 70, W - 220, 2)
-        draw_rich(td, ls, f, W / 2 - 20, 250 if len(ls) > 1 else 285, fill=ink, hl=ink, hlbox=acc + (150,))
+        f, ls = fit(td, sc["title"], "bitter_b", 70, 760, 2)  # 2026-12-14: narrower so titles stay left of x=930 (YouTube buttons)
+        draw_rich(td, ls, f, W / 2 - 50, 250 if len(ls) > 1 else 285, fill=ink, hl=ink, hlbox=acc + (150,))
         if sc.get("sub"):
             sf_, sl = fit(td, sc["sub"], "comic_b", 42, 740, 2)
             draw_rich(td, sl, sf_, W / 2 - 20, 1410, fill=ink, hl=acc)

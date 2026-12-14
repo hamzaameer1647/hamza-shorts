@@ -75,3 +75,9 @@
 - `story` caption mode: optional scene key `"tsize"` sets the title font size (default 92 for scene 0, 76 others). Use e.g. 84 so "Roz Ek Mulk • Day N" stays on one line. Story label at the top uses `v["chapter"]` (default "KAHANI").
 - Voice unchanged (VOICE_SPEED 1.20 default, 1.26-1.32 per video). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
 - Photos: same canvas/WebP fallback (v9), 2-3 photos per javascript_tool call; crop away camera-brand stamps (e.g. "OPPO" corner watermark) before use.
+
+## v11 (2026-12-14): polaroid title width
+- `polaroid` caption mode: title max width 760 px, centred at x=490, so 2-line titles stay left of x=930 (YouTube buttons).
+- content.py now reads photo credits from `photo_meta.json` (written from the Commons API during the photo step).
+- Photo transfer (canvas/WebP fallback): `fetch()` + `createImageBitmap` worked better than `<img crossOrigin>` (which timed out at 40 s in the hidden pane); 1 photo per javascript_tool call, ~10 calls sent in parallel.
+- Voice unchanged (VOICE_SPEED 1.20 default, 1.28-1.35 per video). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
