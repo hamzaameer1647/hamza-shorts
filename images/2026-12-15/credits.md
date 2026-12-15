@@ -1,0 +1,29 @@
+# Photo credits 2026-12-15 (Wikimedia Commons)
+
+- hs_2026-12-15_01_a.jpg: Ambadyanands / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Students_at_Wikipedia_Workshop,_Ahalia_School_of_Engineering_and_Technology,_Palakkad.jpg
+- hs_2026-12-15_01_b.jpg: McElspeth / CC0 - https://commons.wikimedia.org/wiki/File:Graduation-cap-g6c3c0e4d0_1920.jpg
+- hs_2026-12-15_01_c.jpg: Nayakyashraj / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Students_at_a_school_in_Bangalore,_India_learning_to_code_on_Progate.jpg
+- hs_2026-12-15_01_d.jpg: Gary Todd / CC0 - https://commons.wikimedia.org/wiki/File:Sias_Library_-_Students_Studying_2017.jpg
+- hs_2026-12-15_01_e.jpg: Tookapic / CC0 - https://commons.wikimedia.org/wiki/File:Pen-writing-notes-studying.jpg
+- hs_2026-12-15_01_f.jpg: Aleksi Tappura / CC0 - https://commons.wikimedia.org/wiki/File:Laptop_on_a_desk_(Unsplash).jpg
+- hs_2026-12-15_02_a.jpg: Dvortygirl / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Use_sewing_machine_22.jpg
+- hs_2026-12-15_02_b.jpg: Myriams-Fotos / CC0 - https://commons.wikimedia.org/wiki/File:Pexels-photo-461035.jpg
+- hs_2026-12-15_02_c.jpg: Dvortygirl / CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Colorful_thread_bobbins.jpg
+- hs_2026-12-15_02_d.jpg: Rico Shen / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:2008_Taipei_In_Style_Outdoor_Fashion_Show_Clothes_Racks.jpg
+- hs_2026-12-15_02_e.jpg: Tool Dude8mm / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Tape_Measure_Tailor_Tape_Measure_387277_Edited_2020_(49917401241).jpg
+- hs_2026-12-15_02_f.jpg: Albarubescens / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Knot_on_embroidery_thread.jpg
+- hs_2026-12-15_03_a.jpg: Bernard Gagnon / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Taktsang_Monastery,_Bhutan_03.jpg
+- hs_2026-12-15_03_b.jpg: Bernard Gagnon / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Punakha_Dzong,_Bhutan_03.jpg
+- hs_2026-12-15_03_c.jpg: Chirag85 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Druk_Wangyal_Khang_Zhang_Chortens_at_Dochula_Pass.jpg
+- hs_2026-12-15_03_d.jpg: Bernard Gagnon / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Tashichho_Dzong,_Bhutan_03.jpg
+- hs_2026-12-15_03_e.jpg: Bernard Gagnon / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Buddha_Dordenma_statue,_Thimphu_06.jpg
+- hs_2026-12-15_03_f.jpg: Arian Zwegers / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Jakar_-_Autsho,_Thrumshing_La_pass_(15223611104).jpg
+- hs_2026-12-15_03_g.jpg: Gerd Eichmann / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bhutan-Paro-136-Taktshang-Tigernest-gje.jpg
+- hs_2026-12-15_04_a.jpg: Pixel.la Free Stock Photos / CC0 - https://commons.wikimedia.org/wiki/File:Hands-coffee-smartphone-technology_(23698591814).jpg
+- hs_2026-12-15_04_b.jpg: Lchader / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Audio_mixer_close_up.jpg
+- hs_2026-12-15_04_c.jpg: Santeri Viinamäki / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Smartphone_with_case_cover_on_table.jpg
+- hs_2026-12-15_04_d.jpg: Giacomo Alessandroni / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Smartphone_con_auricolari.jpg
+- hs_2026-12-15_05_b.jpg: WWELNUR / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Innopolis_University_Lecture_Hall.jpg
+- hs_2026-12-15_05_c.jpg: Aaron Burden / CC0 - https://commons.wikimedia.org/wiki/File:Writing_with_a_fountain_pen_(Unsplash).jpg
+- hs_2026-12-15_05_e.jpg: JESHOOTS.COM / CC0 - https://commons.wikimedia.org/wiki/File:White_work_table_with_notes,_smartphone_and_laptop_(Unsplash).jpg
+- hs_2026-12-15_05_f.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Person_writes_notes_in_a_notebook_while_sitting_in_armchair.jpg

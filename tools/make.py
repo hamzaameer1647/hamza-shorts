@@ -12,10 +12,11 @@ Videos WITH a "style" key use the photo styles below. Styles:
   story      - cinematic letterbox, colour graded photo, subtitles (mini story)
   quiz       - purple quiz board, clue cards, 3-2-1 countdown ring, answer reveal
   news       - (2026-12-02) tech-news desk: TRENDING tag, headline, photo card, lower-third strip, scrolling ticker
+  filmstrip  - (2026-12-15) travel: full-bleed photo, big country name, thumbnail strip of all spots (current framed), place + title
   ticket     - (2026-12-10) travel boarding pass header (v["country"]), photo card, rotated passport stamp with sc["place"], captions
   beforeafter- (2026-12-06) title band, photo card, PEHLE (red) vs AB (green) comparison cards; keys before/after/after_at/after_sent (sentence index when AB pops in)
 Karaoke captions: set "captions": True on a video and give every scene "say" (Roman Urdu, same . ? ! , structure as tts).
-  Caption-ready layouts: fullbleed, story, polaroid, news, map, countdown (2026-12-03), beforeafter (2026-12-06), ticket (2026-12-10). split/chat/mythfact/quiz still need a caption mode.
+  Caption-ready layouts: fullbleed, story, polaroid, news, map, countdown (2026-12-03), beforeafter (2026-12-06), ticket (2026-12-10), filmstrip (2026-12-15). split/chat/mythfact/quiz still need a caption mode.
 Scene keys: title, sub, tts, photo, badge, kb, and per style: q/a, myth/fact, cap, place, kind(clue|timer|answer), hold.
 Run: python3 make.py [video_id ...]   (needs content.py, models/, photos/)
 """
@@ -727,8 +728,49 @@ def st_ticket(v, sc, i, n):
     layers.append((T, 0, "up"))
     return dict(base=base, layers=layers, acc=acc, cap_y=1440)
 
+def st_filmstrip(v, sc, i, n):
+    """FILMSTRIP (new 2026-12-15, caption-ready, travel): full-bleed Ken Burns photo, series pill + big v["country"] at the top,
+    a strip of small thumbnails of ALL the video's photos (current one enlarged with an accent frame, later ones dimmed),
+    a 📍 place line + title under the strip, karaoke captions at y~1340. Transition: zoom."""
+    acc = tuple(v.get("accent", (255, 200, 60)))
+    img = photo(sc["photo"]); mode = sc.get("kb", KB_MODES[i % 5])
+    top = vgrad(0, 1000, 0.82, 0.0); bot = vgrad(1050, 1750, 0.0, 0.75)
+    def base(p):
+        b = kb(img, W, H, p, mode, 0.15).convert("RGBA"); b.alpha_composite(top); b.alpha_composite(bot); return b
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    pill(d, v["category"], fnt("mont_xb", 32), 60, 96, acc + (255,), (15, 15, 15), align="left")
+    d.text((W - 150, 124), "HAMZA AMEER", font=fnt("mont_b", 26), fill=(255, 255, 255), anchor="mm")
+    cf, _ = fit(d, v.get("country", "").upper(), "anton", 150, 860, 1, 80)
+    d.text((64, 250), v.get("country", "").upper(), font=cf, fill=(255, 255, 255), anchor="lm", stroke_width=5, stroke_fill=(0, 0, 0))
+    # thumbnail strip of all scenes' photos (unique, in order)
+    seen = []
+    for s2 in v["scenes"]:
+        if s2["photo"] not in seen: seen.append(s2["photo"])
+    cur = seen.index(sc["photo"]); m_ = len(seen); gap = 14; tw = int((860 - gap * (m_ - 1)) / m_); th = int(tw * 1.25)
+    y0 = 360
+    for k, ph in enumerate(seen):
+        x = 64 + k * (tw + gap)
+        t_ = photo(ph); r = max(tw / t_.width, th / t_.height)
+        t_ = t_.resize((max(tw, int(t_.width * r) + 1), max(th, int(t_.height * r) + 1)), Image.LANCZOS)
+        t_ = t_.crop(((t_.width - tw) // 2, (t_.height - th) // 2, (t_.width - tw) // 2 + tw, (t_.height - th) // 2 + th))
+        if k > cur: t_ = Image.fromarray((np.asarray(t_) * 0.4).astype(np.uint8))
+        if k == cur:
+            d.rounded_rectangle((x - 8, y0 - 8, x + tw + 8, y0 + th + 8), 18, fill=acc + (255,))
+        else:
+            d.rounded_rectangle((x - 3, y0 - 3, x + tw + 3, y0 + th + 3), 14, fill=(255, 255, 255, 120))
+        L.paste(t_, (x, y0), rounded_mask(tw, th, 12))
+        if k < cur: d.text((x + tw - 22, y0 + 22), "✓", font=fnt("dejavu_b", 30), fill=acc, anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0))
+    credit(d, sc["photo"], y=H - 64)
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T); y = y0 + th + 50
+    if sc.get("place"):
+        pin = emoji_img("📍", 56); T.alpha_composite(pin, (64, y))
+        td.text((132, y + 30), sc["place"].upper(), font=fnt("mont_xb", 46), fill=acc, anchor="lm", stroke_width=3, stroke_fill=(0, 0, 0)); y += 84
+    f, ls = fit(td, sc["title"], "mont_xb", 74, 840, 2, 46)
+    draw_rich(td, ls, f, 64, y, align="left", hl=acc, stroke=4)
+    return dict(base=base, layers=[(L, 0, "fade"), (T, 0, "up")], acc=acc, cap_y=1340)
+
 STYLES = dict(fullbleed=st_fullbleed, split=st_split, countdown=st_countdown, chat=st_chat, mythfact=st_mythfact,
-              polaroid=st_polaroid, map=st_map, story=st_story, quiz=st_quiz, news=st_news, beforeafter=st_beforeafter, ticket=st_ticket)
+              polaroid=st_polaroid, map=st_map, story=st_story, quiz=st_quiz, news=st_news, beforeafter=st_beforeafter, ticket=st_ticket, filmstrip=st_filmstrip)
 
 # ---------------------------------------------------------------- karaoke captions (2026-12-02)
 # Scene key "say": Roman Urdu text of the tts with the SAME sentence (. ? !) and comma structure. Shown 2-3 words at a time,
@@ -837,7 +879,7 @@ def transition(prev, cur, k, kind):
     return (prev * (1 - k) + cur * k).astype(np.uint8)
 
 STYLE_TRANS = dict(fullbleed="zoom", split="slide", countdown="flash", chat="fade", mythfact="wipe",
-                   polaroid="slide", map="fade", story="fade", quiz="flash", news="whip", beforeafter="wipe", ticket="whip")
+                   polaroid="slide", map="fade", story="fade", quiz="flash", news="whip", beforeafter="wipe", ticket="whip", filmstrip="zoom")
 
 def render_video(v, durs, out):
     style = STYLES[v["style"]]; n = len(v["scenes"]); total = sum(durs)
@@ -899,6 +941,8 @@ LEXICON = {
     "प्रिंटर कॉपियर": "[printer copier]", "स्टेशनरी": "[stationery]", "फ़ोटोकॉपी": "[photocopy]", "प्रिंट": "[print]",
     "पॉडकास्ट": "[podcast]", "वेबसाइट": "[website]", "सोर्स": "[source]", "नोट्स": "[notes]", "टूल्स": "[tools]",
     "ऑनलाइन": "[online]", "टाइपिंग": "[typing]", "अप्लाई": "[apply]", "ऐड": "[ad]",
+    # 2026-12-15
+    "चैट जीपीटी": "[ChatGPT]", "टर्बोस्क्राइब": "[TurboScribe]", "भूटान": "[Bhutan]",
 }
 _LEX = sorted(LEXICON.items(), key=lambda kv: -len(kv[0]))
 

@@ -81,3 +81,9 @@
 - content.py now reads photo credits from `photo_meta.json` (written from the Commons API during the photo step).
 - Photo transfer (canvas/WebP fallback): `fetch()` + `createImageBitmap` worked better than `<img crossOrigin>` (which timed out at 40 s in the hidden pane); 1 photo per javascript_tool call, ~10 calls sent in parallel.
 - Voice unchanged (VOICE_SPEED 1.20 default, 1.28-1.35 per video). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
+
+## v12 (2026-12-15): new style "filmstrip"
+- New caption-ready travel style `filmstrip`: full-bleed Ken Burns photo, series pill + big `v["country"]` at the top, a strip of thumbnails of ALL the video's photos (current one enlarged with an accent frame, earlier ones ticked, later ones dimmed), 📍 `sc["place"]` + title under the strip, karaoke captions at y~1340. Transition: zoom. Keep to <= 7 unique photos so thumbs stay readable.
+- LEXICON: added चैट जीपीटी, टर्बोस्क्राइब, भूटान.
+- Photos: same canvas/WebP fallback (v9/v11). Dropped photos with an app logo on the screen, a wine glass, a brand name on a voice recorder, and one whose file title names the person shown.
+- Voice unchanged (VOICE_SPEED 1.20 default, 1.30-1.36 per video). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).

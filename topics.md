@@ -11,7 +11,7 @@
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
 
 ## Travel series counter
-- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec), Day 13 = Sri Lanka (13 Dec), Day 14 = Nepal (14 Dec). Next travel video = Day 15 (increase by 1 each day).
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec), Day 13 = Sri Lanka (13 Dec), Day 14 = Nepal (14 Dec), Day 15 = Bhutan (15 Dec). Next travel video = Day 16 (increase by 1 each day).
 
 ## 2026-11-29 (trending)
 - Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
@@ -44,7 +44,7 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec), Day 9 = Photomath (13 Dec), Day 10 = Adobe Podcast Enhance Speech (14 Dec). Next = Day 11 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec), Day 9 = Photomath (13 Dec), Day 10 = Adobe Podcast Enhance Speech (14 Dec), Day 11 = TurboScribe (15 Dec). Next = Day 12 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
@@ -218,3 +218,17 @@
 - Pace (Roman say words / audio): 3.03, 3.05, 2.81, 2.98, 2.90 words/s. Durations 42.6 / 44.2 / 36.7 / 44.7 / 44.5 s.
 - make.py: polaroid caption-mode title narrowed (max 760 px) so it stays left of x=930.
 - Upload status 2026-12-14: all 5 uploaded and Public on channel "Hamza Ameer" (~17:15-17:25 Riyadh): 01 XF8OGiJRL_4, 02 KcwrgYYJtlc, 03 L_MhJCoUIu8, 04 jS7FqzPwmIA, 05 xFHzYleNlNM. Photos via canvas/WebP base64 fallback (30 fetched, 27 used; dropped 1 with an iPhone/brand, 2 with posters/artwork). Uploads done one after another in the same Studio page (Create » Upload videos), blobs fetched once.
+
+## Performance log 2026-12-15 (YouTube Studio views, Shorts of last 7 days; checked ~16:30 Riyadh)
+- Top 3: AI se 7 din ka study plan 262 (AI/student, beforeafter, before/after + steps, scenario question hook) - still the breakout; AI se purane paper ke important topics 90 in <1 day (AI/student, beforeafter, before/after + steps, scenario question hook "Board ka paper paas hai?") - best day-1 ever; Nepal Day 14 44 in <1 day (Travel, map - best travel day-1, neighbour country). Next: Board Exam 2027 34 (news), Typing kaam 27 (polaroid myth/fact), Gift hamper 24 (countdown), Suno Day 7 23, Google Flow Day 8 22.
+- Bottom 3: Photomath Day 9 2 (beforeafter series), AI English interview 2 (fullbleed), Adobe Enhance Speech Day 10 3 (countdown series). Also weak: Sri Lanka Day 13 4 (story), Video editing kamai 4, Italy Day 11 5.
+- Lesson: students + exams + AI is the clear winner (2 of top 3) -> today career slot aimed at students (AI se career options after 10th/12th) and AI Tools Day 11 = a student tool (TurboScribe: lecture recording to text). Nearby countries do well in travel (Nepal 44) -> Bhutan. AI Tools series stays weakest on day 1.
+- Countries: vidIQ credits still empty ("Not enough credits"); Studio geography not re-checked today (last: Pakistan 27.1%, India 24.4% on 14 Dec). Per-video India data not available.
+
+## 2026-12-15 (5 Shorts, voice 1.30-1.36 sentence mode, karaoke captions on all) — slot | topic | style | format | hook
+- 01 Career | AI se career options after 10th/12th (ChatGPT/Gemini ko pasand + marks batao, prompt "5 career options, course + kitne saal", example computer pasand » BCA / web design / data analyst, "3 mahine ka plan do", college/fees official site + teacher se pakka) | polaroid (blue paper) | step-by-step + example | question "10vi ya 12vi ke baad kya karein?"
+- 02 Business | Ghar se silai / alteration ka kaam, shaadi season (kya chahiye, alteration pehle, grahak padosi/WhatsApp/dukaan, rate pehle batao, no income guarantee) | fullbleed | Q&A (5 sawal) | season observation "har ghar mein kapde chhote bade karwaane hain"
+- 03 Travel | Day 15 Bhutan (Tiger's Nest Paro ~3000 m, Punakha Dzong sangam ~400 saal, Dochula 108 stupas, Tashichho Dzong Thimphu, Buddha Dordenma 51 m; end prayer flags) | filmstrip (NEW style) | travel spots | series hook
+- 04 Trending | ChatGPT voice = GPT-Live only from 11 Dec 2026 (Advanced + Standard Voice retired, full-duplex/interrupt, free = lighter model, Go/Plus full; camera/screen share still Advanced Voice; old chats + Read Aloud stay; per Gizbot, TechRadar, Interesting Engineering, Open) | news | news explainer (3 changes) | news "ChatGPT ki awaaz badal gayi!"
+- 05 AI Tools Day 11 | TurboScribe (free: 3 files/day, 30 min each, 98+ languages incl. Hindi + Urdu, PDF/DOCX/TXT/SRT export; per turboscribe.ai/pricing) | beforeafter | before/after + steps (series) | problem question "aadhe ghante ka lecture, notes likhna mushkil?"
+- New style this week: "filmstrip" (full-bleed photo, big country name, thumbnail strip of all spots with current one framed).
