@@ -52,6 +52,7 @@
 - 12 Career | LinkedIn profile AI se (headline before/after, About, skills, sirf sach) | split (blue) | before/after + steps
 
 ## Pending uploads queue
+- 2026-12-15 (NOT YET PUBLIC): YouTube Studio showed a "Verify it's you" security check when publishing, and the run stopped there (Hamza must verify on his account himself). Videos are in videos/2026-12-15/ with titles/descriptions in youtube_meta.json. Next run: first check Studio (Content » Videos/Shorts, incl. drafts) - if "AI se career kaise chunein? 10th/12th ke baad #Shorts" exists as a draft/private, set it Public instead of re-uploading; then upload the rest. Order: 01_Career_AI_Career_Options, 02_Business_Ghar_Se_Silai_Alteration, 03_Travel_Day15_Bhutan, 04_Trending_ChatGPT_GPT_Live_Voice, 05_AITools_Day11_TurboScribe. If Hamza uploads them himself, remove this entry.
 - (empty) 5 Dec: all three 5 Dec entries (03 UAE, 04 Pillowfort, 05 Napkin AI) are now Public.
 - (empty) 3 Dec: both queued 1 Dec evening videos (11_AI_Study_Plan, 12_Career_LinkedIn_AI) were removed: they use the OLD slow voice (speed 0.95, long pauses) and have no captions, so they fall below the quality standard. Their topics (AI study plan, LinkedIn profile with AI) are still unused on YouTube and may be re-made fresh later.
 
@@ -232,3 +233,4 @@
 - 04 Trending | ChatGPT voice = GPT-Live only from 11 Dec 2026 (Advanced + Standard Voice retired, full-duplex/interrupt, free = lighter model, Go/Plus full; camera/screen share still Advanced Voice; old chats + Read Aloud stay; per Gizbot, TechRadar, Interesting Engineering, Open) | news | news explainer (3 changes) | news "ChatGPT ki awaaz badal gayi!"
 - 05 AI Tools Day 11 | TurboScribe (free: 3 files/day, 30 min each, 98+ languages incl. Hindi + Urdu, PDF/DOCX/TXT/SRT export; per turboscribe.ai/pricing) | beforeafter | before/after + steps (series) | problem question "aadhe ghante ka lecture, notes likhna mushkil?"
 - New style this week: "filmstrip" (full-bleed photo, big country name, thumbnail strip of all spots with current one framed).
+- Upload status 2026-12-15: NOT published. Upload 01 reached the Visibility step (Public selected), then YouTube asked "Verify it's you" (account security check) and publishing stopped; the step was not done by the run. 01 may exist in Studio as an unpublished draft. 02-05 not uploaded. All 5 added to the Pending uploads queue.
