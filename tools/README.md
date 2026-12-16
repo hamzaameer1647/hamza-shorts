@@ -87,3 +87,8 @@
 - LEXICON: added चैट जीपीटी, टर्बोस्क्राइब, भूटान.
 - Photos: same canvas/WebP fallback (v9/v11). Dropped photos with an app logo on the screen, a wine glass, a brand name on a voice recorder, and one whose file title names the person shown.
 - Voice unchanged (VOICE_SPEED 1.20 default, 1.30-1.36 per video). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
+
+## v13 (2026-12-16): upload focus tip
+- After a new file is set on the upload input, the first real click on the title box often does not give it focus (document.activeElement stays BODY, insertText then selects the whole page). Click directly ON the title text (~(250,232) in the 800x600 frame), check `document.activeElement.id === 'textbox'`, then fill. Never click Next before the title/description check passes.
+- To start the next upload in the same page: close the "Video published" dialog with a real click on its Close button, then real-click Create (~(703,24)) and "Upload videos" (~(683,58)); JS clicks on the menu did not open it.
+- Banned word guard unchanged (BANNED_WORDS in make.py; meta.py checks titles + descriptions).

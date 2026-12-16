@@ -52,7 +52,7 @@
 - 12 Career | LinkedIn profile AI se (headline before/after, About, skills, sirf sach) | split (blue) | before/after + steps
 
 ## Pending uploads queue
-- 2026-12-15 (NOT YET PUBLIC): YouTube Studio showed a "Verify it's you" security check when publishing, and the run stopped there (Hamza must verify on his account himself). Videos are in videos/2026-12-15/ with titles/descriptions in youtube_meta.json. Next run: first check Studio (Content » Videos/Shorts, incl. drafts) - if "AI se career kaise chunein? 10th/12th ke baad #Shorts" exists as a draft/private, set it Public instead of re-uploading; then upload the rest. Order: 01_Career_AI_Career_Options, 02_Business_Ghar_Se_Silai_Alteration, 03_Travel_Day15_Bhutan, 04_Trending_ChatGPT_GPT_Live_Voice, 05_AITools_Day11_TurboScribe. If Hamza uploads them himself, remove this entry.
+- (empty) 16 Dec: the whole 15 Dec batch (5 videos) was uploaded and set Public on 16 Dec (no "Verify it's you" check this time). No 15 Dec draft existed in Studio.
 - (empty) 5 Dec: all three 5 Dec entries (03 UAE, 04 Pillowfort, 05 Napkin AI) are now Public.
 - (empty) 3 Dec: both queued 1 Dec evening videos (11_AI_Study_Plan, 12_Career_LinkedIn_AI) were removed: they use the OLD slow voice (speed 0.95, long pauses) and have no captions, so they fall below the quality standard. Their topics (AI study plan, LinkedIn profile with AI) are still unused on YouTube and may be re-made fresh later.
 
@@ -234,3 +234,14 @@
 - 05 AI Tools Day 11 | TurboScribe (free: 3 files/day, 30 min each, 98+ languages incl. Hindi + Urdu, PDF/DOCX/TXT/SRT export; per turboscribe.ai/pricing) | beforeafter | before/after + steps (series) | problem question "aadhe ghante ka lecture, notes likhna mushkil?"
 - New style this week: "filmstrip" (full-bleed photo, big country name, thumbnail strip of all spots with current one framed).
 - Upload status 2026-12-15: NOT published. Upload 01 reached the Visibility step (Public selected), then YouTube asked "Verify it's you" (account security check) and publishing stopped; the step was not done by the run. 01 may exist in Studio as an unpublished draft. 02-05 not uploaded. All 5 added to the Pending uploads queue.
+- Upload status (update 2026-12-16): all 5 of 15 Dec uploaded and Public on channel "Hamza Ameer" on 16 Dec (~16:35-16:50 Riyadh, India prime time): 01 OAnNd9pb2A0, 02 -yyFtIPTzxU, 03 KPTGVaNILSM, 04 GbLmv05tAzY, 05 iGeYvfAOU7Q. No security check appeared.
+
+## Performance log 2026-12-16 (YouTube Studio views, Shorts of last 7 days; checked ~16:25 Riyadh)
+- Top 3: AI se 7 din ka study plan 262 (AI/student, beforeafter, before/after + steps, scenario question hook); AI se board exam ke important topics 94 (AI/student, beforeafter, before/after + steps, scenario question hook); Nepal Day 14 55 (Travel, map, series hook, neighbour country). Next: Board Exam 2027 34 (news), Typing kaam 27 (polaroid myth/fact), Gift hamper 24 (countdown), Google Flow Day 8 22, Year in Search 12, Saudi Day 12 11.
+- Bottom 3: Photomath Day 9 2 (beforeafter series), AI English interview 2 (fullbleed), Adobe Enhance Speech Day 10 3 (countdown series). Also weak: Canva Cora 4 (fullbleed news), Sri Lanka Day 13 5, Video editing kamai 5.
+- Lesson: students + exams + AI stays #1; nearby countries win in travel (Nepal 55); AI Tools series and fullbleed news/career stay weak. Next new batch: more student/exam AI tricks on beforeafter, travel on map with a neighbour/popular country, AI Tools on a student-useful tool.
+- Countries (Studio > Insights > Audience > Top geographies, last 28 days): Pakistan 27.7%, India 23.5%, Saudi Arabia 6.4%, Nepal 1.4%. vidIQ credits still empty ("Not enough credits"). Studio: 10 subscribers, 216 views in last 48 h. Audience 25-34 male. Per-video India data not available.
+
+## 2026-12-16 — no new batch
+- Today's 5 slots were used by the Pending uploads queue (the full 15 Dec batch: AI career options, silai, Bhutan Day 15, ChatGPT GPT-Live, TurboScribe Day 11), so no new videos were made (max 5 per day; series order kept: travel Day 15 and AI Tools Day 11 had to go out before Day 16 / Day 12). Counters unchanged: next travel = Day 16, next AI Tools = Day 12.
+
