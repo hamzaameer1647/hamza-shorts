@@ -1,0 +1,29 @@
+# Photo credits 2026-12-17 (Wikimedia Commons)
+
+- hs_2026-12-17_01_a.jpg: Abdul-Hanan Chambihi / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Students_writing_exams.jpg
+- hs_2026-12-17_01_c.jpg: BabyBen98 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:A_Student%E2%80%99s_Reading_Table_in_a_home.jpg
+- hs_2026-12-17_01_d.jpg: Tookapic / CC0 - https://commons.wikimedia.org/wiki/File:Pen-writing-notes-studying.jpg
+- hs_2026-12-17_01_e.jpg: Gumah1 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Students_writing_in_class.jpg
+- hs_2026-12-17_01_f.jpg: Samir Kumar / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Public_Library_Bhiswa_%E2%80%93_Students_Reading.jpg
+- hs_2026-12-17_02_b.jpg: Cangjie6 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Keyboard_with_fingers.jpg
+- hs_2026-12-17_02_c.jpg: Lauren Mancke / CC0 - https://commons.wikimedia.org/wiki/File:Laptop_and_coffee_on_a_desk.jpg
+- hs_2026-12-17_02_d.jpg: Samir Kumar Gupta / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Samir_Communication_Bhiswa_Bazar.jpg
+- hs_2026-12-17_02_e.jpg: JESHOOTS.COM jeshoots / CC0 - https://commons.wikimedia.org/wiki/File:White_work_table_with_notes,_smartphone_and_laptop_(Unsplash).jpg
+- hs_2026-12-17_02_f.jpg: Rept0n1x / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Photocopying_shop,_Altrincham.JPG
+- hs_2026-12-17_03_a.jpg: CAPTAIN RAJU / CC0 - https://commons.wikimedia.org/wiki/File:Cox%27s_Bazar_Sea_Beach_in_2024.08.jpg
+- hs_2026-12-17_03_b.jpg: Pinakpani / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Sundarban_Mangrove_forest_03.jpg
+- hs_2026-12-17_03_c.jpg: Mahbub Hossain Shaheed (mahosha) / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Ahsan_Manzil-Front_View.jpg
+- hs_2026-12-17_03_d.jpg: Abdulmominbd / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Ratargul-02.jpg
+- hs_2026-12-17_03_e.jpg: Xahidur Reza from Dhaka, Bangladesh / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Tea_Garden_near_Srimangal,_Sylhet,_Bangladesh.jpg
+- hs_2026-12-17_03_f.jpg: Wasiul Bahar / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Dhaka_skyline_at_golden_hour_02.jpg
+- hs_2026-12-17_04_a.jpg: Santeri Viinamäki / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_blank_white_screen.jpg
+- hs_2026-12-17_04_b.jpg: Rajeeb Dutta / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Vegetarian_thali-MB-42.jpg
+- hs_2026-12-17_04_c.jpg: UnpetitproleX / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Indian_railways_train_in_snow_at_Hiller_station,_Jammu_and_Kashmir.jpg
+- hs_2026-12-17_04_d.jpg: Oleg Yunakov / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Chennai_International_Airport_-_02.jpg
+- hs_2026-12-17_04_e.jpg: Gpkp / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Personal_organizer_book_(India,_2026).jpg
+- hs_2026-12-17_04_f.jpg: rawpixel / CC0 - https://commons.wikimedia.org/wiki/File:Laptop_with_many_charts_on_screen_on_cluttered_desk.jpg
+- hs_2026-12-17_05_a.jpg: Aaron Burden / CC0 - https://commons.wikimedia.org/wiki/File:Writing_with_a_fountain_pen_(Unsplash).jpg
+- hs_2026-12-17_05_b.jpg: Phil Slattery / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Notebook_with_pen,_August,_2019.jpg
+- hs_2026-12-17_05_c.jpg: Milica Buha / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Serbian-English_and_English-Serbian_dictionaries.jpg
+- hs_2026-12-17_05_d.jpg: Peter Placzek / CC0 - https://commons.wikimedia.org/wiki/File:Computer_Keyboard_Simultaneous_Keys_Above.jpg
+- hs_2026-12-17_05_f.jpg: Kari Shea / CC0 - https://commons.wikimedia.org/wiki/File:Laptop_and_books_(Unsplash).jpg
