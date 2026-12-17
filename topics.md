@@ -11,7 +11,7 @@
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
 
 ## Travel series counter
-- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec), Day 13 = Sri Lanka (13 Dec), Day 14 = Nepal (14 Dec), Day 15 = Bhutan (15 Dec). Next travel video = Day 16 (increase by 1 each day).
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec), Day 13 = Sri Lanka (13 Dec), Day 14 = Nepal (14 Dec), Day 15 = Bhutan (15 Dec), Day 16 = Bangladesh (17 Dec). Next travel video = Day 17 (increase by 1 each day).
 
 ## 2026-11-29 (trending)
 - Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
@@ -44,7 +44,7 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec), Day 9 = Photomath (13 Dec), Day 10 = Adobe Podcast Enhance Speech (14 Dec), Day 11 = TurboScribe (15 Dec). Next = Day 12 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec), Day 9 = Photomath (13 Dec), Day 10 = Adobe Podcast Enhance Speech (14 Dec), Day 11 = TurboScribe (15 Dec), Day 12 = Grammarly (17 Dec). Next = Day 13 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
@@ -245,3 +245,19 @@
 ## 2026-12-16 — no new batch
 - Today's 5 slots were used by the Pending uploads queue (the full 15 Dec batch: AI career options, silai, Bhutan Day 15, ChatGPT GPT-Live, TurboScribe Day 11), so no new videos were made (max 5 per day; series order kept: travel Day 15 and AI Tools Day 11 had to go out before Day 16 / Day 12). Counters unchanged: next travel = Day 16, next AI Tools = Day 12.
 
+
+## Performance log 2026-12-17 (YouTube Studio views, Shorts of last 7 days; checked ~16:25 Riyadh)
+- Top 3: AI se career kaise chunein (10th/12th) 856 in ~1 day (Career/student, polaroid, step-by-step + example, question hook "10vi ya 12vi ke baad kya karein?") - NEW BREAKOUT, best video ever; TurboScribe Day 11 555 in ~1 day (AI Tools/student tool, beforeafter, before/after + steps, problem question hook) - best AI Tools video by far; AI se board exam ke important topics 95 (AI/student, beforeafter). Next: Silai alteration 67 (fullbleed Q&A), Nepal Day 14 55, Board Exam 2027 34, Typing kaam 27, Bhutan Day 15 18, GPT-Live 15.
+- Bottom 3: Photomath Day 9 2 (beforeafter series), Canva Cora 4 (fullbleed news), Adobe Enhance Speech Day 10 4 (countdown series). Also weak: Sri Lanka Day 13 5.
+- Lesson: students + AI is the clear winner again (career after 10th/12th, lecture-to-text tool, board exam topics). Uploading at India prime time (16 Dec ~16:40 Riyadh) gave the 2 best day-1 results ever. Today: slot 1 = student AI trick (flashcards, beforeafter like the winners); AI Tools = Grammarly (student/job English); trending = Meta Muse (fresh AI launch in India).
+- Countries (Studio > Audience > Top geographies, last 28 days): Pakistan 15.8%, India 13.4%, Saudi Arabia 3.6%, Nepal 0.8% (shares of all views; many views now come from unknown/other regions). vidIQ not used (credits empty earlier). Audience 25-34 male. Per-video India data not available.
+
+## 2026-12-17 (5 Shorts, voice 1.32-1.34 sentence mode, karaoke captions on all) — slot | topic | style | format | hook
+- 01 AI | AI se flashcards (notes ki photo/PDF » ChatGPT/Gemini; prompt "10 flashcards, aage sawal, peeche chhota jawab"; "ek ek karke poochho, galat wale ant mein dobara"; khud ko test > baar baar padhna; jawab kitaab se milao, roz 10 min) | beforeafter | before/after + steps | scenario question "Padha hua sab, paper mein bhool jaate ho?"
+- 02 Kamai | Ghar baithe CV/resume banane ka kaam: 4 galat baatein (badi degree nahi - saaf format + Word/Google Docs; AI sirf draft, grahak se check; grahak photocopy dukaan/coaching/WhatsApp status se bhi; jhootha experience kabhi nahi; rate pehle tay, no income guarantee) | polaroid (mint paper) | myth vs fact | warning "Thehro!"
+- 03 Travel | Day 16 Bangladesh (Cox's Bazar ~120 km beach, Sundarbans mangrove + Royal Bengal tiger UNESCO, Ahsan Manzil Dhaka gulaabi mahal/museum, Ratargul paani wala jungle Sylhet, Sreemangal chai ke baagh; end Dhaka skyline) | map | travel spots | series hook
+- 04 Trending | Meta Muse AI agent India launch (15 Dec 2026 per TechCrunch + TechRepublic: 18+, WhatsApp chat + iPhone app, Android later; schedule/email/briefing, Zomato/Swiggy/MakeMyTrip connectors; basic free, paid tiers; asks approval before email/purchase; India only, not Pakistan) | countdown | top-3 countdown (news) | news "Meta ka naya AI agent India mein aa gaya!"
+- 05 AI Tools Day 12 | Grammarly (free account, Chrome extension / phone keyboard; spelling + grammar fixes, tone detection; free = 100 AI prompts/month, full-sentence rewrite + tone change = Pro, per grammarly.com/plans) | fullbleed | step-by-step + free plan (series) | fear question "English likhte waqt galti ka darr?"
+- Pace (Roman say words / audio): 3.07, 3.14, 2.70, 3.06, 2.95 words/s. Durations 36.1 / 41.8 / 40.4 / 41.1 / 38.3 s.
+- Photos: 27 Commons photos via canvas/WebP fallback (30 fetched; dropped index cards with brand packaging, a Fuji Xerox shop sign, an Acer-logo laptop).
+- Upload status 2026-12-17: all 5 uploaded and Public on channel "Hamza Ameer" (~17:40-18:05 Riyadh, India prime time): 01 c3M5ZwIouvU, 02 jHD0GEK9ts0, 03 0vQtqIrWD3c, 04 fAaeU5JImbA, 05 i4DMmhDpBSA.
