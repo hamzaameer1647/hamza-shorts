@@ -11,7 +11,7 @@
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
 
 ## Travel series counter
-- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec), Day 13 = Sri Lanka (13 Dec), Day 14 = Nepal (14 Dec), Day 15 = Bhutan (15 Dec), Day 16 = Bangladesh (17 Dec). Next travel video = Day 17 (increase by 1 each day).
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec), Day 13 = Sri Lanka (13 Dec), Day 14 = Nepal (14 Dec), Day 15 = Bhutan (15 Dec), Day 16 = Bangladesh (17 Dec), Day 17 = Maldives (19 Dec). Next travel video = Day 18 (increase by 1 each day).
 
 ## 2026-11-29 (trending)
 - Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
@@ -44,7 +44,7 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec), Day 9 = Photomath (13 Dec), Day 10 = Adobe Podcast Enhance Speech (14 Dec), Day 11 = TurboScribe (15 Dec), Day 12 = Grammarly (17 Dec). Next = Day 13 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec), Day 9 = Photomath (13 Dec), Day 10 = Adobe Podcast Enhance Speech (14 Dec), Day 11 = TurboScribe (15 Dec), Day 12 = Grammarly (17 Dec), Day 13 = Mapify (19 Dec). Next = Day 14 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
@@ -261,3 +261,22 @@
 - Pace (Roman say words / audio): 3.07, 3.14, 2.70, 3.06, 2.95 words/s. Durations 36.1 / 41.8 / 40.4 / 41.1 / 38.3 s.
 - Photos: 27 Commons photos via canvas/WebP fallback (30 fetched; dropped index cards with brand packaging, a Fuji Xerox shop sign, an Acer-logo laptop).
 - Upload status 2026-12-17: all 5 uploaded and Public on channel "Hamza Ameer" (~17:40-18:05 Riyadh, India prime time): 01 c3M5ZwIouvU, 02 jHD0GEK9ts0, 03 0vQtqIrWD3c, 04 fAaeU5JImbA, 05 i4DMmhDpBSA.
+
+## Note 2026-12-18
+- No batch on 18 Dec: the scheduled run (18 Dec 16:17 Riyadh) only fired on 19 Dec ~07:20 Riyadh, so the 19 Dec batch was made then.
+
+## Performance log 2026-12-19 (YouTube Studio views, Shorts of last 7 days; checked ~07:40 Riyadh)
+- Top 3: AI se career kaise chunein (10th/12th) 855 (Career/student, polaroid, step-by-step + example, question hook); TurboScribe Day 11 556 (AI Tools/student tool, beforeafter, before/after + steps, problem question hook); AI se board exam ke important topics 95 (AI/student, beforeafter). Next: Silai alteration 70 (fullbleed Q&A), Bhutan Day 15 60 (filmstrip - travel filmstrip now beats map Bangladesh), Nepal Day 14 55, Typing kaam 27.
+- Bottom 3 (17 Dec batch, ~1.5 days old, uploaded 17:40-18:05 Riyadh): CV banane ka kaam 1 (polaroid myth/fact), Grammarly Day 12 3 (fullbleed series), Meta Muse 9 (countdown news). Also: Bangladesh Day 16 10 (map), AI flashcards 17 (beforeafter).
+- Lesson: student career + student tool keep winning; the 17 Dec batch flopped (topic, not time). Today: slot 1 = follow-up to the 855 breakout (10th ke baad stream chunna, AI test) on polaroid like the winner; travel on filmstrip (Bhutan 60) with a neighbour country (Maldives); AI Tools = student tool (Mapify, PDF/YouTube to mind map) on beforeafter like TurboScribe; trending = AI voice in Urdu + Indian languages (works for India + Pakistan).
+- Countries (vidIQ audience_geography, 21 Nov-18 Dec; daily vidIQ credits claimed): Pakistan 844 views (34.0%), India 823 (33.1%), Saudi Arabia 529 (21.3%), Nepal 169 (6.8%), Bangladesh 119 (4.8%). India's top videos (country==IN): AI career after 10th/12th 240 views, AI 7 din study plan 192 -> India watches student/career AI most.
+
+## 2026-12-19 (5 Shorts, voice 1.30-1.34 sentence mode, karaoke captions on all) — slot | topic | style | format | hook
+- 01 Career | 10th ke baad Science, Commerce ya Arts? AI se 10 sawal ka test (prompt "mujh se 10 sawal poochho, ek ek karke", sachche jawab, "kaunsi stream theek hai aur kyun, har ek ke 3 career", examples Science doctor/engineer, Commerce CA/banking, Arts designer/teacher; faisla ghar wale + teacher) | polaroid (peach paper) | step-by-step + examples | question "10vi ke baad Science, Commerce ya Arts?"
+- 02 Business | Sardiyon ka business: ghar se gajar halwa, til/gud laddoo, pinni ke order (kya banayein, kya chahiye, grahak padosi/WhatsApp/office group + chakhne ko do, rate kharcha jod kar + dabbe par tareekh, no income guarantee, food registration FSSAI / soobe ki food authority in desc) | fullbleed | Q&A (5 sawal) | season observation "sardiyan aate hi har ghar mein halwa"
+- 03 Travel | Day 17 Maldives (1000+ taapu, Male shehar ek taapu par, Sinamale Bridge Male » airport island, Hulhumale banaya hua taapu + beach, water villas, manta ray snorkeling, atoll; duniya ka sabse neecha desh) | filmstrip | travel spots | series hook
+- 04 Trending | Claude voice 5 nayi bhashayein (18 Dec 2026 per YourStory/PTI, Business Standard, Social Samosa: voice mode Tamil, Telugu, Marathi, Kannada, Urdu, 50 languages from 15; dictation 60 from 23 incl. Bengali, Gujarati, Punjabi, Malayalam, Assamese; beta, all plans incl. free; live translation beta for paid plans; announced in India, Pakistan = update app and check) | news | news explainer (3 changes) | bold promise "ab AI se Urdu, Tamil, Telugu mein bol kar baat karo"
+- 05 AI Tools Day 13 | Mapify (mapify.so; PDF ya YouTube link » mind map; free per mapify.so/pricing: 30 AI credits one-time, 5 PDF/Doc + 5 YouTube mind maps; chapter khud bhi padho) | beforeafter | before/after + steps (series) | problem question "lambi PDF ya ghante bhar ka video, yaad kaise karein?"
+- Pace (Roman say words / audio): 2.89, 2.90, 2.92, 2.94, 3.02 words/s. Durations 44.5 / 43.9 / 43.5 / 44.2 / 39.5 s.
+- Photos: 29 Commons photos via canvas/WebP fallback (31 fetched; dropped headphones with a Technics brand logo and a laddoo plate with people behind it).
+- Upload status 2026-12-19: all 5 uploaded and Public on channel "Hamza Ameer" (~08:35-08:55 Riyadh): 01 C4lQ_AhnDbU, 02 7FI76ZizFi8, 03 J3AjySlohpM, 04 kXpFcM_QjcM, 05 AsEu0o5f1EM.

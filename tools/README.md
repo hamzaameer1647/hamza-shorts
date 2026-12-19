@@ -92,3 +92,8 @@
 - After a new file is set on the upload input, the first real click on the title box often does not give it focus (document.activeElement stays BODY, insertText then selects the whole page). Click directly ON the title text (~(250,232) in the 800x600 frame), check `document.activeElement.id === 'textbox'`, then fill. Never click Next before the title/description check passes.
 - To start the next upload in the same page: close the "Video published" dialog with a real click on its Close button, then real-click Create (~(703,24)) and "Upload videos" (~(683,58)); JS clicks on the menu did not open it.
 - Banned word guard unchanged (BANNED_WORDS in make.py; meta.py checks titles + descriptions).
+
+## v15 (2026-12-19): notes
+- vidIQ: call `vidiq_daily_credits_claim` first (free, +20 credits/day); then `vidiq_channel_analytics` report audience_geography (5 credits) and a country==IN + dimension video report (5 credits) both work.
+- Studio Create menu: the first real click on Create after closing the "Video published/processing" dialog often does nothing; take a screenshot and click again (a third click closes it). If the title box does not get focus (activeElement BODY), screenshot and click the title text again.
+- Voice unchanged (VOICE_SPEED 1.20 default, 1.30-1.34 per video, ~2.9-3.0 words/s). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
