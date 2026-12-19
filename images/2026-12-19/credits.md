@@ -1,0 +1,31 @@
+# Photo credits 2026-12-19 (Wikimedia Commons)
+
+- hs_2026-12-19_01_a.jpg: Prateek Karandikar / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Classroom_in_Mother%27s_International_School,_Delhi.JPG
+- hs_2026-12-19_01_b.jpg: Kchava / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Chemistry_Lab_Silver_Oaks_Intl_School_Hyderabad.jpg
+- hs_2026-12-19_01_c.jpg: jakeandlindsay / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Calculator_(5639214967).jpg
+- hs_2026-12-19_01_d.jpg: Jeff Dahl / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Gouache.jpg
+- hs_2026-12-19_01_e.jpg: Eugene Ormandy / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Books_in_Sanko_Library.jpg
+- hs_2026-12-19_01_f.jpg: Tookapic / CC0 - https://commons.wikimedia.org/wiki/File:Pen-writing-notes-studying.jpg
+- hs_2026-12-19_02_a.jpg: Prerna Jaddwani / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Gajjar_ka_halwa_(carrot_halwa).JPG
+- hs_2026-12-19_02_b.jpg: Zeel Patel / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Gajar_Ka_Halwa_-_Indian_Desert.JPG
+- hs_2026-12-19_02_c.jpg: Subhransuphotography / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:DatesLaddu.jpg
+- hs_2026-12-19_02_e.jpg: secretlondon123 / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:A_box_full_of_burfis,_Mithai_Indian_Sweets_London_November_2009.jpg
+- hs_2026-12-19_02_f.jpg: Amartyabag / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Kadai_and_a_dekchi.JPG
+- hs_2026-12-19_02_g.jpg: Nandhinikandhasamy / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Laddu_Sweet.JPG
+- hs_2026-12-19_03_a.jpg: Shahee Ilyas / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Male-total.jpg
+- hs_2026-12-19_03_b.jpg: Panda 51 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Sinamal%C3%A9_Bridge.jpg
+- hs_2026-12-19_03_c.jpg: Saaremees / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Hulhumale_Beach-Maldives-Andres_Larin.jpg
+- hs_2026-12-19_03_d.jpg: Martin Falbisoner / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Diamonds_Thudufushi_Beach_and_Water_Villas,_May_2017_-08.jpg
+- hs_2026-12-19_03_e.jpg: Tchami / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Manta_Ray_Maldives.jpg
+- hs_2026-12-19_03_f.jpg: B166-er / Public domain - https://commons.wikimedia.org/wiki/File:Maldives_island_4.jpg
+- hs_2026-12-19_03_g.jpg: Gzzz / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Mal%C3%A9_Maldives_(1).jpg
+- hs_2026-12-19_04_a.jpg: SlowPhoton / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Multilingual_notice_in_Bangalore,_India.jpg
+- hs_2026-12-19_04_b.jpg: Santeri Viinamäki / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_blank_white_screen.jpg
+- hs_2026-12-19_04_c.jpg: Fmontelara / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Latin_Podcast_Awards_Bullet_microphone_.jpg
+- hs_2026-12-19_04_e.jpg: wu yi takeshi2 / CC0 - https://commons.wikimedia.org/wiki/File:Headphones_and_smartphone_(Unsplash).jpg
+- hs_2026-12-19_05_a.jpg: ThelmOSO / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Heksy_edukacyjne-mapa_my%C5%9Bli.jpg
+- hs_2026-12-19_05_b.jpg: NASA / Public domain - https://commons.wikimedia.org/wiki/File:LaRSS_lecture_by_Joel_Levine_01.jpg
+- hs_2026-12-19_05_c.jpg: Umar2z / CC0 - https://commons.wikimedia.org/wiki/File:A_white_board.jpg
+- hs_2026-12-19_05_d.jpg: Ragesoss / CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Sticky_notes_on_the_wall_of_the_Wikimedia_Foundation_office,_2010-10-26.jpg
+- hs_2026-12-19_05_e.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Desk_with_notebook_pens_and_glasses.jpg
+- hs_2026-12-19_05_f.jpg: D00264450 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Study_Areas_on_3rd_Floor_at_the_HCC.jpg
