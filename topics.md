@@ -11,7 +11,7 @@
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
 
 ## Travel series counter
-- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec), Day 13 = Sri Lanka (13 Dec), Day 14 = Nepal (14 Dec), Day 15 = Bhutan (15 Dec), Day 16 = Bangladesh (17 Dec), Day 17 = Maldives (19 Dec). Next travel video = Day 18 (increase by 1 each day).
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec), Day 13 = Sri Lanka (13 Dec), Day 14 = Nepal (14 Dec), Day 15 = Bhutan (15 Dec), Day 16 = Bangladesh (17 Dec), Day 17 = Maldives (19 Dec), Day 18 = Uzbekistan (29 Dec). Next travel video = Day 19 (increase by 1 each day).
 
 ## 2026-11-29 (trending)
 - Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
@@ -44,7 +44,7 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec), Day 9 = Photomath (13 Dec), Day 10 = Adobe Podcast Enhance Speech (14 Dec), Day 11 = TurboScribe (15 Dec), Day 12 = Grammarly (17 Dec), Day 13 = Mapify (19 Dec). Next = Day 14 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec), Day 9 = Photomath (13 Dec), Day 10 = Adobe Podcast Enhance Speech (14 Dec), Day 11 = TurboScribe (15 Dec), Day 12 = Grammarly (17 Dec), Day 13 = Mapify (19 Dec), Day 14 = ChatPDF (29 Dec). Next = Day 15 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
@@ -280,3 +280,23 @@
 - Pace (Roman say words / audio): 2.89, 2.90, 2.92, 2.94, 3.02 words/s. Durations 44.5 / 43.9 / 43.5 / 44.2 / 39.5 s.
 - Photos: 29 Commons photos via canvas/WebP fallback (31 fetched; dropped headphones with a Technics brand logo and a laddoo plate with people behind it).
 - Upload status 2026-12-19: all 5 uploaded and Public on channel "Hamza Ameer" (~08:35-08:55 Riyadh): 01 C4lQ_AhnDbU, 02 7FI76ZizFi8, 03 J3AjySlohpM, 04 kXpFcM_QjcM, 05 AsEu0o5f1EM.
+
+## Note 2026-12-20 to 2026-12-28
+- No batches on 20-28 Dec (the scheduled run did not fire on those days; the 28 Dec run only fired on 29 Dec ~06:26 Riyadh), so the 29 Dec batch was made then.
+
+## Performance log 2026-12-29 (YouTube Studio views; no uploads in the last 7 days, so the latest Shorts; checked ~06:30 Riyadh)
+- Top 3: AI se career kaise chunein (10th/12th) 858 (Career/student, polaroid, step-by-step + example, question hook); TurboScribe Day 11 556 (AI Tools/student tool, beforeafter, before/after + steps, problem question hook); Silai alteration 72 (Business, fullbleed, Q&A, season hook). Next: Bhutan Day 15 62 (filmstrip), Maldives Day 17 40 (filmstrip - best of the 19 Dec batch), Sardiyon ka halwa 24 (fullbleed Q&A), GPT-Live 20, AI flashcards 17.
+- Bottom 3: CV banane ka kaam 1 (polaroid myth/fact, 17 Dec), Mapify Day 13 4 (beforeafter series, 19 Dec), Grammarly Day 12 5 (fullbleed series). Also weak: Claude voice 9 (news), Adobe Enhance Speech Day 10 9, 10th stream test 13 (polaroid, follow-up to the breakout did not repeat it).
+- Lesson: student AI tricks + student tools remain the only breakouts; myth/fact kamai and generic AI-tools series days stay weak; travel filmstrip/map with Asian neighbours holds 40-60. Today: board-exam AI trick (answer check like an examiner) on beforeafter, new notebook-checklist style for kamai (translation skill), Uzbekistan on map, New Year 2027 AI card (seasonal trend in both countries), ChatPDF (student tool) on polaroid Q&A.
+- Countries (vidIQ audience_geography, 1-28 Dec): India 860 views (35.7%), Pakistan 778 (32.3%), Saudi Arabia 486 (20.1%), Nepal 169 (7.0%), Bangladesh 119 (4.9%). India's top videos (country==IN): AI career after 10th/12th 240, AI 7 din study plan 192 -> India watches student/career AI most.
+
+## 2026-12-29 (5 Shorts, voice 1.32-1.38 sentence mode, karaoke captions on all) — slot | topic | style | format | hook
+- 01 AI | AI se apna likha answer check karo, examiner ki tarah (jawab ki photo » ChatGPT/Gemini; prompt "tum board examiner ho, sawal 5 marks ka, jaancho aur marks do"; "kaunse points chhoote, galti kahan"; khud dobara likho, nakal nahi; kitaab + teacher se milao) | beforeafter | before/after + steps | scenario question "paper mein jawab likha, marks kitne milenge?"
+- 02 Kamai | Ghar baithe translation ka kaam (bhasha ki jodi, AI draft + khud check, 3 samples letter/menu/product, grahak school/coaching/dukaan/freelancing sites, rate per page pehle tay, no income guarantee, fees maange to door raho) | notebook (NEW style) | step-by-step checklist (5 steps) | skill question "Hindi, Urdu aur English aati hai?"
+- 03 Travel | Day 18 Uzbekistan (Registan Samarkand 3 madrasas, Shah-i-Zinda, Kalyan minaret Bukhara ~900 saal / 45 m+, Itchan Kala Khiva UNESCO, Tashkent metro stations, Charvak jheel; fact: double-landlocked, sirf 2 desh) | map | travel spots + fact | series hook
+- 04 Trending | Happy New Year 2027: AI se greeting card (Gemini/ChatGPT free with daily limits; prompt card + aatishbaazi; parivaar ka naam; spelling check; 2 line wish; "New Year gift" anjaan links se bacho) | story | mini story (4 steps + tip) | countdown "naya saal bas 3 din door"
+- 05 AI Tools Day 14 | ChatPDF (chatpdf.com; per its site: free 2 documents/day, no account needed to start, any language, answers with citations to the PDF; exam trick 10 sawal; niji documents upload mat karo) | polaroid (light blue paper) | Q&A (4 sawal) (series) | problem question "moti PDF padhne ka time nahi?"
+- New style this week: "notebook" (spiral notebook page, taped photo, handwritten title, growing checklist of steps).
+- Pace (Roman say words / audio): 3.10, 2.99, 2.94, 3.06, 3.19 words/s. Durations 38.4 / 41.8 / 42.5 / 40.8 / 41.6 s. Banned word check passed (make.py + meta.py).
+- Photos: 24 Commons photos via canvas/WebP fallback (dropped an iPhone with Apple logo and a laptop with pills on the keyboard).
+- Titles: vidIQ score_title: "AI se answer check karo: board exam trick" 79 (vs 77), "Happy New Year 2027: AI se greeting card banao, free" 85 (vs 79).

@@ -97,3 +97,9 @@
 - vidIQ: call `vidiq_daily_credits_claim` first (free, +20 credits/day); then `vidiq_channel_analytics` report audience_geography (5 credits) and a country==IN + dimension video report (5 credits) both work.
 - Studio Create menu: the first real click on Create after closing the "Video published/processing" dialog often does nothing; take a screenshot and click again (a third click closes it). If the title box does not get focus (activeElement BODY), screenshot and click the title text again.
 - Voice unchanged (VOICE_SPEED 1.20 default, 1.30-1.34 per video, ~2.9-3.0 words/s). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
+
+## v16 (2026-12-29): new style "notebook"
+- New caption-ready style `notebook`: spiral notebook page (lined cream paper, red margin, spiral rings), category in a yellow marker pill, handwritten (Comic Relief) title with highlighted *words*, photo taped on the page (white border, slight tilt, Ken Burns), and a growing CHECKLIST built from every scene's `"step"` key (done = green tick, current = yellow highlight, later = faint). Captions at y~1440. Video keys `paper`, `ink`. Transition: slide. Best for step-by-step kamai/how-to videos (<= 5 steps).
+- Voice unchanged (VOICE_SPEED 1.20 default, 1.32-1.38 per video, ~2.9-3.2 words/s). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
+- Photo transfer: if the desktop app restarts mid-run, the Commons tab state (window.__R/__B) is lost: re-search by file title. dec.py decodes every tool-results file, so a later re-fetch of the same key can be overwritten by an older file - decode the newest file last (or only that file).
+- Upload: the title box sometimes is dimmed for a second right after the file is set (activeElement BODY): wait ~3 s, click the title text again (~(300,348) in the 1211x908 frame), then fill.
