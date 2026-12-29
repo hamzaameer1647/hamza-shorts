@@ -300,3 +300,4 @@
 - Pace (Roman say words / audio): 3.10, 2.99, 2.94, 3.06, 3.19 words/s. Durations 38.4 / 41.8 / 42.5 / 40.8 / 41.6 s. Banned word check passed (make.py + meta.py).
 - Photos: 24 Commons photos via canvas/WebP fallback (dropped an iPhone with Apple logo and a laptop with pills on the keyboard).
 - Titles: vidIQ score_title: "AI se answer check karo: board exam trick" 79 (vs 77), "Happy New Year 2027: AI se greeting card banao, free" 85 (vs 79).
+- Upload status 2026-12-29: all 5 uploaded and Public on channel "Hamza Ameer" (~07:45-08:05 Riyadh): 01 9V6CFEFLT-U, 02 aRwYNP-pD8U, 03 YDFatWkE_-g, 04 IjFy3nbbGyU, 05 T-yyBkcjzPk. Note: the run fired ~15 h late (06:26 Riyadh instead of 16:17), so these went live in the Indian morning, not prime time.
