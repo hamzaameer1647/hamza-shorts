@@ -12,11 +12,12 @@ Videos WITH a "style" key use the photo styles below. Styles:
   story      - cinematic letterbox, colour graded photo, subtitles (mini story)
   quiz       - purple quiz board, clue cards, 3-2-1 countdown ring, answer reveal
   news       - (2026-12-02) tech-news desk: TRENDING tag, headline, photo card, lower-third strip, scrolling ticker
+  notebook   - (2026-12-29) spiral notebook page, taped photo, handwritten title, growing checklist of scene "step"s
   filmstrip  - (2026-12-15) travel: full-bleed photo, big country name, thumbnail strip of all spots (current framed), place + title
   ticket     - (2026-12-10) travel boarding pass header (v["country"]), photo card, rotated passport stamp with sc["place"], captions
   beforeafter- (2026-12-06) title band, photo card, PEHLE (red) vs AB (green) comparison cards; keys before/after/after_at/after_sent (sentence index when AB pops in)
 Karaoke captions: set "captions": True on a video and give every scene "say" (Roman Urdu, same . ? ! , structure as tts).
-  Caption-ready layouts: fullbleed, story, polaroid, news, map, countdown (2026-12-03), beforeafter (2026-12-06), ticket (2026-12-10), filmstrip (2026-12-15). split/chat/mythfact/quiz still need a caption mode.
+  Caption-ready layouts: fullbleed, story, polaroid, news, map, countdown (2026-12-03), beforeafter (2026-12-06), ticket (2026-12-10), filmstrip (2026-12-15), notebook (2026-12-29). split/chat/mythfact/quiz still need a caption mode.
 Scene keys: title, sub, tts, photo, badge, kb, and per style: q/a, myth/fact, cap, place, kind(clue|timer|answer), hold.
 Run: python3 make.py [video_id ...]   (needs content.py, models/, photos/)
 """
@@ -769,8 +770,79 @@ def st_filmstrip(v, sc, i, n):
     draw_rich(td, ls, f, 64, y, align="left", hl=acc, stroke=4)
     return dict(base=base, layers=[(L, 0, "fade"), (T, 0, "up")], acc=acc, cap_y=1340)
 
+def st_notebook(v, sc, i, n):
+    """NOTEBOOK (new 2026-12-29, caption-ready): spiral notebook page (lined cream paper, red margin, spiral rings),
+    category in marker pill, handwritten title, photo taped on the page with Ken Burns, and a growing CHECKLIST of every
+    scene's "step" (done = green tick, current = yellow marker highlight, later = faint). Karaoke captions at y~1450.
+    Video keys: paper (rgb), ink (rgb). Scene key: step (short Roman Hindi, optional)."""
+    acc = tuple(v.get("accent", (255, 120, 60))); ink = tuple(v.get("ink", (28, 44, 110)))
+    pcol = tuple(v.get("paper", (250, 246, 232)))
+    key = ("nb", pcol)
+    if key not in _paper:
+        rnd = np.random.default_rng(11)
+        a = np.ones((H, W, 3), np.float32) * np.array(pcol); a += rnd.normal(0, 4, (H, W, 1))
+        for y in range(200, H, 70): a[y:y + 3] = a[y:y + 3] * 0.82 + np.array((120, 160, 220)) * 0.18
+        a[:, 150:155] = a[:, 150:155] * 0.4 + np.array((230, 80, 80)) * 0.6
+        a[:, :120] *= 0.93
+        P = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA"); pd = ImageDraw.Draw(P)
+        for y in range(70, H, 110):  # spiral rings
+            pd.ellipse((44, y, 80, y + 36), fill=(60, 60, 70, 255)); pd.ellipse((50, y + 6, 74, y + 30), fill=pcol + (255,))
+            pd.arc((20, y - 6, 100, y + 42), 200, 340, fill=(150, 150, 160, 255), width=7)
+        _paper[key] = P
+    P = _paper[key]
+    img = photo(sc["photo"]); mode = sc.get("kb", KB_MODES[i % 5])
+    cx0, cy0, cw, ch = 200, 440, 720, 540; ang = [-2.2, 1.8, -1.4, 2.4, -1.8, 1.2, -2.6][i % 7]
+    # photo with white border + shadow, rotated slightly; Ken Burns inside -> composite per frame
+    def base(p):
+        b = P.copy()
+        card = Image.new("RGBA", (cw + 28, ch + 28), (255, 255, 255, 255)); card.paste(kb(img, cw, ch, p, mode, 0.10), (14, 14))
+        sh = Image.new("RGBA", (card.width + 60, card.height + 60), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rectangle((30, 40, card.width + 30, card.height + 40), fill=(0, 0, 0, 80))
+        sh = sh.filter(ImageFilter.GaussianBlur(12)); sh.alpha_composite(card, (30, 30))
+        sh = sh.rotate(ang, resample=Image.BILINEAR, expand=True)
+        b.alpha_composite(sh, (int(cx0 + cw / 2 - sh.width / 2), int(cy0 + ch / 2 - sh.height / 2)))
+        return b
+    L = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(L)
+    for (tx, ty, ta) in ((cx0 + 40, cy0 - 26, -8), (cx0 + cw - 150, cy0 - 30, 7)):  # washi tape
+        tp = Image.new("RGBA", (170, 54), acc + (150,)); tdp = ImageDraw.Draw(tp)
+        for k in range(0, 170, 22): tdp.line((k, 0, k + 18, 54), fill=(255, 255, 255, 60), width=6)
+        tp = tp.rotate(ta, expand=True, resample=Image.BICUBIC); L.alpha_composite(tp, (tx, ty))
+    cf = fnt("comic_b", 32); tw_ = d.textlength(v["category"], font=cf)
+    d.rounded_rectangle((180, 92, 180 + tw_ + 44, 146), 10, fill=(255, 225, 70, 230))
+    d.text((202, 119), v["category"], font=cf, fill=ink, anchor="lm")
+    d.text((900, 1840), "~ Hamza Ameer", font=fnt("comic_b", 34), fill=ink, anchor="rm")
+    credit(d, sc["photo"], y=1790, x=180, fill=(110, 110, 120), shadow=False)
+    T = Image.new("RGBA", (W, H)); td = ImageDraw.Draw(T)
+    f, ls = fit(td, sc["title"], "comic_b", 76, 740, 2, 44); hh = block_h(ls, f)
+    draw_rich(td, ls, f, 180, 175 + (250 - hh) / 2, align="left", fill=ink, hl=ink, hlbox=acc + (120,))
+    layers = [(L, 0, "fade"), (T, 0, "left")]
+    steps = [(j, s2["step"]) for j, s2 in enumerate(v["scenes"]) if s2.get("step")]
+    if steps:
+        C = Image.new("RGBA", (W, H)); cd = ImageDraw.Draw(C); y = 1040; lh = 60
+        sf_ = fnt("comic_b", 40)
+        for j, txt in steps[:5]:
+            done, cur = j < i, j == i
+            if cur:
+                w_ = cd.textlength(txt, font=sf_); cd.rounded_rectangle((236, y + 4, 256 + w_ + 20, y + lh - 6), 8, fill=(255, 230, 60, 200))
+            box = (190, y + 12, 226, y + 48)
+            cd.rounded_rectangle(box, 6, outline=ink + (255,) if (done or cur) else (150, 150, 160, 255), width=4)
+            if done: cd.text((208, y + 26), "✓", font=fnt("dejavu_b", 44), fill=(30, 160, 80), anchor="mm")
+            col = ink + (255,) if (done or cur) else (150, 150, 165, 255)
+            cd.text((250, y + lh / 2), txt, font=sf_, fill=col, anchor="lm")
+            y += lh
+        layers.append((C, 0.15, "up"))
+        cap_y = y + 105
+    else:
+        cap_y = 1300
+        if sc.get("sub"):
+            S = Image.new("RGBA", (W, H)); sd = ImageDraw.Draw(S)
+            sf_, sl = fit(sd, sc["sub"], "comic_b", 46, 720, 2, 30)
+            draw_rich(sd, sl, sf_, 560, 1060, fill=ink, hl=acc)
+            layers.append((S, 0.2, "up")); cap_y = 1420
+    return dict(base=base, layers=layers, acc=acc, cap_y=min(cap_y, 1440))
+
 STYLES = dict(fullbleed=st_fullbleed, split=st_split, countdown=st_countdown, chat=st_chat, mythfact=st_mythfact,
-              polaroid=st_polaroid, map=st_map, story=st_story, quiz=st_quiz, news=st_news, beforeafter=st_beforeafter, ticket=st_ticket, filmstrip=st_filmstrip)
+              polaroid=st_polaroid, map=st_map, story=st_story, quiz=st_quiz, news=st_news, beforeafter=st_beforeafter, ticket=st_ticket, filmstrip=st_filmstrip, notebook=st_notebook)
 
 # ---------------------------------------------------------------- karaoke captions (2026-12-02)
 # Scene key "say": Roman Urdu text of the tts with the SAME sentence (. ? !) and comma structure. Shown 2-3 words at a time,
@@ -879,7 +951,7 @@ def transition(prev, cur, k, kind):
     return (prev * (1 - k) + cur * k).astype(np.uint8)
 
 STYLE_TRANS = dict(fullbleed="zoom", split="slide", countdown="flash", chat="fade", mythfact="wipe",
-                   polaroid="slide", map="fade", story="fade", quiz="flash", news="whip", beforeafter="wipe", ticket="whip", filmstrip="zoom")
+                   polaroid="slide", map="fade", story="fade", quiz="flash", news="whip", beforeafter="wipe", ticket="whip", filmstrip="zoom", notebook="slide")
 
 def render_video(v, durs, out):
     style = STYLES[v["style"]]; n = len(v["scenes"]); total = sum(durs)

@@ -1,0 +1,26 @@
+# Photo credits 2026-12-29 (Wikimedia Commons)
+
+- hs_2026-12-29_01_a.jpg: Alison wood / CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Hand-writing-exam-classroom.jpg
+- hs_2026-12-29_01_b.jpg: Jez Timms / CC0 - https://commons.wikimedia.org/wiki/File:Vintage_lamp_and_books_(Unsplash).jpg
+- hs_2026-12-29_01_c.jpg: freddie marriage / CC0 - https://commons.wikimedia.org/wiki/File:Laptop_on_desk_book_stacks_(Unsplash).jpg
+- hs_2026-12-29_01_d.jpg: Gumah1 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Students_writing_in_class.jpg
+- hs_2026-12-29_02_a.jpg: Alejandro Escamilla / CC0 - https://commons.wikimedia.org/wiki/File:Man_typing_on_laptop_(Unsplash).jpg
+- hs_2026-12-29_02_b.jpg: Roman Eisele / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Part_of_a_bookshelf_containing_books_by_ancient_philosophers_(1.1).jpg
+- hs_2026-12-29_02_c.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:A_hand_is_pressing_keys_on_a_laptop_keyboard.jpg
+- hs_2026-12-29_02_d.jpg: Djembayz / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Malaysian,_Indonesian,_Indian_and_Philippine_biography_books_-_Main_Reading_Room_-_Library_of_Congress.jpg
+- hs_2026-12-29_03_a.jpg: Bobyrr / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Registan_square_2014.JPG
+- hs_2026-12-29_03_b.jpg: Koshkinhome / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Decorated_walls_of_Registan_Square_in_Samarkand,_Uzbekistan_-_07.jpg
+- hs_2026-12-29_03_c.jpg: Bgag / CC0 - https://commons.wikimedia.org/wiki/File:Shah-i-Zinda_05.jpg
+- hs_2026-12-29_03_d.jpg: Bgag / CC0 - https://commons.wikimedia.org/wiki/File:Kalan_Minaret_02.jpg
+- hs_2026-12-29_03_e.jpg: Hylgeriak / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Itchan_Kala_Khiva_World_Heritage_Site.jpg
+- hs_2026-12-29_03_f.jpg: Tim Adams / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Mustaqillik_Maydoni_station_of_Chilanzar_Line_of_Tashkent_Metro_in_Tashkent_Uzbekistan.jpg
+- hs_2026-12-29_03_g.jpg: 26D / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Clouds_over_the_Charvak_Reservoir.jpg
+- hs_2026-12-29_04_a.jpg: Shahnoor1 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Karachi_new_year_fireworks.jpg
+- hs_2026-12-29_04_b.jpg: Vyacheslav Argenberg / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Anjuna_Beach,_Goa,_India,_New_Year%27s_Eve,_Fireworks_in_the_sky,_Night_party.jpg
+- hs_2026-12-29_04_c.jpg: Jalfyn Benging / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Colourful_Fireworks_Expanding_Across_the_Night_Sky.jpg
+- hs_2026-12-29_04_d.jpg: Kelley Bozarth / CC0 - https://commons.wikimedia.org/wiki/File:Sparkler@TraphillNC.jpg
+- hs_2026-12-29_04_e.jpg: JESHOOTS.COM / CC0 - https://commons.wikimedia.org/wiki/File:White_work_table_with_notes,_smartphone_and_laptop_(Unsplash).jpg
+- hs_2026-12-29_05_a.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Cozy_study_space_with_an_open_book,_fresh_apple,_and_laptop_on_a_desk_in_bright_natural_light.jpg
+- hs_2026-12-29_05_b.jpg: Joaquim679 / Public domain - https://commons.wikimedia.org/wiki/File:GECI_-_Library_Reading_Room.jpg
+- hs_2026-12-29_05_c.jpg: 1st Lt. Emily Chilson / Public domain - https://commons.wikimedia.org/wiki/File:Afghan_textbooks_in_Pashto.jpg
+- hs_2026-12-29_05_d.jpg: Dquai / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Textbooks_on_desk.jpg
