@@ -318,3 +318,4 @@
 - Photos: 26 Commons photos via canvas/WebP fallback (29 fetched; dropped a Varanasi shop photo with a man as subject, a mixing console with a brand name, an old classroom photo with children).
 - Rejected Day 15 candidates (free plan not verifiable today): remove.bg (moved to Canva), Ideogram (new accounts get 0 free credits), Hailuo (daily credits disputed), Speechify free (English only), Adobe Express remove background (premium).
 - Titles: vidIQ score_title: "Interview: \"Aapki weakness kya hai?\" AI se sahi jawab" 58 (vs 55), "ChatGPT ab sound effects banata hai: OpenAI Sound" 69.
+- Upload status 2026-12-30: all 5 uploaded and Public on channel "Hamza Ameer" (~17:00-17:25 Riyadh, India evening prime time): 01 SDDmCDVqfgk, 02 cgWplEtRDfc, 03 MFdD4Owgk-A, 04 uqPEr8YXh6M, 05 P98MWokWsc4.
