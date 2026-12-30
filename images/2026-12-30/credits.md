@@ -1,0 +1,28 @@
+# Photo credits 2026-12-30 (Wikimedia Commons)
+
+- hs_2026-12-30_01_a.jpg: Eric Bailey / CC0 - https://commons.wikimedia.org/wiki/File:Laptop_picture_with_notepad.jpg
+- hs_2026-12-30_01_b.jpg: www.Pixel.la Free Stock Photos / CC0 - https://commons.wikimedia.org/wiki/File:Desk-laptop-notebook-pen_(23958719819).jpg
+- hs_2026-12-30_01_c.jpg: Sergio Boscaino / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Bulb_(45040760155).jpg
+- hs_2026-12-30_01_d.jpg: Breather / CC0 - https://commons.wikimedia.org/wiki/File:Minimalist_meeting_room_(Unsplash).jpg
+- hs_2026-12-30_01_e.jpg: street viewer / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Yamagiwa_LIVINA_Honkan_-_east_side_-_shop_window_2_-_SOHO_Planning_(2010-09-25_17.35.09).jpg
+- hs_2026-12-30_01_f.jpg: guilaine / CC0 - https://commons.wikimedia.org/wiki/File:Question-423604_640.png
+- hs_2026-12-30_02_a.jpg: Mouleesha / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:ClothesIron.JPG
+- hs_2026-12-30_02_b.jpg: Michael Slaten / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Clothes_iron_on_ironing_board.jpg
+- hs_2026-12-30_02_c.jpg: Lomwiko Francis / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:A_Local_Taylor_ironing_cloth.jpg
+- hs_2026-12-30_02_d.jpg: Rojypala / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Iron_Box_01.jpg
+- hs_2026-12-30_03_a.jpg: Thomas Hirsch / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Halong_Bay_in_Vietnam.jpg
+- hs_2026-12-30_03_b.jpg: lumoplank / CC0 - https://commons.wikimedia.org/wiki/File:Hoi_An,_Part_I_-_HoiAn10220.jpg
+- hs_2026-12-30_03_c.jpg: P. Hughes / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Hanoi_-_Turtle_Tower_(Th%C3%A1p_R%C3%B9a),_Ho%C3%A0n_Ki%E1%BA%BFm_Lake.jpg
+- hs_2026-12-30_03_d.jpg: Trantuanviet / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:A_Beam_Through_the_Darkness_-_Son_Doong_Cave.jpg
+- hs_2026-12-30_03_e.jpg: Phi Phi Hoang / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Ray_over_terrace_rice_field_in_Sapa_-_Trung_Ch%E1%BA%A3i..jpg
+- hs_2026-12-30_03_f.jpg: Vyacheslav Argenberg / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Can_Tho,_Vietnam,_Floating_Market,_Boats.jpg
+- hs_2026-12-30_03_g.jpg: Jakub Halun / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:View_of_sea_from_Titov_Island,_Ha_Long_Bay,_Vietnam,_20240128_1337_3732.jpg
+- hs_2026-12-30_04_a.jpg: Corey Blaz / CC0 - https://commons.wikimedia.org/wiki/File:Headphones_on_wood_in_black_and_white_(Unsplash).jpg
+- hs_2026-12-30_04_b.jpg: Max Rayden / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Mixing_and_mastering.jpg
+- hs_2026-12-30_04_c.jpg: Galak76 / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Studio_microphone_with_pop_shield.jpg
+- hs_2026-12-30_04_d.jpg: Rollingskyphoto / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Lightning_with_Shelf_Cloud.jpg
+- hs_2026-12-30_04_e.jpg: Frank Vincentz / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Rain_drops_on_window_01_ies.jpg
+- hs_2026-12-30_05_a.jpg: Gary Todd / CC0 - https://commons.wikimedia.org/wiki/File:Sias_Library_-_Students_Studying_2017.jpg
+- hs_2026-12-30_05_c.jpg: Lucia Obst (WMDE) / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Sketch_of_a_light_bulb_on_sticky_note.jpg
+- hs_2026-12-30_05_d.jpg: Tobin from Rochester, NY, USA / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:2000_Notebook,_Pages_4-5.jpg
+- hs_2026-12-30_05_e.jpg: ZemplinTemplar / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Zempl%C3%ADn_Museum_in_Michalovce_-_History_permanent_exhibition_-_West_corner_tower_of_the_manor_house_-_Study_of_count_Alexander_Szt%C3%A1ray,_desk_(desktop_close-up).jpg
