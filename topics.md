@@ -11,7 +11,7 @@
 - Travel country: Turkey (Istanbul, Cappadocia, Pamukkale, Antalya)
 
 ## Travel series counter
-- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec), Day 13 = Sri Lanka (13 Dec), Day 14 = Nepal (14 Dec), Day 15 = Bhutan (15 Dec), Day 16 = Bangladesh (17 Dec), Day 17 = Maldives (19 Dec), Day 18 = Uzbekistan (29 Dec). Next travel video = Day 19 (increase by 1 each day).
+- "Roz Ek Mulk" series: Day 1 = Georgia, Day 2 = Turkey, Day 3 = Malaysia, Day 4 = Egypt, Day 5 = Jordan, Day 6 = Thailand, Day 7 = UAE (5 Dec), Day 8 = Indonesia (6 Dec), Day 9 = Japan (7 Dec), Day 10 = Switzerland (8 Dec), Day 11 = Italy (10 Dec), Day 12 = Saudi Arabia (12 Dec), Day 13 = Sri Lanka (13 Dec), Day 14 = Nepal (14 Dec), Day 15 = Bhutan (15 Dec), Day 16 = Bangladesh (17 Dec), Day 17 = Maldives (19 Dec), Day 18 = Uzbekistan (29 Dec), Day 19 = Vietnam (30 Dec). Next travel video = Day 20 (increase by 1 each day).
 
 ## 2026-11-29 (trending)
 - Trending: GTA 6 Vice City = Miami (South Beach/Ocean Drive, Wynwood Walls, Everglades)
@@ -44,7 +44,7 @@
 - Upload status 2026-12-01: all 10 uploaded and Public on channel "Hamza Ameer" (UCc6-_xURqsfBrxKadj5SkHA).
 
 ## AI Tools series counter
-- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec), Day 9 = Photomath (13 Dec), Day 10 = Adobe Podcast Enhance Speech (14 Dec), Day 11 = TurboScribe (15 Dec), Day 12 = Grammarly (17 Dec), Day 13 = Mapify (19 Dec), Day 14 = ChatPDF (29 Dec). Next = Day 15 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
+- "30 Din 30 AI Tools" series (slot 5): Day 1 = NotebookLM (2 Dec), Day 2 = Perplexity (3 Dec), Day 3 = Napkin AI (5 Dec), Day 4 = ElevenLabs (6 Dec), Day 5 = Gamma (7 Dec), Day 6 = QuillBot (8 Dec), Day 7 = Suno (10 Dec), Day 8 = Google Flow (12 Dec), Day 9 = Photomath (13 Dec), Day 10 = Adobe Podcast Enhance Speech (14 Dec), Day 11 = TurboScribe (15 Dec), Day 12 = Grammarly (17 Dec), Day 13 = Mapify (19 Dec), Day 14 = ChatPDF (29 Dec), Day 15 = ChatGPT Study Mode (30 Dec). Next = Day 16 (one real, verified free AI tool per day; on screen "30 Din 30 AI Tools • Day N", title starts "Day N: <Tool> ..."). Increase by 1 each day.
 
 ## 2026-12-01 evening extra (3 Shorts for India prime time, Hamza's request) — slot | topic | style | format
 - 07 AI Tools series Day 1 | NotebookLM (notes/PDF, sawal with source, Audio Overview 50+ languages incl. Hindi) | fullbleed (blue) | step-by-step series
@@ -301,3 +301,20 @@
 - Photos: 24 Commons photos via canvas/WebP fallback (dropped an iPhone with Apple logo and a laptop with pills on the keyboard).
 - Titles: vidIQ score_title: "AI se answer check karo: board exam trick" 79 (vs 77), "Happy New Year 2027: AI se greeting card banao, free" 85 (vs 79).
 - Upload status 2026-12-29: all 5 uploaded and Public on channel "Hamza Ameer" (~07:45-08:05 Riyadh): 01 9V6CFEFLT-U, 02 aRwYNP-pD8U, 03 YDFatWkE_-g, 04 IjFy3nbbGyU, 05 T-yyBkcjzPk. Note: the run fired ~15 h late (06:26 Riyadh instead of 16:17), so these went live in the Indian morning, not prime time.
+
+## Performance log 2026-12-30 (YouTube Studio views, Shorts of last 7 days = the 29 Dec batch; checked ~16:30 Riyadh)
+- Top 3: AI se answer check karo (board exam) 74 (AI/student, beforeafter, before/after + steps, scenario question hook); Happy New Year 2027 AI card 56 (Trending/seasonal, story, mini story, countdown hook); Translation ka kaam 27 (Kamai, notebook NEW style, checklist, skill question hook).
+- Bottom 3: ChatPDF Day 14 9 (polaroid Q&A series), Uzbekistan Day 18 12 (map), translation 27. Older all-time leaders unchanged (AI career after 10th/12th ~858, TurboScribe ~556).
+- Lesson: student/exam AI tricks and practical AI-for-work stay #1; seasonal AI trend worked (56). AI Tools series still weak unless the tool is a clear student helper -> today Day 15 = ChatGPT Study Mode on beforeafter (like TurboScribe/answer-check winners); career slot = interview answer with AI (job seekers, both countries); travel back to filmstrip (Bhutan/Maldives 40-62).
+- Countries (vidIQ audience_geography, 2-29 Dec): India 860 views (36.5%), Pakistan 720 (30.6%), Saudi Arabia 486 (20.6%), Nepal 169 (7.2%), Bangladesh 119 (5.1%). vidIQ daily credits claimed (+20) and used (geography 5 + 3 title scores).
+
+## 2026-12-30 (5 Shorts, voice 1.32-1.36 sentence mode, karaoke captions on all) — slot | topic | style | format | hook
+- 01 Career | Interview sawal "Aapki weakness kya hai?" AI se jawab (galat: "koi weakness nahi"/"perfectionist"; step 1 ChatGPT/Gemini ko ek sachchi chhoti kamzori batao, jaise sab ke saamne bolne mein ghabrahat; step 2 prompt "30 second ka jawab - kamzori + sudhaar"; sahi jawab example "ab har hafte meeting mein khud bolta hoon"; step 3 AI interviewer practice 3 baar; jhooth/ratta nahi) | polaroid (mint paper) | galat vs sahi jawab + 3 steps | question "Interview mein poocha... aur aap chup!"
+- 02 Business | Ghar se kapde press (istri) ka kaam (press + mez/board; ghar ka kona, bijli kharcha, garam press bachchon se door; grahak padosi/office/hostel students, WhatsApp, ghar se kapde lena; rate list, ginti likh kar; dhulai jodo, time par lautaao; no income guarantee) | fullbleed | Q&A (5 sawal) | observation "har ghar mein roz kapde press hote hain"
+- 03 Travel | Day 19 Vietnam (Ha Long Bay ~1600 taapu UNESCO, Hanoi Hoan Kiem jheel + Turtle Tower, Hoi An laaltain + UNESCO, Son Doong duniya ki sabse badi gufa + andar jungle, Sapa dhaan ki seedhi khet + Fansipan Indochina ki sabse oonchi choti, Mekong floating market Can Tho) | filmstrip | travel spots | series hook
+- 04 Trending | OpenAI Sound in ChatGPT (23 Dec 2026 per Neowin, Android Headlines, ARY News: sound effects, ambience, instrumental music, speech in stereo from a text prompt + follow-up edits; all paid plans from Go up, not free; web + desktop, mobile not listed; no songs/lyrics/singing, no artist style, no voice cloning; SynthID watermark) | news | news explainer (3 points + limits) | bold promise "ab ChatGPT likh kar batayi awaaz bana deta hai"
+- 05 AI Tools Day 15 | ChatGPT Study Mode (Tools » "Study and learn"; free account too per OpenAI launch post + Tom's Guide; hints, guiding questions, step by step, quiz "is chapter par mera quiz lo"; AI galti kar sakta hai) | beforeafter | before/after + 3 steps (series) | problem question "AI se jawab copy kiya, par samajh kuch nahi aaya?"
+- Pace (Roman say words / audio): 3.00, 3.10, 3.09, 2.84, 3.12 words/s. Durations 43.7 / 42.2 / 40.5 / 43.6 / 39.7 s. Banned word check passed (make.py + meta.py).
+- Photos: 26 Commons photos via canvas/WebP fallback (29 fetched; dropped a Varanasi shop photo with a man as subject, a mixing console with a brand name, an old classroom photo with children).
+- Rejected Day 15 candidates (free plan not verifiable today): remove.bg (moved to Canva), Ideogram (new accounts get 0 free credits), Hailuo (daily credits disputed), Speechify free (English only), Adobe Express remove background (premium).
+- Titles: vidIQ score_title: "Interview: \"Aapki weakness kya hai?\" AI se sahi jawab" 58 (vs 55), "ChatGPT ab sound effects banata hai: OpenAI Sound" 69.

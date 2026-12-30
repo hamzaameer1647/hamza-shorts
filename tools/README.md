@@ -103,3 +103,8 @@
 - Voice unchanged (VOICE_SPEED 1.20 default, 1.32-1.38 per video, ~2.9-3.2 words/s). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
 - Photo transfer: if the desktop app restarts mid-run, the Commons tab state (window.__R/__B) is lost: re-search by file title. dec.py decodes every tool-results file, so a later re-fetch of the same key can be overwritten by an older file - decode the newest file last (or only that file).
 - Upload: the title box sometimes is dimmed for a second right after the file is set (activeElement BODY): wait ~3 s, click the title text again (~(300,348) in the 1211x908 frame), then fill.
+
+## v17 (2026-12-30): notes
+- Upload: navigating to the upload URL again (…/videos/upload?d=ud) for each next video is simpler than the Create menu; one javascript_tool call that fetches the raw mp4 (13-20 MB) + sets the file + waits for the title box can pass the 45 s limit: if it times out, use computer `wait`, then a short script returns its result. After Publish, wait while the dialog says "Video uploading" (do not navigate) until it says "Video processing".
+- Voice unchanged (VOICE_SPEED 1.20 default, 1.32-1.36 per video, ~2.8-3.1 words/s). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
+- AI Tools series: verify the FREE plan on the tool's own page or 2 current sources before choosing; several popular tools changed their free plans in late 2026 (see topics.md 2026-12-30).
