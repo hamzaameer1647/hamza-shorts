@@ -108,3 +108,8 @@
 - Upload: navigating to the upload URL again (…/videos/upload?d=ud) for each next video is simpler than the Create menu; one javascript_tool call that fetches the raw mp4 (13-20 MB) + sets the file + waits for the title box can pass the 45 s limit: if it times out, use computer `wait`, then a short script returns its result. After Publish, wait while the dialog says "Video uploading" (do not navigate) until it says "Video processing".
 - Voice unchanged (VOICE_SPEED 1.20 default, 1.32-1.36 per video, ~2.8-3.1 words/s). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
 - AI Tools series: verify the FREE plan on the tool's own page or 2 current sources before choosing; several popular tools changed their free plans in late 2026 (see topics.md 2026-12-30).
+
+## v18 (2026-12-31): notes
+- Upload: the JS click on tp-yt-paper-radio-button[name="PUBLIC"] sometimes sets the `checked` attribute without really selecting it (Publish stays disabled / radio empty in the screenshot). Always screenshot the Visibility step and do a real click on the Public label (~(218,565) in the 1211x908 frame), then a real click on Publish (~(1096,811)).
+- Photos: thumbnails for the contact sheet = `TH|key|dataURL|END` lines (240 px WebP, ~10k chars each, ~30 per call); `tools/dec.py` decodes the full `PH|...|END` photos from this session's tool-results folder (edit the folder path D per session).
+- Voice unchanged (VOICE_SPEED 1.20 default, 1.33-1.36 per video, ~2.9-3.1 words/s). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
