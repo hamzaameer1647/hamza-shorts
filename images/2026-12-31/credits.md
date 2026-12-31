@@ -1,0 +1,32 @@
+# Photo credits 2026-12-31 (Wikimedia Commons)
+
+- hs_2026-12-31_01_a.jpg: Gary Todd / CC0 - https://commons.wikimedia.org/wiki/File:Sias_Library_-_Students_Studying_2017.jpg
+- hs_2026-12-31_01_b.jpg: Ehécatl Cabrera / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Nuevos_libros_de_texto_gratuitos.jpg
+- hs_2026-12-31_01_c.jpg: Marián Hubinský / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Glowing_filament_of_an_electric_bulb.jpg
+- hs_2026-12-31_01_d.jpg: Patrick Tomasso / CC0 - https://commons.wikimedia.org/wiki/File:Glowing_bulbs_(Unsplash).jpg
+- hs_2026-12-31_01_e.jpg: Ivar Leidus / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Valingu_siire.jpg
+- hs_2026-12-31_01_f.jpg: N509FZ / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Physics-related_rear_blackboard_art_at_a_classroom_of_Beijing_101_Middle_School_(20111201165629).jpg
+- hs_2026-12-31_02_a.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Hands_are_typing_on_a_laptop_keyboard_while_a_clock_rests_next_to_the_device.jpg
+- hs_2026-12-31_02_b.jpg: Pixel.la Free Stock Photos / CC0 - https://commons.wikimedia.org/wiki/File:Hand-laptop-notebook-typing_(23698140194).jpg
+- hs_2026-12-31_02_d.jpg: Myotus / CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Microphone_in_SPNN_Podcast_studio.jpg
+- hs_2026-12-31_02_e.jpg: Pixel.la Free Stock Photos / CC0 - https://commons.wikimedia.org/wiki/File:Desk-music-headphones-earphones_(24243083451).jpg
+- hs_2026-12-31_02_f.jpg: Simon Hattinga Verschure / CC0 - https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg
+- hs_2026-12-31_03_a.jpg: Christophe95 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Angkor_Wat_at_sunrise_5.jpg
+- hs_2026-12-31_03_b.jpg: Photo Dharma / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Angkor_-_Bayon_-_004_Tower_Faces_(8581824754).jpg
+- hs_2026-12-31_03_c.jpg: David Sim / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Tree_roots_and_temple,_Ta_Prohm,_Angkor,_Cambodia.jpg
+- hs_2026-12-31_03_d.jpg: Marcin Konsek / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Pa%C5%82ac_Kr%C3%B3lewski,_Preah_Tineang_Phhochani_(14).jpg
+- hs_2026-12-31_03_e.jpg: David Sim / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:The_floating_village-Tonle_Sap_lake.jpg
+- hs_2026-12-31_03_f.jpg: Treehill / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Sunset_Beach,_Koh_Rong_Ranloem_-_1.jpg
+- hs_2026-12-31_03_g.jpg: Vladimir Pankratov / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Sunrise_at_Angkor_Wat_Cambodia.jpg
+- hs_2026-12-31_04_a.jpg: Catboy69 / CC0 - https://commons.wikimedia.org/wiki/File:Mirrored_Disco_Ball_with_Light_and_Motor.jpg
+- hs_2026-12-31_04_b.jpg: Santeri Viinamäki / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Disco_ball_in_home.jpg
+- hs_2026-12-31_04_c.jpg: Rawpixel Ltd / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Colorful_confetti_sprinkles_textured_background_(40821282864).jpg
+- hs_2026-12-31_04_d.jpg: Ondrejk / Public domain - https://commons.wikimedia.org/wiki/File:Bratislava_New_Year_Fireworks.jpg
+- hs_2026-12-31_04_e.jpg: Pixel.la Free Stock Photos / CC0 - https://commons.wikimedia.org/wiki/File:Hands-coffee-smartphone-technology_(23698591814).jpg
+- hs_2026-12-31_04_f.jpg: Kate Ter Haar / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Party_poppers.jpg
+- hs_2026-12-31_05_a.jpg: Frederick Noronha / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Cluttered_writer%27s_table.jpeg
+- hs_2026-12-31_05_b.jpg: Ramesh NG / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Sticky_Notes_in_different_colors.jpg
+- hs_2026-12-31_05_c.jpg: slgckgc / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Green_Soft-Covered_Composition_Notebook_(14822730560).jpg
+- hs_2026-12-31_05_d.jpg: Amitbalani / CC0 - https://commons.wikimedia.org/wiki/File:Manual_scrollable_wooden_wall_calendar.jpg
+- hs_2026-12-31_05_e.jpg: Dietmar Rabich / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Spiralbinder%C3%BCcken_--_2022_--_9722.jpg
+- hs_2026-12-31_05_f.jpg: ProjectManhattan / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Sticky_Notes_2.jpg
