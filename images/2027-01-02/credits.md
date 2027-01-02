@@ -1,0 +1,27 @@
+# Photo credits 2027-01-02 (Wikimedia Commons)
+
+- hs_2027-01-02_a1_5.jpg: Nenad Stojkovic / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Businesswoman_in_uniform_sitting_on_a_chair_and_typing_messages_on_mobile_phone_closeup._(51528514453).jpg
+- hs_2027-01-02_a3_6.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Coffee_and_workspace_setup_on_a_desk_during_a_productive_morning_session.jpg
+- hs_2027-01-02_a4_1.jpg: Monito - Money Transfer Comparison / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Indian_100_and_2000_rupee_notes_(32190943222).jpg
+- hs_2027-01-02_b2_0.jpg: Ishmael Orendain / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Balloon_arch.jpg
+- hs_2027-01-02_b1_4.jpg: Abinayasekar357 / CC0 - https://commons.wikimedia.org/wiki/File:Birthday_party_decoration.jpg
+- hs_2027-01-02_b4_1.jpg: Sérgio Valle Duarte / CC BY 3.0 - https://commons.wikimedia.org/wiki/File:A_Helium_-_Toy_balloons.jpg
+- hs_2027-01-02_b2_7.jpg: Edward / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Balloon_arch_at_WikidataCon_2019.jpg
+- hs_2027-01-02_c1_0.jpg: Zairon / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Singapore_Marina_Bay_Sands_%26_Merlion.jpg
+- hs_2027-01-02_c2_0.jpg: CEphoto, Uwe Aranas / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Singapore_Supertree-Grove-in-The-Gardens-01.jpg
+- hs_2027-01-02_c3_5.jpg: Fabio Achilli / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Beach_at_Sentosa_Island,_Singapore_(9772414681).jpg
+- hs_2027-01-02_c4_2.jpg: -jkb- / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Little_India_Singapore_2.jpg
+- hs_2027-01-02_c5_5.jpg: Basile Morin / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Bandstand_and_green_trees_a_sunny_afternoon_with_blue_sky_at_Singapore_Botanic_Gardens.jpg
+- hs_2027-01-02_c6_6.jpg: Mike Peel / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:At_Jewel_Changi,_Singapore_2023_36.jpg
+- hs_2027-01-02_c7_0.jpg: Huaiwei / CC BY-SA 2.5 - https://commons.wikimedia.org/wiki/File:Singapore_skyline_night_1.jpg
+- hs_2027-01-02_d5_7.jpg: ThibautRe / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Person_capturing_a_sunset_on_a_smartphone.jpg
+- hs_2027-01-02_d5_1.jpg: Ben White / CC0 - https://commons.wikimedia.org/wiki/File:Woman_shooting_ocean_sunset_(Unsplash).jpg
+- hs_2027-01-02_d3_0.jpg: Ondrejk / Public domain - https://commons.wikimedia.org/wiki/File:Bratislava_New_Year_Fireworks.jpg
+- hs_2027-01-02_d5_2.jpg: Thomas Fabian / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Swedish_Sunset_Iv_(225934503).jpeg
+- hs_2027-01-02_d3_5.jpg: Artemas Liu / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:2025_New_Year_Fireworks_in_Tamsui,_New_Taipei_(54238509557).jpg
+- hs_2027-01-02_d5_6.jpg: Eric Kilby / CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Reaching_for_the_Sunset.jpg
+- hs_2027-01-02_e2_0.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Young_woman_taking_notes_and_studying_at_desk_with_snacks_nearby_in_a_bright_workspace_setting.jpg
+- hs_2027-01-02_e3_3.jpg: LBM1948 / CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Classroom_blackboard_at_Cornell_University,_Ithaca,_NY_25.jpg
+- hs_2027-01-02_e5_0.jpg: Wikimedia Commons contributors / CC BY-SA 3.0 - https://commons.wikimedia.org/wiki/File:Mathematics_concept_collage.jpg
+- hs_2027-01-02_e5_4.jpg: Preply.com Images / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Tutoring_Math.jpg
+- hs_2027-01-02_e2_1.jpg: Shixart1985 / CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Desk_with_notebook_pens_and_glasses.jpg
