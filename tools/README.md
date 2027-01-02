@@ -113,3 +113,9 @@
 - Upload: the JS click on tp-yt-paper-radio-button[name="PUBLIC"] sometimes sets the `checked` attribute without really selecting it (Publish stays disabled / radio empty in the screenshot). Always screenshot the Visibility step and do a real click on the Public label (~(218,565) in the 1211x908 frame), then a real click on Publish (~(1096,811)).
 - Photos: thumbnails for the contact sheet = `TH|key|dataURL|END` lines (240 px WebP, ~10k chars each, ~30 per call); `tools/dec.py` decodes the full `PH|...|END` photos from this session's tool-results folder (edit the folder path D per session).
 - Voice unchanged (VOICE_SPEED 1.20 default, 1.33-1.36 per video, ~2.9-3.1 words/s). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
+
+## v19 (2027-01-02): notes
+- Numbers/series days in tts: write them as English in brackets, e.g. `[Day seventeen]`, `[Day twenty one]` (clearer than Devanagari "डे सेवेंटीन", which is not in LEXICON).
+- Upload: after each navigation to the upload URL, the helper functions (fetch mp4 + set file, fill, next, wait) must be defined again (page reload clears window). The JS click on PUBLIC still often leaves the radio half-selected: always real-click the Public label (~(218,563) in the 1211x908 frame), then real-click Publish (~(1096,811)).
+- Photos: check laptops/phones at full size before use (MacBook/HP logos and app docks are easy to miss in 260 px thumbs).
+- Voice unchanged (VOICE_SPEED 1.20 default, 1.31-1.33 per video, ~2.9-3.1 words/s). BANNED_WORDS guard unchanged (the banned word must never appear; make.py and meta.py fail if it does).
